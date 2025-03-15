@@ -1,0 +1,80 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Arrow (3D) -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Arrow (3D) #157</h1>
+<a class="permalink" name="three-fig004" id="three-fig004" href="#three-fig004"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="three/fc0a10d6603c0cf92c946510e2bf3b02.webp" alt="Figure three 004 Generated with Asymptote" loading="lazy" width="293" height="326"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 004: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/three/fig0040.asy">
+              Show three/fig0040.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-17.html" rel="nofollow">Three.asy</a><br><a href="tag-157.html" rel="nofollow">#Arrow (3D)</a> | <a href="tag-164.html" rel="nofollow">#Triple</a> | <a href="tag-177.html" rel="nofollow">#Arc (3D)</a> | <a href="tag-176.html" rel="nofollow">#Direction (3D)</a> | <a href="tag-175.html" rel="nofollow">#Plan</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa44cc60306fc7b63b41a58f3d8362abcf" value="Hide All Codes"><input type="button" class="hst" id="btnfc0a10d6603c0cf92c946510e2bf3b02" name="btnfc0a10d6603c0cf92c946510e2bf3b02" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnfc0a10d6603c0cf92c946510e2bf3b02">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">8</span><span class="nv">cm</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">radius</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">theta</span><span class="o">=</span><span class="mi">37</span><span class="p">,</span><span class="w"> </span><span class="nv">phi</span><span class="o">=</span><span class="mi">60</span><span class="p">;</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+
+<span class="c">// Planes</span>
+<span class="kt">pen</span><span class="w"> </span><span class="n">bg</span><span class="o">=</span><span class="nf">gray</span><span class="p">(</span><span class="mf">0.9</span><span class="p">)</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.5</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">((</span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">),</span><span class="w"> </span><span class="n">bg</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">),</span><span class="w"> </span><span class="n">bg</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">((</span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">),</span><span class="w"> </span><span class="n">bg</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="mf">1.5</span><span class="p">;</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$x$"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">O</span><span class="o">--</span><span class="n">r</span><span class="o">*</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">Arrow3</span><span class="p">(</span><span class="n">HookHead3</span><span class="p">));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$y$"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">O</span><span class="o">--</span><span class="n">r</span><span class="o">*</span><span class="nf">Y</span><span class="p">,</span><span class="w"> </span><span class="n">Arrow3</span><span class="p">(</span><span class="n">HookHead3</span><span class="p">));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$z$"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">O</span><span class="o">--</span><span class="n">r</span><span class="o">*</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">Arrow3</span><span class="p">(</span><span class="n">HookHead3</span><span class="p">));</span>
+<span class="nf">label</span><span class="p">(</span><span class="s">"$\rm O$"</span><span class="p">,</span><span class="w">  </span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="nv">W</span><span class="p">);</span>
+
+<span class="kt">triple</span><span class="w"> </span><span class="n">pQ</span><span class="o">=</span><span class="nf">radius</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="n">theta</span><span class="p">,</span><span class="w"> </span><span class="nv">phi</span><span class="p">);</span><span class="w"> </span><span class="c">// Point Q</span>
+<span class="c">// triple pQ=radius*expi(radians(theta), radians(phi)); // Point Q</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">O</span><span class="o">--</span><span class="nf">radius</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="nv">phi</span><span class="p">)</span><span class="o">^^</span><span class="n">O</span><span class="o">--</span><span class="n">pQ</span><span class="p">,</span><span class="w"> </span><span class="nv">dashed</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$R*\mathrm{dir}\left(\theta, \phi\right)$"</span><span class="p">,</span><span class="w"> </span><span class="n">pQ</span><span class="p">);</span>
+
+<span class="c">// Arcs</span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$\theta$"</span><span class="p">,</span><span class="w"> </span><span class="nf">reverse</span><span class="p">(</span><span class="nf">arc</span><span class="p">(</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="n">pQ</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="nf">Z</span><span class="p">)),</span><span class="w"> </span><span class="nv">N</span><span class="o">+</span><span class="mf">0.3</span><span class="nv">E</span><span class="p">,</span><span class="w"> </span><span class="n">Arrow3</span><span class="p">(</span><span class="n">HookHead2</span><span class="p">));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$\phi$"</span><span class="p">,</span><span class="w"> </span><span class="nf">arc</span><span class="p">(</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">pQ</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">pQ</span><span class="p">.</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)),</span><span class="w"> </span><span class="nv">N</span><span class="o">+</span><span class="mf">0.3</span><span class="nv">E</span><span class="p">,</span><span class="w"> </span><span class="n">Arrow3</span><span class="p">(</span><span class="n">HookHead2</span><span class="p">));</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p3</span><span class="o">=</span><span class="n">O</span><span class="o">--</span><span class="nf">arc</span><span class="p">(</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="nf">radius</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nv">phi</span><span class="p">,</span><span class="w"> </span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="nv">phi</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">;</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">(</span><span class="n">p3</span><span class="p">),</span><span class="w"> </span><span class="nv">blue</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.5</span><span class="p">));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

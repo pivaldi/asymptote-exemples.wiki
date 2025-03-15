@@ -1,0 +1,84 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Conic -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Conic #118</h1>
+<a class="permalink" name="geometry-fig076" id="geometry-fig076" href="#geometry-fig076"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/579139184400b519f898ac6328d6cdbf.webp" alt="Figure geometry 076 Generated with Asymptote" loading="lazy" width="340" height="227"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 076: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0760.asy">
+              Show geometry/fig0760.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-125.html" rel="nofollow">#Ellipse</a> | <a href="tag-4.html" rel="nofollow">#Draw (2D)</a> | <a href="tag-64.html" rel="nofollow">#Circle</a> | <a href="tag-126.html" rel="nofollow">#Parabola</a> | <a href="tag-127.html" rel="nofollow">#Hyperbola</a> | <a href="tag-118.html" rel="nofollow">#Conic</a> | <a href="tag-102.html" rel="nofollow">#Intersection</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa6f8960bffe5d47498b6f79693f0f7a0f" value="Hide All Codes"><input type="button" class="hst" id="btn579139184400b519f898ac6328d6cdbf" name="btn579139184400b519f898ac6328d6cdbf" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn579139184400b519f898ac6328d6cdbf">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="c">// currentcoordsys=cartesiansystem((2,1),i=(1,0.5),j=(-0.25,0.75));</span>
+<span class="c">// currentcoordsys=cartesiansystem((2,1),i=rotate(45)*(1,0),j=rotate(45)*(0,1));</span>
+<span class="c">// show(currentcoordsys);</span>
+
+<span class="kt">conic</span><span class="w"> </span><span class="n">co</span><span class="p">[];</span>
+<span class="n">co</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">=</span><span class="nf">circle</span><span class="p">((</span><span class="nf">point</span><span class="p">)(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mi">1</span><span class="p">);</span>
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="void" signature="draw(picture,Label,explicit conic,align,pen,arrowbar,arrowbar,margin,Label,marker)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="mi">0</span><span class="p">]);</span>
+
+<span class="n">co</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">=</span><span class="nf">ellipse</span><span class="p">((</span><span class="nf">point</span><span class="p">)(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mi">4</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+
+<span class="n">co</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">=</span><span class="nf">parabola</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mi">1</span><span class="p">,</span><span class="mi">90</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="mi">2</span><span class="p">]);</span>
+
+<span class="kt">hyperbola</span><span class="w"> </span><span class="n">h</span><span class="o">=</span><span class="nf">hyperbola</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mf">1.2</span><span class="p">,</span><span class="nv">byvertices</span><span class="p">);</span>
+<span class="n">co</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">=</span><span class="n">h</span><span class="p">;</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="mi">3</span><span class="p">]);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">h</span><span class="p">.</span><span class="n">A1</span><span class="p">,</span><span class="nv">grey</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">h</span><span class="p">.</span><span class="n">A2</span><span class="p">,</span><span class="nv">grey</span><span class="p">);</span>
+
+<span class="nv">dotfactor</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nf">dot</span><span class="p">(</span><span class="nf">intersectionpoints</span><span class="p">(</span><span class="n">h</span><span class="p">.</span><span class="n">A1</span><span class="p">,</span><span class="n">co</span><span class="p">[</span><span class="n">i</span><span class="p">]),</span><span class="nv">blue</span><span class="p">);</span>
+<span class="w">  </span><span class="nf">dot</span><span class="p">(</span><span class="nf">intersectionpoints</span><span class="p">(</span><span class="n">h</span><span class="p">.</span><span class="n">A2</span><span class="p">,</span><span class="n">co</span><span class="p">[</span><span class="n">i</span><span class="p">]),</span><span class="nv">blue</span><span class="p">);</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="point[]" signature="intersectionpoints(conic,conic)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="w">    </span><span class="nf">dot</span><span class="p">(</span><span class="nf">intersectionpoints</span><span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">co</span><span class="p">[</span><span class="n">j</span><span class="p">]),</span><span class="w"> </span><span class="nv">red</span><span class="p">);</span>
+<span class="p">}</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

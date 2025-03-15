@@ -1,0 +1,72 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Mass -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Mass #130</h1>
+<a class="permalink" name="geometry-fig107" id="geometry-fig107" href="#geometry-fig107"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/067c92b64d8c48236c2fc1912b9737bc.webp" alt="Figure geometry 107 Generated with Asymptote" loading="lazy" width="227" height="228"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 107: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig1070.asy">
+              Show geometry/fig1070.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-130.html" rel="nofollow">#Mass</a> | <a href="tag-71.html" rel="nofollow">#Point/Dot</a> | <a href="tag-121.html" rel="nofollow">#Point</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa89b90fbef7e46bb1f7466b93a3b35029" value="Hide All Codes"><input type="button" class="hst" id="btn067c92b64d8c48236c2fc1912b9737bc" name="btn067c92b64d8c48236c2fc1912b9737bc" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn067c92b64d8c48236c2fc1912b9737bc">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">8</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="c">// currentcoordsys=cartesiansystem((1,2),i=(1,0.5),j=(-0.5,.75));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">,</span><span class="w"> </span><span class="n">xpen</span><span class="o">=</span><span class="nf">invisible</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="" signature="struct mass"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">mass</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="nf">mass</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mi">3</span><span class="p">);</span><span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="mass" signature="mass(point,real)"/&gt;&lt;/asyxml&gt;*/</span>
+
+<span class="kt">mass</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="nf">mass</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">));</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="p">(</span><span class="mf">0.25</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="void" signature="dot(picture,Label,mass,align,string,pen)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$\left(B;\sqrt{3}\right)$"</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nv">N</span><span class="p">,</span><span class="nf">format</span><span class="o">=</span><span class="s">""</span><span class="p">);</span>
+
+<span class="nf">dot</span><span class="p">(</span><span class="s">"C"</span><span class="p">,</span><span class="n">C</span><span class="p">,</span><span class="nv">S</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"A"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">S</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="o">--</span><span class="n">C</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="mass" signature="masscenter(... mass[])"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"G"</span><span class="p">,</span><span class="nf">masscenter</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nf">mass</span><span class="p">(</span><span class="n">C</span><span class="p">)),</span><span class="nv">S</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

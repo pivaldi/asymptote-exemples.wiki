@@ -1,0 +1,71 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Geometry (3D) -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Geometry (3D) #171</h1>
+<a class="permalink" name="three-fig005" id="three-fig005" href="#three-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="three/c520cdbaa6162d8417fa6f9af24e969c.webp" alt="Figure three 005 Generated with Asymptote" loading="lazy" width="225" height="193"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/three/fig0050.asy">
+              Show three/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-17.html" rel="nofollow">Three.asy</a><br><a href="tag-171.html" rel="nofollow">#Geometry (3D)</a> | <a href="tag-170.html" rel="nofollow">#Wire frame</a> | <a href="tag-74.html" rel="nofollow">#Line type</a> | <a href="tag-102.html" rel="nofollow">#Intersection</a> | <a href="tag-73.html" rel="nofollow">#Interp</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsac520cdbaa6162d8417fa6f9af24e969c" value="Hide All Codes"><input type="button" class="hst" id="btnc520cdbaa6162d8417fa6f9af24e969c" name="btnc520cdbaa6162d8417fa6f9af24e969c" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnc520cdbaa6162d8417fa6f9af24e969c">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span><span class="w"> </span><span class="k">import</span><span class="w"> </span><span class="nf">math</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">8</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">obliqueX</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">h</span><span class="o">=</span><span class="mi">2</span><span class="p">;</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">A</span><span class="w"> </span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="n">h</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="n">h</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="n">h</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">Ip</span><span class="o">=</span><span class="nf">midpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">C</span><span class="p">),</span><span class="w"> </span><span class="nf">J</span><span class="o">=</span><span class="nf">midpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">);</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">K</span><span class="o">=</span><span class="nf">shift</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="mf">0.25</span><span class="o">*</span><span class="n">h</span><span class="p">))</span><span class="o">*</span><span class="n">A</span><span class="p">;</span>
+
+<span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="nf">interp</span><span class="p">(</span><span class="n">K</span><span class="p">,</span><span class="nf">J</span><span class="p">,</span><span class="nf">intersect</span><span class="p">(</span><span class="n">K</span><span class="p">,</span><span class="nf">J</span><span class="p">,</span><span class="n">normal</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">triple</span><span class="p">[]{</span><span class="n">B</span><span class="p">,</span><span class="n">C</span><span class="p">,</span><span class="n">D</span><span class="p">}),</span><span class="n">D</span><span class="p">));</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">Np</span><span class="o">=</span><span class="nf">interp</span><span class="p">(</span><span class="n">K</span><span class="p">,</span><span class="n">Ip</span><span class="p">,</span><span class="nf">intersect</span><span class="p">(</span><span class="n">K</span><span class="p">,</span><span class="n">Ip</span><span class="p">,</span><span class="n">normal</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">triple</span><span class="p">[]{</span><span class="n">B</span><span class="p">,</span><span class="n">C</span><span class="p">,</span><span class="n">D</span><span class="p">}),</span><span class="n">D</span><span class="p">));</span>
+
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nf">Z</span><span class="p">);</span><span class="w">  </span><span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="w"> </span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">S</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$C$"</span><span class="p">,</span><span class="w"> </span><span class="n">C</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">S</span><span class="p">);</span><span class="w">  </span><span class="nf">dot</span><span class="p">(</span><span class="s">"$D$"</span><span class="p">,</span><span class="w"> </span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$I$"</span><span class="p">,</span><span class="w"> </span><span class="n">Ip</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">N</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="s">"$J$"</span><span class="p">,</span><span class="w"> </span><span class="nf">J</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$K$"</span><span class="p">,</span><span class="w"> </span><span class="n">K</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">NE</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="s">"$M$"</span><span class="p">,</span><span class="w"> </span><span class="n">M</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">SE</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$N$"</span><span class="p">,</span><span class="w"> </span><span class="n">Np</span><span class="p">,</span><span class="w"> </span><span class="nf">align</span><span class="o">=</span><span class="nv">S</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="o">--</span><span class="n">C</span><span class="o">--</span><span class="k">cycle</span><span class="o">^^</span><span class="n">B</span><span class="o">--</span><span class="n">M</span><span class="o">^^</span><span class="n">C</span><span class="o">--</span><span class="n">Np</span><span class="o">^^</span><span class="nf">J</span><span class="o">--</span><span class="n">M</span><span class="o">^^</span><span class="n">Ip</span><span class="o">--</span><span class="n">Np</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">D</span><span class="o">--</span><span class="n">C</span><span class="o">^^</span><span class="n">D</span><span class="o">--</span><span class="n">B</span><span class="o">^^</span><span class="nf">J</span><span class="o">--</span><span class="n">K</span><span class="o">^^</span><span class="n">K</span><span class="o">--</span><span class="n">Ip</span><span class="p">,</span><span class="w"> </span><span class="nv">dashed</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

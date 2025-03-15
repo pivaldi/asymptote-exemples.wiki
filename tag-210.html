@@ -1,0 +1,83 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Numerical Methods -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Numerical Methods #210</h1>
+<a class="permalink" name="animations-fig018" id="animations-fig018" href="#animations-fig018"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td><video id="animations-video018" muted="true" controls="true" alt="Asymptote figure animations 018" poster="animations/42f7d56a7223eb1eecdb24f7c78572cb.webp" width="340" height="307"><source src="animations/42f7d56a7223eb1eecdb24f7c78572cb.mp4" type="video/mp4"></source>
+                  Your browser does not support HTML5 video…
+                  <a src="animations/42f7d56a7223eb1eecdb24f7c78572cb.gif">See the video as animated gif</a>.
+                </video></td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 018: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/animations/fig0190.asy">
+              Show animations/fig0190.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-1.html" rel="nofollow">Animation</a><br><a href="tag-210.html" rel="nofollow">#Numerical Methods</a> | <a href="tag-228.html" rel="nofollow">#Animation</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa3d4ba66957c30cbd62f7e7235d79d965" value="Hide All Codes"><input type="button" class="hst" id="btn42f7d56a7223eb1eecdb24f7c78572cb" name="btn42f7d56a7223eb1eecdb24f7c78572cb" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn42f7d56a7223eb1eecdb24f7c78572cb">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">hull_pi</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">animation</span><span class="p">;</span>
+<span class="n">animation</span><span class="w"> </span><span class="n">A</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="nf">outformat</span><span class="o">=</span><span class="s">"pdf"</span><span class="p">;</span>
+<span class="n">A</span><span class="p">.</span><span class="n">global</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">false</span><span class="p">;</span>
+
+<span class="kt">pair</span><span class="p">[]</span><span class="w"> </span><span class="n">cloud</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">nbpt</span><span class="o">=</span><span class="mi">200</span><span class="p">;</span>
+
+<span class="c">// Generate random points.</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nbpt</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w">  </span><span class="n">cloud</span><span class="p">.</span><span class="n">push</span><span class="p">((</span><span class="mi">10</span><span class="o">*</span><span class="nf">unitrand</span><span class="p">(),</span><span class="mi">10</span><span class="o">*</span><span class="nf">unitrand</span><span class="p">()));</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">8</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c">// Control the depth</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">30</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c">// Point of view = cloud[i]</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">depthMax</span><span class="o">=</span><span class="n">i</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="c">// Nodes of the hull</span>
+<span class="w">    </span><span class="kt">pair</span><span class="p">[]</span><span class="w"> </span><span class="n">hull</span><span class="o">=</span><span class="n">hull</span><span class="p">(</span><span class="n">cloud</span><span class="p">,</span><span class="n">depthMin</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="n">depthMax</span><span class="o">=</span><span class="n">depthMax</span><span class="p">,</span><span class="n">angleMin</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span><span class="n">angleMax</span><span class="o">=</span><span class="mi">360</span><span class="p">,</span><span class="n">pivot</span><span class="o">=</span><span class="n">j</span><span class="p">);</span>
+
+<span class="w">    </span><span class="nf">save</span><span class="p">();</span><span class="c">// Add new picture to the animation</span>
+<span class="w">    </span><span class="nf">filldraw</span><span class="p">(</span><span class="nf">polygon</span><span class="p">(</span><span class="n">hull</span><span class="p">),</span><span class="nv">lightgrey</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">dot</span><span class="p">(</span><span class="n">cloud</span><span class="p">[</span><span class="n">j</span><span class="p">],</span><span class="mi">3</span><span class="nv">mm</span><span class="o">+</span><span class="nv">green</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">dot</span><span class="p">(</span><span class="n">cloud</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">label</span><span class="p">(</span><span class="s">"depthMax="</span><span class="o">+</span><span class="p">(</span><span class="nf">string</span><span class="p">)</span><span class="n">depthMax</span><span class="p">);</span>
+<span class="w">    </span><span class="n">A</span><span class="p">.</span><span class="nf">add</span><span class="p">();</span>
+<span class="w">    </span><span class="nf">restore</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="n">A</span><span class="p">.</span><span class="n">movie</span><span class="p">();</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Parallel -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Parallel #122</h1>
+<a class="permalink" name="geometry-fig017" id="geometry-fig017" href="#geometry-fig017"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/d4da96033e86860c9a78c168b56777c9.webp" alt="Figure geometry 017 Generated with Asymptote" loading="lazy" width="284" height="284"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 017: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0170.asy">
+              Show geometry/fig0170.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-119.html" rel="nofollow">#Coords system</a> | <a href="tag-121.html" rel="nofollow">#Point</a> | <a href="tag-97.html" rel="nofollow">#Line</a> | <a href="tag-122.html" rel="nofollow">#Parallel</a> | <a href="tag-123.html" rel="nofollow">#Perpendicular</a> | <a href="tag-102.html" rel="nofollow">#Intersection</a> | <a href="tag-104.html" rel="nofollow">#Markers</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsab007e0d1d2d4f1b98a1d9b54e4a0a6a1" value="Hide All Codes"><input type="button" class="hst" id="btnd4da96033e86860c9a78c168b56777c9" name="btnd4da96033e86860c9a78c168b56777c9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnd4da96033e86860c9a78c168b56777c9">
+<span></span><span class="nf">unitsize</span><span class="p">(</span><span class="mi">1</span><span class="nv">cm</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nv">dotfactor</span><span class="o">*=</span><span class="mf">1.5</span><span class="p">;</span>
+<span class="nf">linemargin</span><span class="o">=</span><span class="mi">5</span><span class="nv">mm</span><span class="p">;</span>
+
+<span class="c">// currentcoordsys=cartesiansystem((2,1),i=(1,0.5),j=(-1,1));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+<span class="kt">line</span><span class="w"> </span><span class="n">l1</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">B</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">SE</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nv">NW</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$M$"</span><span class="p">,</span><span class="n">M</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="line" signature="parallel(point,line)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">parallel</span><span class="p">(</span><span class="n">M</span><span class="p">,</span><span class="n">l1</span><span class="p">),</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="line" signature="perpendicular(point,line)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">line</span><span class="w"> </span><span class="nf">perp</span><span class="o">=</span><span class="nf">perpendicular</span><span class="p">(</span><span class="n">M</span><span class="p">,</span><span class="n">l1</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">perp</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="point" signature="intersectionpoint(line,line)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="nf">interp</span><span class="o">=</span><span class="nf">intersectionpoint</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="nf">perp</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="nf">interp</span><span class="p">,</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="void" signature="markrightangle(picture,point,point,point,real,pen,margin,filltype)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">markrightangle</span><span class="p">(</span><span class="n">l1</span><span class="p">.</span><span class="n">A</span><span class="p">,</span><span class="nf">interp</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="nf">interp</span><span class="p">)</span><span class="o">*</span><span class="n">M</span><span class="p">,</span><span class="nf">size</span><span class="o">=</span><span class="mi">5</span><span class="nv">mm</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">box</span><span class="p">((</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="o">-</span><span class="mi">5</span><span class="p">),(</span><span class="mi">5</span><span class="p">,</span><span class="mi">5</span><span class="p">)),</span><span class="nf">invisible</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="geometry-fig018" id="geometry-fig018" href="#geometry-fig018"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/7ca1c789a91d7cf64196f85689425d17.webp" alt="Figure geometry 018 Generated with Asymptote" loading="lazy" width="228" height="260"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 018: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0180.asy">
+              Show geometry/fig0180.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-119.html" rel="nofollow">#Coords system</a> | <a href="tag-121.html" rel="nofollow">#Point</a> | <a href="tag-97.html" rel="nofollow">#Line</a> | <a href="tag-122.html" rel="nofollow">#Parallel</a> | <a href="tag-123.html" rel="nofollow">#Perpendicular</a> | <a href="tag-62.html" rel="nofollow">#Transform/scale/shift/rotate</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa9aabf2d7e735665873a92cabaee101aa" value="Hide All Codes"><input type="button" class="hst" id="btn7ca1c789a91d7cf64196f85689425d17" name="btn7ca1c789a91d7cf64196f85689425d17" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn7ca1c789a91d7cf64196f85689425d17">
+<span></span><span class="nf">unitsize</span><span class="p">(</span><span class="mi">1</span><span class="nv">cm</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nv">dotfactor</span><span class="o">*=</span><span class="mf">1.5</span><span class="p">;</span>
+
+<span class="nv">currentcoordsys</span><span class="o">=</span><span class="nf">cartesiansystem</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="n">i</span><span class="o">=</span><span class="nf">expi</span><span class="p">(</span><span class="nv">pi</span><span class="o">/</span><span class="mi">8</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mf">1.5</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="n">j</span><span class="o">=</span><span class="nf">expi</span><span class="p">(</span><span class="nv">pi</span><span class="o">/</span><span class="mi">8</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">3</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+<span class="kt">line</span><span class="w"> </span><span class="n">l1</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">B</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">SE</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nv">NW</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="o">-</span><span class="mi">3</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$M$"</span><span class="p">,</span><span class="n">M</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="transform" signature="projection(line)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">P</span><span class="o">=</span><span class="nf">projection</span><span class="p">(</span><span class="n">l1</span><span class="p">)</span><span class="o">*</span><span class="n">M</span><span class="p">;</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$P$"</span><span class="p">,</span><span class="n">P</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">M</span><span class="o">--</span><span class="n">P</span><span class="p">);</span>
+<span class="nf">markrightangle</span><span class="p">(</span><span class="n">l1</span><span class="p">.</span><span class="n">A</span><span class="p">,</span><span class="n">P</span><span class="p">,</span><span class="n">M</span><span class="p">);</span>
+
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="transform" signature="vprojection(line,bool)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">Q</span><span class="o">=</span><span class="nf">vprojection</span><span class="p">(</span><span class="n">l1</span><span class="p">)</span><span class="o">*</span><span class="n">M</span><span class="p">;</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$Q$"</span><span class="p">,</span><span class="n">Q</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">M</span><span class="o">--</span><span class="n">Q</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="transform" signature="hprojection(line,bool)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="nf">hprojection</span><span class="p">(</span><span class="n">l1</span><span class="p">)</span><span class="o">*</span><span class="n">M</span><span class="p">;</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$R$"</span><span class="p">,</span><span class="n">R</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">M</span><span class="o">--</span><span class="n">R</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="transform" signature="projection(line,line,bool)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="nv">S</span><span class="o">=</span><span class="nf">projection</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="nf">line</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">)))</span><span class="o">*</span><span class="n">M</span><span class="p">;</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$S$"</span><span class="p">,</span><span class="nv">S</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">M</span><span class="o">--</span><span class="nv">S</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">box</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">4</span><span class="p">),(</span><span class="mi">7</span><span class="p">,</span><span class="mi">5</span><span class="p">)),</span><span class="nf">invisible</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="geometry-fig019" id="geometry-fig019" href="#geometry-fig019"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/9271ac5e09f23a8f845a20e46d1e5c45.webp" alt="Figure geometry 019 Generated with Asymptote" loading="lazy" width="284" height="284"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 019: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0190.asy">
+              Show geometry/fig0190.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-121.html" rel="nofollow">#Point</a> | <a href="tag-97.html" rel="nofollow">#Line</a> | <a href="tag-122.html" rel="nofollow">#Parallel</a> | <a href="tag-62.html" rel="nofollow">#Transform/scale/shift/rotate</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa5e7f4b680075b8fc526f855c0d019830" value="Hide All Codes"><input type="button" class="hst" id="btn9271ac5e09f23a8f845a20e46d1e5c45" name="btn9271ac5e09f23a8f845a20e46d1e5c45" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn9271ac5e09f23a8f845a20e46d1e5c45">
+<span></span><span class="nf">unitsize</span><span class="p">(</span><span class="mi">1</span><span class="nv">cm</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nv">dotfactor</span><span class="o">*=</span><span class="mf">1.5</span><span class="p">;</span>
+<span class="nf">linemargin</span><span class="o">=</span><span class="mi">5</span><span class="nv">mm</span><span class="p">;</span>
+
+<span class="c">// currentcoordsys=cartesiansystem((2,1),i=(1,0.5),j=(-1,1));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span><span class="o">-</span><span class="mi">3</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">),</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">2</span><span class="p">);</span>
+
+<span class="kt">line</span><span class="w"> </span><span class="n">l1</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">B</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">SE</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nv">NW</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="line" signature="line(real,point)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">line</span><span class="w"> </span><span class="n">l2</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span><span class="n">C</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">l2</span><span class="p">,</span><span class="nv">blue</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$C$"</span><span class="p">,</span><span class="n">C</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="nf">relpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">C</span><span class="p">,</span><span class="mf">0.6</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$M$"</span><span class="p">,</span><span class="n">M</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="transform" signature="projection(line,line,bool)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">P</span><span class="o">=</span><span class="nf">projection</span><span class="p">(</span><span class="n">l1</span><span class="p">,</span><span class="n">l2</span><span class="p">)</span><span class="o">*</span><span class="n">M</span><span class="p">;</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$P$"</span><span class="p">,</span><span class="n">P</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">line</span><span class="p">(</span><span class="n">M</span><span class="p">,</span><span class="n">P</span><span class="p">),</span><span class="nv">blue</span><span class="o">+</span><span class="nv">dashed</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">box</span><span class="p">((</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="o">-</span><span class="mi">5</span><span class="p">),(</span><span class="mi">5</span><span class="p">,</span><span class="mi">5</span><span class="p">)),</span><span class="nf">invisible</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="geometry-fig020" id="geometry-fig020" href="#geometry-fig020"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/1da1b63d85c04cae13a8543836f669a9.webp" alt="Figure geometry 020 Generated with Asymptote" loading="lazy" width="340" height="232"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 020: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0200.asy">
+              Show geometry/fig0200.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-119.html" rel="nofollow">#Coords system</a> | <a href="tag-121.html" rel="nofollow">#Point</a> | <a href="tag-97.html" rel="nofollow">#Line</a> | <a href="tag-122.html" rel="nofollow">#Parallel</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsae6de06f4f7b2a26af3fa483082c57290" value="Hide All Codes"><input type="button" class="hst" id="btn1da1b63d85c04cae13a8543836f669a9" name="btn1da1b63d85c04cae13a8543836f669a9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn1da1b63d85c04cae13a8543836f669a9">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nv">dotfactor</span><span class="o">*=</span><span class="mf">1.5</span><span class="p">;</span>
+
+<span class="nv">currentcoordsys</span><span class="o">=</span><span class="nf">cartesiansystem</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="n">i</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="n">j</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">4</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+<span class="kt">line</span><span class="w"> </span><span class="n">l1</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">B</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">l1</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">B</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mi">2</span><span class="p">);</span>
+<span class="kt">line</span><span class="w"> </span><span class="n">l2</span><span class="o">=</span><span class="nf">line</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="n">D</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">l2</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$C$"</span><span class="p">,</span><span class="n">C</span><span class="p">,</span><span class="nv">S</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$D$"</span><span class="p">,</span><span class="n">D</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mf">0.5</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$M$"</span><span class="p">,</span><span class="n">M</span><span class="p">,</span><span class="mf">0.8</span><span class="o">*</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="point[]" signature="sameside(point,line,line)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">point</span><span class="p">[]</span><span class="w"> </span><span class="n">Ms</span><span class="o">=</span><span class="nf">sameside</span><span class="p">(</span><span class="n">M</span><span class="p">,</span><span class="n">l1</span><span class="p">,</span><span class="n">l2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">M</span><span class="o">--</span><span class="n">Ms</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">M</span><span class="o">--</span><span class="n">Ms</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="mf">0.8</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="n">Ms</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">Ms</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="mf">0.8</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">P</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$P$"</span><span class="p">,</span><span class="n">P</span><span class="p">,</span><span class="nv">S</span><span class="p">,</span><span class="nv">blue</span><span class="p">);</span>
+
+<span class="nf">point</span><span class="p">[]</span><span class="w"> </span><span class="n">Ps</span><span class="o">=</span><span class="nf">sameside</span><span class="p">(</span><span class="n">P</span><span class="p">,</span><span class="n">l1</span><span class="p">,</span><span class="n">l2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">P</span><span class="o">--</span><span class="n">Ps</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">P</span><span class="o">--</span><span class="n">Ps</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="nv">blue</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="n">Ps</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">Ps</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="nv">blue</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">Q</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="mf">1.5</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$Q$"</span><span class="p">,</span><span class="n">Q</span><span class="p">,</span><span class="nv">N</span><span class="p">,</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="nf">point</span><span class="p">[]</span><span class="w"> </span><span class="n">Qs</span><span class="o">=</span><span class="nf">sameside</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span><span class="n">l1</span><span class="p">,</span><span class="n">l2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Q</span><span class="o">--</span><span class="n">Qs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">Q</span><span class="o">--</span><span class="n">Qs</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="nv">green</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="n">Qs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">^^</span><span class="n">Qs</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="nv">green</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

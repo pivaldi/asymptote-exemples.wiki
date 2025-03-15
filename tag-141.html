@@ -1,0 +1,69 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Slopefield -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Slopefield #141</h1>
+<a class="permalink" name="graph-fig032" id="graph-fig032" href="#graph-fig032"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="graph/15e5ac0eb1048bd5c311ffc0606c6374.webp" alt="Figure graph 032 Generated with Asymptote" loading="lazy" width="227" height="300"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 032: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/graph/fig0330.asy">
+              Show graph/fig0330.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-8.html" rel="nofollow">Graph.asy</a><br><a href="tag-113.html" rel="nofollow">#Graph</a> | <a href="tag-138.html" rel="nofollow">#Function (drawing)</a> | <a href="tag-143.html" rel="nofollow">#Legend</a> | <a href="tag-101.html" rel="nofollow">#Tex/latex features</a> | <a href="tag-141.html" rel="nofollow">#Slopefield</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa15e5ac0eb1048bd5c311ffc0606c6374" value="Hide All Codes"><input type="button" class="hst" id="btn15e5ac0eb1048bd5c311ffc0606c6374" name="btn15e5ac0eb1048bd5c311ffc0606c6374" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn15e5ac0eb1048bd5c311ffc0606c6374">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">slopefield</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">graph</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">8</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">exp</span><span class="p">(</span><span class="o">-</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">);}</span>
+<span class="nf">defaultpen</span><span class="p">();</span>
+
+<span class="nf">xlimits</span><span class="p">(</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span><span class="w">  </span>
+<span class="nf">ylimits</span><span class="p">(</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span><span class="w">  </span>
+<span class="nf">yaxis</span><span class="p">(</span><span class="w"> </span><span class="s">"$y$"</span><span class="w"> </span><span class="p">,</span><span class="nf">LeftRight</span><span class="p">,</span><span class="w"> </span><span class="nf">RightTicks</span><span class="p">);</span>
+<span class="nf">xaxis</span><span class="p">(</span><span class="w"> </span><span class="s">"$x$"</span><span class="p">,</span><span class="w"> </span><span class="nf">Ticks</span><span class="p">());</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">graph</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="s">"$x\longmapsto{}e^{-x^2}$"</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">curve</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="n">f</span><span class="p">,(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="mi">1</span><span class="p">,</span><span class="mi">10</span><span class="p">)),</span><span class="nf">linecap</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">+</span><span class="nv">red</span><span class="p">,</span><span class="s">"$\displaystyle x\longmapsto\int_{0}^{x}e^{-t^2}\;dt$"</span><span class="p">);</span>
+
+<span class="c">//Test with three values calculated with Maxima:</span>
+<span class="nf">dot</span><span class="p">((</span><span class="mf">.25</span><span class="p">,</span><span class="mf">0.13816319508411845</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="nv">pi</span><span class="p">))</span><span class="o">^^</span><span class="p">(</span><span class="mf">.5</span><span class="w"> </span><span class="p">,</span><span class="w"> </span><span class="mf">0.26024993890652326</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="nv">pi</span><span class="p">)));</span>
+<span class="nf">dot</span><span class="p">((</span><span class="mf">.75</span><span class="p">,</span><span class="w"> </span><span class="mf">0.3555778168267576</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="nv">pi</span><span class="p">)));</span>
+
+<span class="nf">attach</span><span class="p">(</span><span class="nf">legend</span><span class="p">(),</span><span class="nf">point</span><span class="p">(</span><span class="mi">10</span><span class="nv">S</span><span class="p">),</span><span class="mi">30</span><span class="nv">S</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

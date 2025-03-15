@@ -1,0 +1,66 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Inversion -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Inversion #132</h1>
+<a class="permalink" name="geometry-fig117" id="geometry-fig117" href="#geometry-fig117"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/029aea86c1e509f8045c51fe42f4ed07.webp" alt="Figure geometry 117 Generated with Asymptote" loading="lazy" width="424" height="424"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 117: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig1170.asy">
+              Show geometry/fig1170.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-132.html" rel="nofollow">#Inversion</a> | <a href="tag-78.html" rel="nofollow">#Shipout</a> | <a href="tag-79.html" rel="nofollow">#Bbox</a> | <a href="tag-64.html" rel="nofollow">#Circle</a> | <a href="tag-97.html" rel="nofollow">#Line</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsadf261db47e7b06d078246dbcad553f18" value="Hide All Codes"><input type="button" class="hst" id="btn029aea86c1e509f8045c51fe42f4ed07" name="btn029aea86c1e509f8045c51fe42f4ed07" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn029aea86c1e509f8045c51fe42f4ed07">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span><span class="w"> </span><span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="kt">inversion</span><span class="w"> </span><span class="n">inv</span><span class="o">=</span><span class="nf">inversion</span><span class="p">(</span><span class="mi">1</span><span class="p">,(</span><span class="o">-</span><span class="mf">3.6</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">g1</span><span class="o">=</span><span class="n">inv</span><span class="o">*</span><span class="nf">line</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">)),</span>
+<span class="n">g2</span><span class="o">=</span><span class="n">inv</span><span class="o">*</span><span class="nf">line</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+<span class="nf">fill</span><span class="p">(</span><span class="n">g1</span><span class="p">,</span><span class="mf">0.91</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g1</span><span class="p">,</span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">));</span>
+<span class="nf">unfill</span><span class="p">(</span><span class="n">g2</span><span class="p">);</span><span class="w"> </span><span class="c">//draw(g2,linewidth(bp));</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="o">=</span><span class="mi">40</span><span class="p">;</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=-</span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kt">path</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">inv</span><span class="o">*</span><span class="nf">circle</span><span class="p">((</span><span class="nf">point</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="o">*</span><span class="n">i</span><span class="p">),</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">  </span><span class="nf">fill</span><span class="p">(</span><span class="n">g</span><span class="p">,(</span><span class="mi">1</span><span class="o">-</span><span class="nf">abs</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="o">/</span><span class="n">n</span><span class="p">)</span><span class="o">*</span><span class="nv">orange</span><span class="p">);</span>
+<span class="w">  </span><span class="c">// draw(g,bp+0.8*orange); //draw(g,black);</span>
+<span class="p">}</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">5</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">(</span><span class="nf">rgb</span><span class="p">(</span><span class="mf">0.95</span><span class="p">,</span><span class="mf">0.95</span><span class="p">,</span><span class="mf">0.7</span><span class="p">))));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

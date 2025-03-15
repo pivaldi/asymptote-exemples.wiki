@@ -1,0 +1,777 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Random -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Random #106</h1>
+<a class="permalink" name="fractales-fig006" id="fractales-fig006" href="#fractales-fig006"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="fractales/969e3fa02de8986fc956a7a5b4a6cc19.webp" alt="Figure fractales 006 Generated with Asymptote" loading="lazy" width="284" height="201"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 006: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/fractales/fig0060.asy">
+              Show fractales/fig0060.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-4.html" rel="nofollow">Fractals</a><br><a href="tag-114.html" rel="nofollow">#Fractals</a> | <a href="tag-188.html" rel="nofollow">#Recursion</a> | <a href="tag-106.html" rel="nofollow">#Random</a> | <a href="tag-99.html" rel="nofollow">#Function (creating)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa969e3fa02de8986fc956a7a5b4a6cc19" value="Hide All Codes"><input type="button" class="hst" id="btn969e3fa02de8986fc956a7a5b4a6cc19" name="btn969e3fa02de8986fc956a7a5b4a6cc19" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn969e3fa02de8986fc956a7a5b4a6cc19">
+<span></span><span class="c">//From documentation of Asymptote</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="c">// Draw Sierpinski triangle with top vertex A, side s, and depth q.</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">Sierpinski</span><span class="p">(</span><span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">q</span><span class="p">,</span>
+<span class="w">                </span><span class="kt">bool</span><span class="w"> </span><span class="nv">top</span><span class="o">=</span><span class="k">true</span><span class="p">,</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">randcolor</span><span class="o">=</span><span class="k">false</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="n">A</span><span class="o">-</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="n">s</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="n">B</span><span class="o">+</span><span class="n">s</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">top</span><span class="p">)</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="o">--</span><span class="n">C</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">randcolor</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nf">filldraw</span><span class="p">((</span><span class="n">A</span><span class="o">+</span><span class="n">B</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="p">(</span><span class="n">B</span><span class="o">+</span><span class="n">C</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="p">(</span><span class="n">A</span><span class="o">+</span><span class="n">C</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span>
+<span class="w">             </span><span class="p">(</span><span class="mf">.33</span><span class="o">*</span><span class="nf">rand</span><span class="p">()</span><span class="o">/</span><span class="nv">randMax</span><span class="o">*</span><span class="nv">red</span><span class="o">+</span><span class="mf">.33</span><span class="o">*</span><span class="nf">rand</span><span class="p">()</span><span class="o">/</span><span class="nv">randMax</span><span class="o">*</span><span class="nv">green</span><span class="o">+</span><span class="mf">.33</span><span class="o">*</span><span class="nf">rand</span><span class="p">()</span><span class="o">/</span><span class="nv">randMax</span><span class="o">*</span><span class="nv">blue</span><span class="p">));</span>
+<span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="nf">draw</span><span class="p">((</span><span class="n">A</span><span class="o">+</span><span class="n">B</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="p">(</span><span class="n">B</span><span class="o">+</span><span class="n">C</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="p">(</span><span class="n">A</span><span class="o">+</span><span class="n">C</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="n">q</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">Sierpinski</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">s</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">q</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="k">false</span><span class="p">,</span><span class="n">randcolor</span><span class="p">);</span>
+<span class="w">    </span><span class="n">Sierpinski</span><span class="p">((</span><span class="n">A</span><span class="o">+</span><span class="n">B</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">s</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">q</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="k">false</span><span class="p">,</span><span class="n">randcolor</span><span class="p">);</span>
+<span class="w">    </span><span class="n">Sierpinski</span><span class="p">((</span><span class="n">A</span><span class="o">+</span><span class="n">C</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">s</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">q</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="k">false</span><span class="p">,</span><span class="n">randcolor</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="n">Sierpinski</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="n">randcolor</span><span class="o">=</span><span class="k">true</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig001" id="randomwalk-fig001" href="#randomwalk-fig001"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/944ca10e2409990eb6be31699153fa7a.webp" alt="Figure randomwalk 001 Generated with Asymptote" loading="lazy" width="502" height="509"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 001: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0010.asy">
+              Show randomwalk/fig0010.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a> | <a href="tag-99.html" rel="nofollow">#Function (creating)</a> | <a href="tag-112.html" rel="nofollow">#Array</a> | <a href="tag-61.html" rel="nofollow">#Loop/for/while</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa004d958e9dbf78692ff7d5bf598755a8" value="Hide All Codes"><input type="button" class="hst" id="btn944ca10e2409990eb6be31699153fa7a" name="btn944ca10e2409990eb6be31699153fa7a" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn944ca10e2409990eb6be31699153fa7a">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="c">// The available directions of steps</span>
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="nf">X</span><span class="p">,</span><span class="o">-</span><span class="nf">X</span><span class="p">,</span><span class="nf">Y</span><span class="p">,</span><span class="o">-</span><span class="nf">Y</span><span class="p">,</span><span class="nf">Z</span><span class="p">,</span><span class="o">-</span><span class="nf">Z</span><span class="p">};</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Return the nodes of the path</span>
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randPath</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="mf">1e10</span><span class="o">*</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">int</span><span class="w"> </span><span class="n">R</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">R</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">dirs</span><span class="p">[</span><span class="n">R</span><span class="p">];</span>
+<span class="w">    </span><span class="n">randPath</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randPath</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">drawWalk</span><span class="p">(</span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nv">white</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span><span class="nf">abs</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">rand</span><span class="p">,</span><span class="mi">50000</span><span class="p">),</span><span class="nv">cyan</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig002" id="randomwalk-fig002" href="#randomwalk-fig002"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/152153a0fec1a4b49b212bdb7a87ac62.webp" alt="Figure randomwalk 002 Generated with Asymptote" loading="lazy" width="509" height="492"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 002: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0020.asy">
+              Show randomwalk/fig0020.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a> | <a href="tag-145.html" rel="nofollow">#Struct</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa3f3b45d9d3cd4fb69c207757e0e21af" value="Hide All Codes"><input type="button" class="hst" id="btn152153a0fec1a4b49b212bdb7a87ac62" name="btn152153a0fec1a4b49b212bdb7a87ac62" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn152153a0fec1a4b49b212bdb7a87ac62">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="c">// The available directions of steps</span>
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="nf">X</span><span class="p">,</span><span class="o">-</span><span class="nf">X</span><span class="p">,</span><span class="nf">Y</span><span class="p">,</span><span class="o">-</span><span class="nf">Y</span><span class="p">,</span><span class="nf">Z</span><span class="p">,</span><span class="o">-</span><span class="nf">Z</span><span class="p">};</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="n">walk</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="n">walk</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">p</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="w">  </span><span class="n">walk</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">dirs</span><span class="p">[</span><span class="n">R</span><span class="p">];</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">p</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="n">R</span><span class="p">]);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">walk</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="n">p</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">drawWalk</span><span class="p">(</span><span class="n">walk</span><span class="w"> </span><span class="n">walk</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="c">// dot(walk.nodes[i],walk.p[i]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span><span class="nf">abs</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">rand</span><span class="p">,</span><span class="mi">50000</span><span class="p">,</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]{</span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="nv">green</span><span class="p">,</span><span class="w"> </span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="nv">purple</span><span class="p">}));</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig003" id="randomwalk-fig003" href="#randomwalk-fig003"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/88bdcd8e8639c690cb9c27f7f3a0e001.webp" alt="Figure randomwalk 003 Generated with Asymptote" loading="lazy" width="289" height="510"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 003: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0030.asy">
+              Show randomwalk/fig0030.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa3e6a3389cf9d7472b943e08002986a99" value="Hide All Codes"><input type="button" class="hst" id="btn88bdcd8e8639c690cb9c27f7f3a0e001" name="btn88bdcd8e8639c690cb9c27f7f3a0e001" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn88bdcd8e8639c690cb9c27f7f3a0e001">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">stats</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="nf">string</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="s">"D"</span><span class="p">,</span><span class="s">"B"</span><span class="p">,</span><span class="s">"F"</span><span class="p">,</span><span class="s">"R"</span><span class="p">,</span><span class="s">"L"</span><span class="p">};</span>
+<span class="c">// U=up, D=down, B=backward, F=forward, R=right, L=left</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randPath</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">udir</span><span class="o">=</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">vdir</span><span class="o">=</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">kdir</span><span class="o">=</span><span class="nf">cross</span><span class="p">(</span><span class="n">udir</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">changedir</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="kt">triple</span><span class="w"> </span><span class="n">axe</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">transform3</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">axe</span><span class="p">);</span>
+<span class="w">    </span><span class="n">udir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">vdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">vdir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">kdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">kdir</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">nextdir</span><span class="p">()</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="n">dirs</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">())];</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"R"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"L"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"U"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"D"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"B"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="n">udir</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">randPath</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">    </span><span class="n">nextdir</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randPath</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="nf">angle</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">drawWalk</span><span class="p">(</span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nv">white</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span><span class="nf">abs</span><span class="p">(</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">M</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">Gaussrand</span><span class="p">,</span><span class="mi">50000</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig004" id="randomwalk-fig004" href="#randomwalk-fig004"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/dad2c3239c7fe06a70b08f68dbf235d3.webp" alt="Figure randomwalk 004 Generated with Asymptote" loading="lazy" width="295" height="509"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 004: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0040.asy">
+              Show randomwalk/fig0040.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7f8ea1f072e8a44d9abc6266f27e858f" value="Hide All Codes"><input type="button" class="hst" id="btndad2c3239c7fe06a70b08f68dbf235d3" name="btndad2c3239c7fe06a70b08f68dbf235d3" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtndad2c3239c7fe06a70b08f68dbf235d3">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">stats</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="n">walk</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">string</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="s">"D"</span><span class="p">,</span><span class="s">"B"</span><span class="p">,</span><span class="s">"F"</span><span class="p">,</span><span class="s">"R"</span><span class="p">,</span><span class="s">"L"</span><span class="p">};</span>
+<span class="c">// U=up, D=down, B=backward, F=forward, R=right, L=left</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">p</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="w">  </span><span class="n">walk</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">udir</span><span class="o">=</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">vdir</span><span class="o">=</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">kdir</span><span class="o">=</span><span class="nf">cross</span><span class="p">(</span><span class="n">udir</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="kt">triple</span><span class="w"> </span><span class="n">axe</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">transform3</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">axe</span><span class="p">);</span>
+<span class="w">    </span><span class="n">udir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">vdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">vdir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">kdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">kdir</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">nextdir</span><span class="p">()</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">rd</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">p</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="nf">rd</span><span class="p">]);</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="n">dirs</span><span class="p">[</span><span class="nf">rd</span><span class="p">];</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"R"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"L"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"U"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"D"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"B"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="n">udir</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">    </span><span class="n">nextdir</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="nf">angle</span><span class="p">,</span><span class="n">p</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">drawWalk</span><span class="p">(</span><span class="n">walk</span><span class="w"> </span><span class="n">walk</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span>
+<span class="w">         </span><span class="nf">abs</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">Gaussrand</span><span class="p">,</span><span class="mi">50000</span><span class="p">,</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nv">red</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">blue</span><span class="p">}));</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig005" id="randomwalk-fig005" href="#randomwalk-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/445b99f691f5298d90d2cec83d81bc38.webp" alt="Figure randomwalk 005 Generated with Asymptote" loading="lazy" width="457" height="509"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0050.asy">
+              Show randomwalk/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa74b6f4dbb00c2b5ccb87f194f3063867" value="Hide All Codes"><input type="button" class="hst" id="btn445b99f691f5298d90d2cec83d81bc38" name="btn445b99f691f5298d90d2cec83d81bc38" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn445b99f691f5298d90d2cec83d81bc38">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">stats</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="n">walk</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">string</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="s">"D"</span><span class="p">,</span><span class="s">"B"</span><span class="p">,</span><span class="s">"F"</span><span class="p">,</span><span class="s">"R"</span><span class="p">,</span><span class="s">"L"</span><span class="p">};</span>
+<span class="c">// U=up, D=down, B=backward, F=forward, R=right, L=left</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">p</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="w">  </span><span class="n">walk</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">udir</span><span class="o">=</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">vdir</span><span class="o">=</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">kdir</span><span class="o">=</span><span class="nf">cross</span><span class="p">(</span><span class="n">udir</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="kt">triple</span><span class="w"> </span><span class="n">axe</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">transform3</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">axe</span><span class="p">);</span>
+<span class="w">    </span><span class="n">udir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">vdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">vdir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">kdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">kdir</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">nextdir</span><span class="p">()</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">rd</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">p</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="nf">rd</span><span class="p">]);</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="n">dirs</span><span class="p">[</span><span class="nf">rd</span><span class="p">];</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"R"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"L"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"U"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"D"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"B"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="n">udir</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">    </span><span class="n">nextdir</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="nf">angle</span><span class="p">,</span><span class="n">p</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">drawWalk</span><span class="p">(</span><span class="n">walk</span><span class="w"> </span><span class="n">walk</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span>
+<span class="w">         </span><span class="nf">abs</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">Gaussrand</span><span class="p">,</span><span class="mi">1000</span><span class="p">,</span><span class="mi">60</span><span class="p">,</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nv">red</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">blue</span><span class="p">}));</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig006" id="randomwalk-fig006" href="#randomwalk-fig006"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/b4d3997d91bc009b81b9c0368c568610.webp" alt="Figure randomwalk 006 Generated with Asymptote" loading="lazy" width="432" height="509"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 006: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0060.asy">
+              Show randomwalk/fig0060.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa1191c8f100a960876074dcd8509d556" value="Hide All Codes"><input type="button" class="hst" id="btnb4d3997d91bc009b81b9c0368c568610" name="btnb4d3997d91bc009b81b9c0368c568610" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnb4d3997d91bc009b81b9c0368c568610">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">stats</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="n">walk</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">string</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="s">"D"</span><span class="p">,</span><span class="s">"B"</span><span class="p">,</span><span class="s">"F"</span><span class="p">,</span><span class="s">"R"</span><span class="p">,</span><span class="s">"L"</span><span class="p">};</span>
+<span class="c">// U=up, D=down, B=backward, F=forward, R=right, L=left</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">p</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="w">  </span><span class="n">walk</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">udir</span><span class="o">=</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">vdir</span><span class="o">=</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">kdir</span><span class="o">=</span><span class="nf">cross</span><span class="p">(</span><span class="n">udir</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="kt">triple</span><span class="w"> </span><span class="n">axe</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">transform3</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">axe</span><span class="p">);</span>
+<span class="w">    </span><span class="n">udir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">vdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">vdir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">kdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">kdir</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">nextdir</span><span class="p">()</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">rd</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">p</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="nf">rd</span><span class="p">]);</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="n">dirs</span><span class="p">[</span><span class="nf">rd</span><span class="p">];</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"R"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"L"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"U"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"D"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"B"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="n">udir</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">    </span><span class="n">nextdir</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="nf">angle</span><span class="p">,</span><span class="n">p</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">drawWalk</span><span class="p">(</span><span class="n">walk</span><span class="w"> </span><span class="n">walk</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span>
+<span class="w">         </span><span class="nf">abs</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">Gaussrand</span><span class="p">,</span><span class="mi">10000</span><span class="p">,</span><span class="mi">60</span><span class="p">,</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nv">red</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">blue</span><span class="p">}));</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="randomwalk-fig007" id="randomwalk-fig007" href="#randomwalk-fig007"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="randomwalk/ad7038b395fcbb8f0c93ad4a8415ecc7.webp" alt="Figure randomwalk 007 Generated with Asymptote" loading="lazy" width="466" height="509"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 007: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/randomwalk/fig0070.asy">
+              Show randomwalk/fig0070.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-14.html" rel="nofollow">Random Walk (3D)</a><br><a href="tag-106.html" rel="nofollow">#Random</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa4a2d11c2c612e746b004f0977c06b0e0" value="Hide All Codes"><input type="button" class="hst" id="btnad7038b395fcbb8f0c93ad4a8415ecc7" name="btnad7038b395fcbb8f0c93ad4a8415ecc7" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnad7038b395fcbb8f0c93ad4a8415ecc7">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+
+<span class="k">struct</span><span class="w"> </span><span class="n">walk</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">nodes</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">string</span><span class="p">[]</span><span class="w"> </span><span class="n">dirs</span><span class="o">=</span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="s">"D"</span><span class="p">,</span><span class="s">"B"</span><span class="p">,</span><span class="s">"F"</span><span class="p">,</span><span class="s">"R"</span><span class="p">,</span><span class="s">"L"</span><span class="p">};</span>
+<span class="c">// U=up, D=down, F=forward, R=right, L=left</span>
+<span class="n">dirs</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+
+<span class="c">// Comput the nodes of the path</span>
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">p</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="w">  </span><span class="n">walk</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">udir</span><span class="o">=</span><span class="nf">Z</span><span class="p">,</span><span class="w"> </span><span class="n">vdir</span><span class="o">=</span><span class="nf">X</span><span class="p">,</span><span class="w"> </span><span class="n">kdir</span><span class="o">=</span><span class="nf">cross</span><span class="p">(</span><span class="n">udir</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">pos</span><span class="o">=</span><span class="n">O</span><span class="p">,</span><span class="w"> </span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="kt">triple</span><span class="w"> </span><span class="n">axe</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">transform3</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">axe</span><span class="p">);</span>
+<span class="w">    </span><span class="n">udir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">vdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">vdir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">kdir</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">kdir</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">nextdir</span><span class="p">()</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="nf">rd</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">Srnd</span><span class="p">());</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">p</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="nf">rd</span><span class="p">]);</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="n">dirs</span><span class="p">[</span><span class="nf">rd</span><span class="p">];</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"R"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"L"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">kdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"U"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"D"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="o">-</span><span class="nf">angle</span><span class="p">,</span><span class="n">vdir</span><span class="p">);</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">R</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"B"</span><span class="p">)</span><span class="w"> </span><span class="n">changedir</span><span class="p">(</span><span class="mi">180</span><span class="p">,</span><span class="n">udir</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">tpos</span><span class="o">=</span><span class="n">pos</span><span class="o">+</span><span class="n">udir</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ow</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">tpos</span><span class="p">);</span>
+<span class="w">    </span><span class="n">pos</span><span class="o">=</span><span class="n">tpos</span><span class="p">;</span>
+<span class="w">    </span><span class="n">nextdir</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">ow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">walk</span><span class="w"> </span><span class="nf">randWalk</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">Srnd</span><span class="p">(),</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="p">{</span><span class="nv">currentpen</span><span class="p">})</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">Srnd</span><span class="p">();}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">randWalk</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="nf">angle</span><span class="p">,</span><span class="n">p</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">drawWalk</span><span class="p">(</span><span class="n">walk</span><span class="w"> </span><span class="n">walk</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">camera</span><span class="o">=</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="nv">infinity</span><span class="p">)</span>
+<span class="w">    </span><span class="n">camera</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="nf">abs</span><span class="p">(</span><span class="nf">minbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)),</span><span class="nf">abs</span><span class="p">(</span><span class="nf">maxbound</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">)));</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[][]</span><span class="w"> </span><span class="n">depth</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">camera</span><span class="o">-</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]));</span>
+<span class="w">    </span><span class="n">depth</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">,</span><span class="n">i</span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">depth</span><span class="o">=</span><span class="nf">sort</span><span class="p">(</span><span class="n">depth</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">])];</span>
+<span class="w">  </span><span class="kt">triple</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="nf">round</span><span class="p">(</span><span class="n">depth</span><span class="p">[</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="mi">1</span><span class="p">)];</span>
+<span class="w">  </span><span class="c">// Draw from farthest to nearest</span>
+<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="n">depth</span><span class="p">.</span><span class="nf">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="n">depth</span><span class="p">.</span><span class="n">pop</span><span class="p">();</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="nf">round</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">--</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">],</span>
+<span class="w">         </span><span class="nf">abs</span><span class="p">(</span><span class="n">walk</span><span class="p">.</span><span class="n">nodes</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="nf">abs</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">walk</span><span class="p">.</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">18</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="n">drawWalk</span><span class="p">(</span><span class="n">randWalk</span><span class="p">(</span><span class="nf">rand</span><span class="p">,</span><span class="mi">10000</span><span class="p">,</span><span class="mi">60</span><span class="p">,</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nv">red</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">blue</span><span class="p">}));</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Margin -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Margin #93</h1>
+<a class="permalink" name="generalities-fig088" id="generalities-fig088" href="#generalities-fig088"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="generalities/44c079b81dc8a8b5d097998c74140914.webp" alt="Figure generalities 088 Generated with Asymptote" loading="lazy" width="176" height="114"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 088: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/generalities/fig0880.asy">
+              Show generalities/fig0880.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-5.html" rel="nofollow">Generalities</a><br><a href="tag-98.html" rel="nofollow">#Basis</a> | <a href="tag-92.html" rel="nofollow">#Defaultpen</a> | <a href="tag-71.html" rel="nofollow">#Point/Dot</a> | <a href="tag-62.html" rel="nofollow">#Transform/scale/shift/rotate</a> | <a href="tag-75.html" rel="nofollow">#Arrows/Bars</a> | <a href="tag-93.html" rel="nofollow">#Margin</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa44c079b81dc8a8b5d097998c74140914" value="Hide All Codes"><input type="button" class="hst" id="btn44c079b81dc8a8b5d097998c74140914" name="btn44c079b81dc8a8b5d097998c74140914" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn44c079b81dc8a8b5d097998c74140914">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">4</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">line</span><span class="o">=</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">;</span>
+<span class="kt">transform</span><span class="w"> </span><span class="n">TD</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="nv">cm</span><span class="p">);</span>
+<span class="kt">transform</span><span class="w"> </span><span class="n">TR</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="mf">2.5</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">defaultpen</span><span class="p">(</span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">3</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$AB$"</span><span class="p">,</span><span class="nf">line</span><span class="p">,</span><span class="mf">.8</span><span class="nv">red</span><span class="p">,</span><span class="nf">Arrows</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">));</span><span class="w">  </span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">B</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$AB$"</span><span class="p">,</span><span class="n">TD</span><span class="o">*</span><span class="nf">line</span><span class="p">,</span><span class="mf">.8</span><span class="nv">red</span><span class="p">,</span><span class="nf">Arrows</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">),</span><span class="nf">PenMargins</span><span class="p">);</span><span class="w">  </span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">TD</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">TD</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$AB$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">2</span><span class="o">*</span><span class="nf">line</span><span class="p">,</span><span class="mf">.8</span><span class="nv">red</span><span class="p">,</span><span class="nf">Arrows</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">),</span><span class="nf">DotMargins</span><span class="p">);</span><span class="w">  </span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">2</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="nv">dotfactor</span><span class="o">*</span><span class="nv">NW</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">2</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="nv">dotfactor</span><span class="o">*</span><span class="nv">NE</span><span class="p">);</span>
+
+<span class="nf">margin</span><span class="w"> </span><span class="n">BigMargins</span><span class="o">=</span><span class="nf">Margin</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$AB$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">3</span><span class="o">*</span><span class="nf">line</span><span class="p">,</span><span class="mf">.8</span><span class="nv">red</span><span class="p">,</span><span class="nf">Arrows</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">),</span><span class="n">BigMargins</span><span class="p">);</span><span class="w">  </span>
+<span class="nf">draw</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">3</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="s">"$B$"</span><span class="p">,</span><span class="n">TD</span><span class="o">^</span><span class="mi">3</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="nv">N</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="generalities-fig089" id="generalities-fig089" href="#generalities-fig089"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="generalities/f73923e866cecfa1739894a459182787.webp" alt="Figure generalities 089 Generated with Asymptote" loading="lazy" width="170" height="170"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 089: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/generalities/fig0890.asy">
+              Show generalities/fig0890.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-5.html" rel="nofollow">Generalities</a><br><a href="tag-98.html" rel="nofollow">#Basis</a> | <a href="tag-94.html" rel="nofollow">#Deferred drawing</a> | <a href="tag-75.html" rel="nofollow">#Arrows/Bars</a> | <a href="tag-83.html" rel="nofollow">#Labelmargin</a> | <a href="tag-93.html" rel="nofollow">#Margin</a> | <a href="tag-86.html" rel="nofollow">#Picture</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsae9bf36d5b2bda3b1160e167e6414b98d" value="Hide All Codes"><input type="button" class="hst" id="btnf73923e866cecfa1739894a459182787" name="btnf73923e866cecfa1739894a459182787" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnf73923e866cecfa1739894a459182787">
+<span></span><span class="c">//From documentation of Asymptote</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">6</span><span class="nv">cm</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">distance</span><span class="p">(</span><span class="kt">picture</span><span class="w"> </span><span class="n">pic</span><span class="o">=</span><span class="nv">currentpicture</span><span class="p">,</span><span class="w"> </span><span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="kt">Label</span><span class="w"> </span><span class="n">L</span><span class="o">=</span><span class="s">""</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">n</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="kt">pen</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nv">currentpen</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="mi">3</span><span class="nv">mm</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">guide</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">transform</span><span class="w"> </span><span class="n">T</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="o">-</span><span class="n">n</span><span class="o">*</span><span class="n">d</span><span class="o">*</span><span class="nf">unit</span><span class="p">(</span><span class="n">B</span><span class="o">-</span><span class="n">A</span><span class="p">)</span><span class="o">*</span><span class="nv">I</span><span class="p">);</span>
+<span class="w">  </span><span class="n">pic</span><span class="p">.</span><span class="nf">add</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">void</span><span class="p">(</span><span class="kt">frame</span><span class="w"> </span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="kt">transform</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">guide</span><span class="w"> </span><span class="n">G</span><span class="o">=</span><span class="n">T</span><span class="o">*</span><span class="n">t</span><span class="o">*</span><span class="n">g</span><span class="p">;</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">G</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="nf">Arrows</span><span class="p">(</span><span class="nv">NoFill</span><span class="p">),</span><span class="w"> </span><span class="nf">Bars</span><span class="p">,</span><span class="w"> </span><span class="nf">PenMargins</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">label</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">L</span><span class="p">,</span><span class="w"> </span><span class="nf">midpoint</span><span class="p">(</span><span class="n">G</span><span class="p">),</span><span class="w"> </span><span class="nf">UnFill</span><span class="p">(</span><span class="mi">1</span><span class="p">));</span>
+<span class="w">    </span><span class="nf">add</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="n">opic</span><span class="p">.</span><span class="nf">fit</span><span class="p">());</span>
+<span class="w">  </span><span class="p">});</span>
+<span class="w">  </span><span class="n">pic</span><span class="p">.</span><span class="n">addBox</span><span class="p">(</span><span class="nf">min</span><span class="p">(</span><span class="n">g</span><span class="p">),</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="n">g</span><span class="p">),</span><span class="w"> </span><span class="n">T</span><span class="o">*</span><span class="nf">min</span><span class="p">(</span><span class="n">p</span><span class="p">),</span><span class="w"> </span><span class="n">T</span><span class="o">*</span><span class="nf">max</span><span class="p">(</span><span class="n">p</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span>
+
+<span class="nf">dot</span><span class="p">(</span><span class="n">A</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="n">B</span><span class="p">);</span>
+<span class="nf">distance</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="nf">Label</span><span class="p">(</span><span class="s">"$\ell$"</span><span class="p">,</span><span class="w"> </span><span class="nf">Rotate</span><span class="p">(</span><span class="nf">dir</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">))),</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="generalities-fig166" id="generalities-fig166" href="#generalities-fig166"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="generalities/237d06cea470e958be4927dee578a6b4.webp" alt="Figure generalities 166 Generated with Asymptote" loading="lazy" width="282" height="144"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 166: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/generalities/fig1670.asy">
+              Show generalities/fig1670.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-5.html" rel="nofollow">Generalities</a><br><a href="tag-98.html" rel="nofollow">#Basis</a> | <a href="tag-68.html" rel="nofollow">#Path</a> | <a href="tag-70.html" rel="nofollow">#Length</a> | <a href="tag-93.html" rel="nofollow">#Margin</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa237d06cea470e958be4927dee578a6b4" value="Hide All Codes"><input type="button" class="hst" id="btn237d06cea470e958be4927dee578a6b4" name="btn237d06cea470e958be4927dee578a6b4" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn237d06cea470e958be4927dee578a6b4">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="n">apath</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">)..(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">)..(</span><span class="mi">2</span><span class="p">,</span><span class="mf">.5</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">0</span><span class="p">)};</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">l</span><span class="o">=</span><span class="nf">arclength</span><span class="p">(</span><span class="n">apath</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">step</span><span class="o">=</span><span class="n">l</span><span class="o">/</span><span class="mi">15</span><span class="p">;</span>
+
+<span class="nf">path</span><span class="w"> </span><span class="nf">arcpath</span><span class="p">(</span><span class="kt">path</span><span class="w"> </span><span class="n">apath</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">t1</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">t2</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">subpath</span><span class="p">(</span><span class="n">apath</span><span class="p">,</span><span class="w"> </span><span class="nf">arctime</span><span class="p">(</span><span class="n">apath</span><span class="p">,</span><span class="n">t1</span><span class="p">),</span><span class="w"> </span><span class="nf">arctime</span><span class="p">(</span><span class="n">apath</span><span class="p">,</span><span class="n">t2</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="k">for</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;</span><span class="n">l</span><span class="o">-</span><span class="nf">step</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">+=</span><span class="nf">step</span><span class="p">)</span>
+<span class="w">  </span><span class="nf">draw</span><span class="p">(</span><span class="n">arcpath</span><span class="p">(</span><span class="n">apath</span><span class="p">,</span><span class="n">i</span><span class="p">,</span><span class="n">i</span><span class="o">+</span><span class="nf">step</span><span class="p">),</span><span class="mi">4</span><span class="nv">bp</span><span class="o">+</span><span class="p">(</span><span class="n">i</span><span class="o">/</span><span class="n">l</span><span class="o">*</span><span class="nv">red</span><span class="o">+</span><span class="p">(</span><span class="n">l</span><span class="o">-</span><span class="n">i</span><span class="p">)</span><span class="o">/</span><span class="n">l</span><span class="o">*</span><span class="nv">blue</span><span class="p">),</span><span class="nf">PenMargins</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">apath</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

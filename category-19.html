@@ -1,0 +1,1000 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Tube.asy -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery for Category Tube.asy #19</h1>
+<a class="permalink" name="tube-fig001" id="tube-fig001" href="#tube-fig001"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/57fa19faab3171f18af1cec75fa34dff.webp" alt="Figure tube 001 Generated with Asymptote" loading="lazy" width="341" height="264"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 001: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0010.asy">
+              Show tube/fig0010.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa57fa19faab3171f18af1cec75fa34dff" value="Hide All Codes"><input type="button" class="hst" id="btn57fa19faab3171f18af1cec75fa34dff" name="btn57fa19faab3171f18af1cec75fa34dff" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn57fa19faab3171f18af1cec75fa34dff">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+
+<span class="c">// The tube's section used is a path (here an U);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">90</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nv">N</span><span class="o">+</span><span class="nv">W</span><span class="o">--</span><span class="nv">W</span><span class="o">--</span><span class="nv">E</span><span class="o">--</span><span class="nv">N</span><span class="o">+</span><span class="nv">E</span><span class="p">);</span>
+
+<span class="c">// The tubed curve (yellow tube) has three nodes joined with cubic spline:</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="mi">20</span><span class="nf">X</span><span class="p">)</span><span class="o">*</span><span class="nf">scale</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">20</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nf">X</span><span class="p">..</span><span class="nf">Y</span><span class="p">..</span><span class="nf">X</span><span class="o">+</span><span class="nf">Y</span><span class="p">..</span><span class="k">cycle</span><span class="p">);</span>
+
+<span class="c">// A tube is a surface, here the tube is drawn in yellow with purple meshes.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">section</span><span class="p">),</span><span class="w"> </span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">purple</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+<span class="c">// The tubed curve (purple tube) has three nodes joined with linear segments:</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">20</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nf">X</span><span class="o">--</span><span class="nf">Y</span><span class="o">--</span><span class="p">(</span><span class="nf">X</span><span class="o">+</span><span class="nf">Y</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+
+<span class="c">// Here the tube is drawn in purple with yellow meshes.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">scale</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">*</span><span class="nf">section</span><span class="p">),</span><span class="w"> </span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig002" id="tube-fig002" href="#tube-fig002"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/426bda037df7c20b4e11d8633f3ec0b7.webp" alt="Figure tube 002 Generated with Asymptote" loading="lazy" width="284" height="469"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 002: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0020.asy">
+              Show tube/fig0020.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa426bda037df7c20b4e11d8633f3ec0b7" value="Hide All Codes"><input type="button" class="hst" id="btn426bda037df7c20b4e11d8633f3ec0b7" name="btn426bda037df7c20b4e11d8633f3ec0b7" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn426bda037df7c20b4e11d8633f3ec0b7">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">90</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nv">N</span><span class="o">+</span><span class="nv">W</span><span class="o">--</span><span class="nv">W</span><span class="o">--</span><span class="nv">E</span><span class="o">--</span><span class="nv">N</span><span class="o">+</span><span class="nv">E</span><span class="p">);</span>
+
+<span class="c">// The tubed curve has three nodes joined with linear segments.</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">20</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nf">X</span><span class="o">--</span><span class="nf">Y</span><span class="o">--</span><span class="p">(</span><span class="nf">X</span><span class="o">+</span><span class="nf">Y</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+
+<span class="c">// We may use the routine roundedpath in order to obtain rounded corner:</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="nf">roundedpath</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">r</span><span class="o">=</span><span class="mf">0.05</span><span class="p">),</span>
+<span class="w">          </span><span class="nf">section</span><span class="p">,</span>
+<span class="w">          </span><span class="n">corner</span><span class="o">=</span><span class="mi">100</span><span class="p">),</span><span class="w"> </span><span class="c">// Controls the number of elementary tubes at the corners</span>
+<span class="w">     </span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">yellow</span><span class="o">+</span><span class="nf">thin</span><span class="p">());</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig003" id="tube-fig003" href="#tube-fig003"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/c7a6e54a9d2e74101a7376aa4cbbdf99.webp" alt="Figure tube 003 Generated with Asymptote" loading="lazy" width="285" height="426"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 003: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0030.asy">
+              Show tube/fig0030.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsac7a6e54a9d2e74101a7376aa4cbbdf99" value="Hide All Codes"><input type="button" class="hst" id="btnc7a6e54a9d2e74101a7376aa4cbbdf99" name="btnc7a6e54a9d2e74101a7376aa4cbbdf99" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnc7a6e54a9d2e74101a7376aa4cbbdf99">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">180</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="nv">N</span><span class="o">+</span><span class="nv">W</span><span class="o">--</span><span class="nv">W</span><span class="o">--</span><span class="nv">E</span><span class="o">--</span><span class="nv">N</span><span class="o">+</span><span class="nv">E</span><span class="p">);</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="mi">10</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="n">unitcircle3</span><span class="p">;</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="nf">section</span><span class="p">,</span>
+<span class="w">          </span><span class="n">relstep</span><span class="o">=</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">),</span><span class="w"> </span><span class="c">// Fix the sample step of the relative time (reltime) of the elementary tubes.</span>
+<span class="w">     </span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span><span class="w"> </span><span class="nf">dot</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig004" id="tube-fig004" href="#tube-fig004"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/2a8273a7534c224ac4df145f3a65ac54.webp" alt="Figure tube 004 Generated with Asymptote" loading="lazy" width="284" height="472"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 004: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0040.asy">
+              Show tube/fig0040.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa2a8273a7534c224ac4df145f3a65ac54" value="Hide All Codes"><input type="button" class="hst" id="btn2a8273a7534c224ac4df145f3a65ac54" name="btn2a8273a7534c224ac4df145f3a65ac54" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn2a8273a7534c224ac4df145f3a65ac54">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+
+<span class="kt">triple</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">t</span><span class="o">*</span><span class="nf">Z</span><span class="o">+</span><span class="p">(</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">),</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">),</span><span class="mi">0</span><span class="p">)</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">2.7</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">)),</span><span class="w"> </span><span class="nv">purple</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig005" id="tube-fig005" href="#tube-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/0489191323bc3c9064a124a1a9d16974.webp" alt="Figure tube 005 Generated with Asymptote" loading="lazy" width="284" height="472"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0050.asy">
+              Show tube/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa0489191323bc3c9064a124a1a9d16974" value="Hide All Codes"><input type="button" class="hst" id="btn0489191323bc3c9064a124a1a9d16974" name="btn0489191323bc3c9064a124a1a9d16974" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn0489191323bc3c9064a124a1a9d16974">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">t</span><span class="p">;}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">2.7</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+
+<span class="c">// tube.asy defines a "colored path".</span>
+<span class="c">// The value of coloredtype may be coloredSegments or coloredNodes.</span>
+<span class="c">// Here the path scale(0.2)*polygon(5) has fixed colored SEGMENTS.</span>
+<span class="n">coloredpath</span><span class="w"> </span><span class="n">cp</span><span class="o">=</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">section</span><span class="p">,</span>
+<span class="w">                           </span><span class="c">// The array of pens become automatically cyclic.</span>
+<span class="w">                           </span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]{</span><span class="mf">0.8</span><span class="o">*</span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">black</span><span class="p">},</span>
+<span class="w">                           </span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredSegments</span><span class="p">);</span>
+
+<span class="c">// Draw the tube, each SEGMENT of the section is colored.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">cp</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig006" id="tube-fig006" href="#tube-fig006"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/a525cbf107245de93dc5bc476c2fb63a.webp" alt="Figure tube 006 Generated with Asymptote" loading="lazy" width="284" height="472"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 006: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0060.asy">
+              Show tube/fig0060.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa525cbf107245de93dc5bc476c2fb63a" value="Hide All Codes"><input type="button" class="hst" id="btna525cbf107245de93dc5bc476c2fb63a" name="btna525cbf107245de93dc5bc476c2fb63a" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtna525cbf107245de93dc5bc476c2fb63a">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">t</span><span class="p">;}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">2.7</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+
+<span class="c">// Here the path scale(0.2)*polygon(5) has colored NODES.</span>
+<span class="n">coloredpath</span><span class="w"> </span><span class="n">cp</span><span class="o">=</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">section</span><span class="p">,</span>
+<span class="w">                           </span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]{</span><span class="mf">0.8</span><span class="o">*</span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">black</span><span class="p">},</span>
+<span class="w">                           </span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredNodes</span><span class="p">);</span>
+
+<span class="c">// Draw the tube, each NODE of the section is colored.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">cp</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig007" id="tube-fig007" href="#tube-fig007"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/6e02fa21d692b32091df33cd412648a3.webp" alt="Figure tube 007 Generated with Asymptote" loading="lazy" width="284" height="472"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 007: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0070.asy">
+              Show tube/fig0070.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa6e02fa21d692b32091df33cd412648a3" value="Hide All Codes"><input type="button" class="hst" id="btn6e02fa21d692b32091df33cd412648a3" name="btn6e02fa21d692b32091df33cd412648a3" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn6e02fa21d692b32091df33cd412648a3">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">t</span><span class="p">;}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">2.7</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+
+<span class="c">// Define a pen wich depends of a real t. t represent the "reltime" of the path3 p.</span>
+<span class="kt">pen</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">blue</span><span class="p">,</span><span class="mi">1</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="nf">abs</span><span class="p">(</span><span class="n">t</span><span class="o">-</span><span class="mf">0.5</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="c">// Here the section has colored segments (by default) depending to reltime.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">section</span><span class="p">,</span><span class="kt">pen</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig008" id="tube-fig008" href="#tube-fig008"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/a9d5dff5a18b6d2996faac6ccc199ff8.webp" alt="Figure tube 008 Generated with Asymptote" loading="lazy" width="340" height="379"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 008: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0080.asy">
+              Show tube/fig0080.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa9d5dff5a18b6d2996faac6ccc199ff8" value="Hide All Codes"><input type="button" class="hst" id="btna9d5dff5a18b6d2996faac6ccc199ff8" name="btna9d5dff5a18b6d2996faac6ccc199ff8" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtna9d5dff5a18b6d2996faac6ccc199ff8">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="n">q</span><span class="o">=</span><span class="mi">3</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">n</span><span class="o">=</span><span class="n">p</span><span class="o">/</span><span class="n">q</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">b</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">R</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">st2</span><span class="o">=</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="n">st2</span><span class="p">)</span><span class="o">^</span><span class="p">(</span><span class="mf">1.5</span><span class="p">)</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="n">st2</span><span class="o">+</span><span class="n">n</span><span class="o">^</span><span class="mi">4</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">  </span><span class="c">// return -a*(1+st2)^(1.5)/sqrt(1+st2+n^4*cos(n*t)^2); // Signed radius curvature</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">mt</span><span class="o">=</span><span class="n">q</span><span class="o">*</span><span class="mi">2</span><span class="o">*</span><span class="nv">pi</span><span class="p">;</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="n">mt</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..)..</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="n">R</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="n">R</span><span class="p">(</span><span class="mf">0.5</span><span class="o">*</span><span class="nv">pi</span><span class="o">/</span><span class="n">n</span><span class="p">);</span>
+
+<span class="c">// Define a pen depending to the radius curvature of graph(x,y,z) at reltime t</span>
+<span class="kt">pen</span><span class="w"> </span><span class="n">curvaturePen</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">R</span><span class="p">(</span><span class="n">t</span><span class="o">*</span><span class="n">mt</span><span class="p">)</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="n">M</span><span class="o">-</span><span class="n">m</span><span class="p">);</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">blue</span><span class="p">,</span><span class="n">r</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c">// Draw the tube, colors depend of the radius curvature R.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.1</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">,</span><span class="w"> </span><span class="n">curvaturePen</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig009" id="tube-fig009" href="#tube-fig009"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/5915306fee07a9152e0604065327c3c4.webp" alt="Figure tube 009 Generated with Asymptote" loading="lazy" width="284" height="473"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 009: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0090.asy">
+              Show tube/fig0090.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-112.html" rel="nofollow">#Array</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa5915306fee07a9152e0604065327c3c4" value="Hide All Codes"><input type="button" class="hst" id="btn5915306fee07a9152e0604065327c3c4" name="btn5915306fee07a9152e0604065327c3c4" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn5915306fee07a9152e0604065327c3c4">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="n">t</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="nv">pi</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">t</span><span class="p">;}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">2.7</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+
+<span class="c">// Define an array of pen wich depends of a real t. t represent the "reltime" of the path3 p.</span>
+<span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nf">interp</span><span class="p">(</span><span class="nv">blue</span><span class="p">,</span><span class="nv">red</span><span class="p">,</span><span class="n">t</span><span class="p">),</span>
+<span class="w">      </span><span class="nf">interp</span><span class="p">(</span><span class="nv">orange</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,</span><span class="n">t</span><span class="p">),</span>
+<span class="w">      </span><span class="nf">interp</span><span class="p">(</span><span class="nv">green</span><span class="p">,</span><span class="nv">orange</span><span class="p">,</span><span class="n">t</span><span class="p">),</span>
+<span class="w">      </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">purple</span><span class="p">,</span><span class="n">t</span><span class="p">)};</span>
+<span class="p">}</span>
+
+<span class="c">// "pen[] pens(real t)" allows to color each nodes or segments with a real parameter (the reltime)</span>
+<span class="c">// Note that all arrays of pens are convert to cyclical arrays.</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">section</span><span class="p">,</span>
+<span class="w">                        </span><span class="n">pens</span><span class="p">,</span>
+<span class="w">                        </span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredNodes</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig010" id="tube-fig010" href="#tube-fig010"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/0c839dd2e59de026a71b8872dd7ac720.webp" alt="Figure tube 010 Generated with Asymptote" loading="lazy" width="340" height="317"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 010: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0100.asy">
+              Show tube/fig0100.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-162.html" rel="nofollow">#Transform (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa0c839dd2e59de026a71b8872dd7ac720" value="Hide All Codes"><input type="button" class="hst" id="btn0c839dd2e59de026a71b8872dd7ac720" name="btn0c839dd2e59de026a71b8872dd7ac720" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn0c839dd2e59de026a71b8872dd7ac720">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">sqrt</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">4</span><span class="nv">pi</span><span class="p">,</span><span class="mi">50</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">subpath</span><span class="p">(</span><span class="nv">unitcircle</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+
+<span class="kt">pen</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">blue</span><span class="p">,</span><span class="n">t</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c">// Define a transformation wich will be applied to each section at reltime t.</span>
+<span class="kt">transform</span><span class="w"> </span><span class="n">T</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="nf">scale</span><span class="p">(</span><span class="n">t</span><span class="o">^</span><span class="mf">0.75</span><span class="o">/</span><span class="mi">2</span><span class="p">);}</span>
+
+<span class="c">// Combination of pens and transform:</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">section</span><span class="p">,</span><span class="n">pens</span><span class="p">),</span><span class="w"> </span><span class="n">T</span><span class="p">));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig011" id="tube-fig011" href="#tube-fig011"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/5e03b013a36f1332571efa5669ba7788.webp" alt="Figure tube 011 Generated with Asymptote" loading="lazy" width="340" height="242"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 011: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0110.asy">
+              Show tube/fig0110.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa5e03b013a36f1332571efa5669ba7788" value="Hide All Codes"><input type="button" class="hst" id="btn5e03b013a36f1332571efa5669ba7788" name="btn5e03b013a36f1332571efa5669ba7788" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn5e03b013a36f1332571efa5669ba7788">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">50</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">path3</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="n">g</span><span class="p">);</span>
+
+<span class="kt">pen</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">blue</span><span class="p">,</span><span class="mi">1</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="nf">abs</span><span class="p">(</span><span class="n">t</span><span class="o">-</span><span class="mf">0.5</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">subpath</span><span class="p">(</span><span class="nv">unitcircle</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span><span class="kt">pen</span><span class="p">)));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig012" id="tube-fig012" href="#tube-fig012"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/b6392b06f280edd701ffac7ac2d2dfe8.webp" alt="Figure tube 012 Generated with Asymptote" loading="lazy" width="338" height="280"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 012: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0120.asy">
+              Show tube/fig0120.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsab6392b06f280edd701ffac7ac2d2dfe8" value="Hide All Codes"><input type="button" class="hst" id="btnb6392b06f280edd701ffac7ac2d2dfe8" name="btnb6392b06f280edd701ffac7ac2d2dfe8" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnb6392b06f280edd701ffac7ac2d2dfe8">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">6</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="mf">0.5</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">50</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">path3</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="n">g</span><span class="p">);</span>
+
+<span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">tt</span><span class="o">=</span><span class="mi">1</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="nf">abs</span><span class="p">(</span><span class="n">t</span><span class="o">-</span><span class="mf">0.5</span><span class="p">);</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="p">{</span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">blue</span><span class="p">,</span><span class="n">tt</span><span class="p">),</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">blue</span><span class="p">,</span><span class="nv">red</span><span class="p">,</span><span class="n">tt</span><span class="p">)};</span>
+<span class="p">}</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span>
+<span class="w">          </span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">),</span><span class="n">pens</span><span class="p">,</span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredNodes</span><span class="p">)));</span>
+<span class="nf">label</span><span class="p">(</span><span class="s">"colortype=coloredNodes"</span><span class="p">,</span><span class="mi">8</span><span class="o">*</span><span class="nf">X</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="nf">shift</span><span class="p">(</span><span class="mi">10</span><span class="o">*</span><span class="nf">Y</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">,</span>
+<span class="w">          </span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">5</span><span class="p">),</span><span class="n">pens</span><span class="p">,</span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredSegments</span><span class="p">)));</span>
+<span class="nf">label</span><span class="p">(</span><span class="s">"colortype=coloredSegments"</span><span class="p">,</span><span class="mi">8</span><span class="o">*</span><span class="nf">X</span><span class="o">+</span><span class="mi">10</span><span class="nf">Y</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig013" id="tube-fig013" href="#tube-fig013"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/456fcef64c92890db2192f191703b33e.webp" alt="Figure tube 013 Generated with Asymptote" loading="lazy" width="340" height="289"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 013: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0130.asy">
+              Show tube/fig0130.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-68.html" rel="nofollow">#Path</a> | <a href="tag-113.html" rel="nofollow">#Graph</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa456fcef64c92890db2192f191703b33e" value="Hide All Codes"><input type="button" class="hst" id="btn456fcef64c92890db2192f191703b33e" name="btn456fcef64c92890db2192f191703b33e" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn456fcef64c92890db2192f191703b33e">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">graph</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">6</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="nf">polargraph</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">10</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">path3</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="o">*</span><span class="n">g</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">3</span><span class="p">)),</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="nf">shift</span><span class="p">(</span><span class="nf">Z</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">,</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">),</span><span class="w"> </span><span class="nv">orange</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">shift</span><span class="p">(</span><span class="mf">1.25</span><span class="o">*</span><span class="nf">Z</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig014" id="tube-fig014" href="#tube-fig014"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/976717625130a6ffa2c557655ac3f100.webp" alt="Figure tube 014 Generated with Asymptote" loading="lazy" width="341" height="232"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 014: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0140.asy">
+              Show tube/fig0140.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-68.html" rel="nofollow">#Path</a> | <a href="tag-113.html" rel="nofollow">#Graph</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa976717625130a6ffa2c557655ac3f100" value="Hide All Codes"><input type="button" class="hst" id="btn976717625130a6ffa2c557655ac3f100" name="btn976717625130a6ffa2c557655ac3f100" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn976717625130a6ffa2c557655ac3f100">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">graph</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">6</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="nf">polargraph</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">10</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="o">--</span><span class="p">)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">path3</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="o">*</span><span class="n">g</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="mi">2</span><span class="nv">W</span><span class="o">--</span><span class="mi">2</span><span class="nv">E</span><span class="p">),</span><span class="w"> </span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nv">unitcircle</span><span class="p">),</span><span class="w"> </span><span class="nv">orange</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig015" id="tube-fig015" href="#tube-fig015"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/16a3e0af79d450032e2fcd48bb4c0c78.webp" alt="Figure tube 015 Generated with Asymptote" loading="lazy" width="340" height="229"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 015: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0150.asy">
+              Show tube/fig0150.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa16a3e0af79d450032e2fcd48bb4c0c78" value="Hide All Codes"><input type="button" class="hst" id="btn16a3e0af79d450032e2fcd48bb4c0c78" name="btn16a3e0af79d450032e2fcd48bb4c0c78" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn16a3e0af79d450032e2fcd48bb4c0c78">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="c">// currentprojection=perspective((2,1,6),-Z); real q=1;</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">q</span><span class="o">=</span><span class="mi">2</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">q</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">q</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">20</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span><span class="mf">0.1</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">),</span><span class="w"> </span><span class="nv">purple</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig016" id="tube-fig016" href="#tube-fig016"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/8b01186a1c45f812311e8e9992b1d90c.webp" alt="Figure tube 016 Generated with Asymptote" loading="lazy" width="340" height="331"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 016: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0160.asy">
+              Show tube/fig0160.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa8b01186a1c45f812311e8e9992b1d90c" value="Hide All Codes"><input type="button" class="hst" id="btn8b01186a1c45f812311e8e9992b1d90c" name="btn8b01186a1c45f812311e8e9992b1d90c" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn8b01186a1c45f812311e8e9992b1d90c">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="k">return</span><span class="w"> </span><span class="mi">41</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">18</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">83</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">83</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">11</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">27</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="mi">36</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">27</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">113</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">30</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">11</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">27</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="mi">45</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">30</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">113</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">11</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">27</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale3</span><span class="p">(</span><span class="mf">0.05</span><span class="p">)</span><span class="o">*</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="o">-</span><span class="nv">pi</span><span class="p">,</span><span class="nv">pi</span><span class="p">,</span><span class="mi">200</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="o">--</span><span class="p">)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="mf">0.5</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">;</span>
+<span class="c">// path section=scale(2,0.5)*polygon(4);</span>
+<span class="c">// path section=scale(2)*polygon(6);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">section</span><span class="p">),</span><span class="w"> </span><span class="nv">purple</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig017" id="tube-fig017" href="#tube-fig017"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/75ba46bcbc58c6c75612df79dfbb2c9d.webp" alt="Figure tube 017 Generated with Asymptote" loading="lazy" width="341" height="279"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 017: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0170.asy">
+              Show tube/fig0170.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa75ba46bcbc58c6c75612df79dfbb2c9d" value="Hide All Codes"><input type="button" class="hst" id="btn75ba46bcbc58c6c75612df79dfbb2c9d" name="btn75ba46bcbc58c6c75612df79dfbb2c9d" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn75ba46bcbc58c6c75612df79dfbb2c9d">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale3</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="o">*</span><span class="n">randompath3</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span><span class="k">false</span><span class="p">,</span><span class="k">operator</span><span class="o">--</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mf">0.5</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">;</span>
+<span class="c">// path section=polygon(6);</span>
+<span class="c">// path section=scale(1,0.25)*polygon(4);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="nf">section</span><span class="p">),</span><span class="w"> </span><span class="nv">purple</span><span class="p">,</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="nv">yellow</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig018" id="tube-fig018" href="#tube-fig018"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/b75f162aa1b836d1c9481b9672cd0e1c.webp" alt="Figure tube 018 Generated with Asymptote" loading="lazy" width="340" height="271"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 018: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0180.asy">
+              Show tube/fig0180.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsab75f162aa1b836d1c9481b9672cd0e1c" value="Hide All Codes"><input type="button" class="hst" id="btnb75f162aa1b836d1c9481b9672cd0e1c" name="btnb75f162aa1b836d1c9481b9672cd0e1c" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnb75f162aa1b836d1c9481b9672cd0e1c">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale3</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="o">*</span><span class="n">randompath3</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span><span class="k">false</span><span class="p">,</span><span class="k">operator</span><span class="o">--</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="nf">section</span><span class="o">=</span><span class="nf">scale</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mf">0.25</span><span class="p">)</span><span class="o">*</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="nf">roundedpath</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="mf">0.05</span><span class="p">),</span><span class="nf">section</span><span class="p">,</span><span class="w"> </span><span class="n">corner</span><span class="o">=</span><span class="mi">10</span><span class="p">),</span><span class="w"> </span><span class="nv">purple</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig019" id="tube-fig019" href="#tube-fig019"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/8c2066bc94c579717c8b1a65515a75a9.webp" alt="Figure tube 019 Generated with Asymptote" loading="lazy" width="340" height="340"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 019: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0190.asy">
+              Show tube/fig0190.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa1b5527628a3d55b3e63a260d02967590" value="Hide All Codes"><input type="button" class="hst" id="btn8c2066bc94c579717c8b1a65515a75a9" name="btn8c2066bc94c579717c8b1a65515a75a9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn8c2066bc94c579717c8b1a65515a75a9">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">solids</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="n">q</span><span class="o">=</span><span class="mi">3</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">n</span><span class="o">=</span><span class="n">p</span><span class="o">/</span><span class="n">q</span><span class="p">,</span><span class="w"> </span><span class="n">R</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">R</span><span class="o">+</span><span class="n">r</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">))</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">R</span><span class="o">+</span><span class="n">r</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">))</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">r</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">n</span><span class="o">*</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">6</span><span class="nv">pi</span><span class="p">,</span><span class="mi">200</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">revolution</span><span class="w"> </span><span class="n">torus</span><span class="o">=</span><span class="kt">revolution</span><span class="p">(</span><span class="nf">Circle</span><span class="p">(</span><span class="n">R</span><span class="o">*</span><span class="nf">X</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="nf">Y</span><span class="p">,</span><span class="mi">10</span><span class="p">),</span><span class="nf">Z</span><span class="p">);</span>
+
+<span class="kt">transform</span><span class="w"> </span><span class="n">T</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="nf">scale</span><span class="p">(</span><span class="mf">0.3</span><span class="o">+</span><span class="mf">0.25</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="o">*</span><span class="mi">20</span><span class="nv">pi</span><span class="p">));}</span>
+
+<span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">bpen</span><span class="o">=</span><span class="p">{</span><span class="mf">0.5</span><span class="nv">red</span><span class="p">,</span><span class="mf">0.5</span><span class="nv">blue</span><span class="p">};</span>
+<span class="n">bpen</span><span class="p">.</span><span class="nf">cyclic</span><span class="o">=</span><span class="k">true</span><span class="p">;</span>
+<span class="kt">pen</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">bpen</span><span class="p">[</span><span class="nf">ceil</span><span class="p">(</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="o">*</span><span class="mi">20</span><span class="nv">pi</span><span class="p">)</span><span class="o">-</span><span class="mf">1e-3</span><span class="p">)];}</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span><span class="kt">pen</span><span class="p">),</span><span class="n">T</span><span class="p">));</span>
+<span class="c">// draw(surface(torus),yellow);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig020" id="tube-fig020" href="#tube-fig020"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/13dbbce816bda1d3540e5c2896f368ec.webp" alt="Figure tube 020 Generated with Asymptote" loading="lazy" width="340" height="338"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 020: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0200.asy">
+              Show tube/fig0200.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa13dbbce816bda1d3540e5c2896f368ec" value="Hide All Codes"><input type="button" class="hst" id="btn13dbbce816bda1d3540e5c2896f368ec" name="btn13dbbce816bda1d3540e5c2896f368ec" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn13dbbce816bda1d3540e5c2896f368ec">
+<span></span><span class="c">// Anneau de Borrommée</span>
+<span class="c">// Borromean rings</span>
+
+<span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">solids</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">));</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">sq3</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">ai</span><span class="p">,</span><span class="w"> </span><span class="n">bi</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ai</span><span class="o">=</span><span class="n">a</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="n">bi</span><span class="o">=</span><span class="n">a</span><span class="o">*</span><span class="n">sq3</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ai</span><span class="o">=-</span><span class="n">a</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="n">bi</span><span class="o">=</span><span class="n">a</span><span class="o">*</span><span class="n">sq3</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ai</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">bi</span><span class="o">=</span><span class="n">a</span><span class="o">*</span><span class="n">sq3</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="n">ai</span><span class="p">;}</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="n">bi</span><span class="p">;}</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">b</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="w">  </span><span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">100</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+
+
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">trig</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="nf">abs</span><span class="p">(</span><span class="n">t</span><span class="o">%</span><span class="mi">1</span><span class="o">-</span><span class="mf">0.5</span><span class="p">);}</span>
+<span class="w">  </span><span class="kt">pen</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">tt</span><span class="o">=</span><span class="n">trig</span><span class="p">(</span><span class="n">t</span><span class="o">+</span><span class="n">i</span><span class="o">/</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">red</span><span class="p">,</span><span class="nv">yellow</span><span class="p">,(</span><span class="n">tt</span><span class="p">));</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">4</span><span class="p">),</span><span class="n">pens</span><span class="p">)));</span>
+<span class="p">}</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tube-fig021" id="tube-fig021" href="#tube-fig021"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tube/09b054a4129b29bc3b54c724ed163ed9.webp" alt="Figure tube 021 Generated with Asymptote" loading="lazy" width="340" height="314"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 021: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tube/fig0210.asy">
+              Show tube/fig0210.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-19.html" rel="nofollow">Tube.asy</a><br><a href="tag-183.html" rel="nofollow">#Tube</a> | <a href="tag-160.html" rel="nofollow">#Palette</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-151.html" rel="nofollow">#Graph (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa09b054a4129b29bc3b54c724ed163ed9" value="Hide All Codes"><input type="button" class="hst" id="btn09b054a4129b29bc3b54c724ed163ed9" name="btn09b054a4129b29bc3b54c724ed163ed9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn09b054a4129b29bc3b54c724ed163ed9">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">tube</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">palette</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">perspective</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">e</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">x</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">+</span><span class="mi">2</span><span class="o">*</span><span class="nf">cos</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="nf">sin</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="n">t</span><span class="p">);}</span>
+<span class="kt">real</span><span class="w"> </span><span class="nf">z</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="mi">2</span><span class="o">*</span><span class="n">e</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">3</span><span class="n">t</span><span class="p">);}</span>
+
+<span class="kt">path3</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="nf">scale3</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">*</span><span class="nf">graph</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">,</span><span class="n">z</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">,</span><span class="mi">50</span><span class="p">,</span><span class="k">operator</span><span class="w"> </span><span class="p">..)</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">pens</span><span class="o">=</span><span class="nf">Rainbow</span><span class="p">(</span><span class="mi">15</span><span class="p">);</span>
+<span class="n">pens</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="nv">black</span><span class="p">);</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="n">pens</span><span class="p">.</span><span class="nf">length</span><span class="o">-</span><span class="mi">2</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="o">--</span><span class="n">i</span><span class="p">)</span>
+<span class="w">  </span><span class="n">pens</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">pens</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="nf">sec</span><span class="o">=</span><span class="nf">subpath</span><span class="p">(</span><span class="nf">Circle</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mf">1.5</span><span class="p">,</span><span class="mi">2</span><span class="o">*</span><span class="n">pens</span><span class="p">.</span><span class="nf">length</span><span class="p">),</span><span class="mi">0</span><span class="p">,</span><span class="n">pens</span><span class="p">.</span><span class="nf">length</span><span class="p">);</span>
+<span class="n">coloredpath</span><span class="w"> </span><span class="n">colorsec</span><span class="o">=</span><span class="n">coloredpath</span><span class="p">(</span><span class="nf">sec</span><span class="p">,</span><span class="w"> </span><span class="n">pens</span><span class="p">,</span><span class="n">colortype</span><span class="o">=</span><span class="nv">coloredNodes</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">tube</span><span class="p">(</span><span class="n">p</span><span class="p">,</span><span class="n">colorsec</span><span class="p">));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

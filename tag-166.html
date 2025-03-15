@@ -1,0 +1,367 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Spherical harmonics -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Spherical harmonics #166</h1>
+<a class="permalink" name="graph3-fig015" id="graph3-fig015" href="#graph3-fig015"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="graph3/f7a82c7009f25df1d3969b6ab4bb3043.webp" alt="Figure graph3 015 Generated with Asymptote" loading="lazy" width="336" height="424"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 015: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/graph3/fig0150.asy">
+              Show graph3/fig0150.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-7.html" rel="nofollow">Graph3.asy</a><br><a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-160.html" rel="nofollow">#Palette</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-112.html" rel="nofollow">#Array</a> | <a href="tag-166.html" rel="nofollow">#Spherical harmonics</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa80ed1772b3a66ba6316e6e2441bf061" value="Hide All Codes"><input type="button" class="hst" id="btnf7a82c7009f25df1d3969b6ab4bb3043" name="btnf7a82c7009f25df1d3969b6ab4bb3043" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnf7a82c7009f25df1d3969b6ab4bb3043">
+<span></span><span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Theta</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">Phi</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Theta</span><span class="p">)</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Phi</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="p">;}</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="kt">pair</span><span class="w"> </span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">)</span><span class="o">*</span><span class="nf">expi</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">);}</span>
+
+<span class="kt">pen</span><span class="p">[]</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">z</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">sequence</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">z</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">      </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">1e-3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nv">black</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="o">*</span><span class="p">(</span><span class="n">a</span><span class="o">-</span><span class="mi">1</span><span class="p">));</span>
+<span class="w">    </span><span class="p">},</span><span class="n">z</span><span class="p">.</span><span class="nf">length</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">surface</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="nf">surface</span><span class="p">(</span><span class="n">f</span><span class="p">,(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="nv">pi</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">),</span><span class="mi">100</span><span class="p">,</span><span class="nf">Spline</span><span class="p">);</span>
+<span class="c">// Interpolate the corners, and coloring each patch with one color</span>
+<span class="c">// produce some artefacts</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">s</span><span class="p">,</span><span class="n">pens</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="n">cornermean</span><span class="p">()));</span>
+
+<span class="k">if</span><span class="p">(</span><span class="o">!</span><span class="nf">is3D</span><span class="p">())</span>
+<span class="w">  </span><span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="graph3-fig016" id="graph3-fig016" href="#graph3-fig016"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="graph3/0303712d594d153abd3ba47b690f6697.webp" alt="Figure graph3 016 Generated with Asymptote" loading="lazy" width="336" height="424"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 016: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/graph3/fig0160.asy">
+              Show graph3/fig0160.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-7.html" rel="nofollow">Graph3.asy</a><br><a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-160.html" rel="nofollow">#Palette</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-112.html" rel="nofollow">#Array</a> | <a href="tag-166.html" rel="nofollow">#Spherical harmonics</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa039c428a7f731ff62360a39f1d232ce5" value="Hide All Codes"><input type="button" class="hst" id="btn0303712d594d153abd3ba47b690f6697" name="btn0303712d594d153abd3ba47b690f6697" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn0303712d594d153abd3ba47b690f6697">
+<span></span><span class="nv">settings</span><span class="p">.</span><span class="n">render</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">4</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Theta</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">Phi</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Theta</span><span class="p">)</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Phi</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="p">;}</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="kt">pair</span><span class="w"> </span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">)</span><span class="o">*</span><span class="nf">expi</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">);}</span>
+
+<span class="kt">pen</span><span class="p">[][]</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">triple</span><span class="p">[][]</span><span class="w"> </span><span class="n">z</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[][]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[</span><span class="n">z</span><span class="p">.</span><span class="nf">length</span><span class="p">][];</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">z</span><span class="p">.</span><span class="nf">length</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">zi</span><span class="o">=</span><span class="n">z</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">    </span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="nf">sequence</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">	</span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">zi</span><span class="p">[</span><span class="n">j</span><span class="p">]);</span>
+<span class="w">	</span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">1e-3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nv">black</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="o">*</span><span class="p">(</span><span class="n">a</span><span class="o">-</span><span class="mi">1</span><span class="p">));},</span>
+<span class="w">      </span><span class="n">zi</span><span class="p">.</span><span class="nf">length</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">surface</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="nf">surface</span><span class="p">(</span><span class="n">f</span><span class="p">,(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="nv">pi</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">),</span><span class="mi">100</span><span class="p">,</span><span class="nf">Spline</span><span class="p">);</span>
+<span class="c">// Here we interpolate the pens, this looks smoother, with fewer artifacts</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">s</span><span class="p">,</span><span class="nf">mean</span><span class="p">(</span><span class="n">pens</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="n">corners</span><span class="p">())));</span>
+
+<span class="k">if</span><span class="p">(</span><span class="o">!</span><span class="nf">is3D</span><span class="p">())</span>
+<span class="w">  </span><span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="graph3-fig017" id="graph3-fig017" href="#graph3-fig017"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="graph3/f95be0dd8cd44290be459d8c29c3f7c8.webp" alt="Figure graph3 017 Generated with Asymptote" loading="lazy" width="452" height="576"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 017: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/graph3/fig0170.asy">
+              Show graph3/fig0170.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-7.html" rel="nofollow">Graph3.asy</a><br><a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-160.html" rel="nofollow">#Palette</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-112.html" rel="nofollow">#Array</a> | <a href="tag-166.html" rel="nofollow">#Spherical harmonics</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa5eeec9ff1ac1adbd9649ceedb85b72d7" value="Hide All Codes"><input type="button" class="hst" id="btnf95be0dd8cd44290be459d8c29c3f7c8" name="btnf95be0dd8cd44290be459d8c29c3f7c8" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnf95be0dd8cd44290be459d8c29c3f7c8">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">16</span><span class="nv">cm</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">Theta</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">Phi</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">0.5</span><span class="o">*</span><span class="p">(</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Theta</span><span class="p">)</span><span class="o">*</span><span class="nf">sin</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">Phi</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="p">;}</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="kt">pair</span><span class="w"> </span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="k">return</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">)</span><span class="o">*</span><span class="nf">expi</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">);}</span>
+
+<span class="kt">pen</span><span class="p">[][]</span><span class="w"> </span><span class="n">pens</span><span class="p">(</span><span class="kt">triple</span><span class="p">[][]</span><span class="w"> </span><span class="n">z</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">pen</span><span class="p">[][]</span><span class="w"> </span><span class="n">p</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">[</span><span class="n">z</span><span class="p">.</span><span class="nf">length</span><span class="p">][];</span>
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">z</span><span class="p">.</span><span class="nf">length</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">triple</span><span class="p">[]</span><span class="w"> </span><span class="n">zi</span><span class="o">=</span><span class="n">z</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">    </span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="nf">sequence</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">pen</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">zi</span><span class="p">[</span><span class="n">j</span><span class="p">]);</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1</span><span class="o">+</span><span class="mf">1e-3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nv">black</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nf">interp</span><span class="p">(</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="nv">red</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="o">*</span><span class="p">(</span><span class="n">a</span><span class="o">-</span><span class="mi">1</span><span class="p">));},</span><span class="w"> </span><span class="n">zi</span><span class="p">.</span><span class="nf">length</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">p</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">surface</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="nf">surface</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="nv">pi</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="nv">pi</span><span class="p">),</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="nf">Spline</span><span class="p">);</span>
+<span class="c">// Here we determine the colors of vertexes (vertex shading).</span>
+<span class="c">// Since the PRC output format does not support vertex shading of Bezier surfaces, PRC patches</span>
+<span class="c">// are shaded with the mean of the four vertex colors.</span>
+<span class="n">s</span><span class="p">.</span><span class="nf">colors</span><span class="p">(</span><span class="n">pens</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="n">corners</span><span class="p">()));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">s</span><span class="p">);</span>
+
+<span class="k">if</span><span class="p">(</span><span class="o">!</span><span class="nf">is3D</span><span class="p">())</span>
+<span class="w">  </span><span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">1</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="graph3-fig018" id="graph3-fig018" href="#graph3-fig018"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="graph3/a7fb9bd472871961f5c3eab53b45ef20.webp" alt="Figure graph3 018 Generated with Asymptote" loading="lazy" width="452" height="330"><br>
+</td>
+<td valign="top">
+<p>The spherical harmonics <math>Y_l^m(\theta,\varphi)</math>
+are the angular portion of the solution to 
+<a href="http://mathworld.wolfram.com/LaplacesEquation.html">Laplace's equation</a>
+in spherical coordinates where azimuthal symmetry is not present.</p>
+
+<p>The spherical harmonics are defined by:</p>
+
+<math>
+ Y_l^m(\theta,\varphi)=\sqrt{\frac{2l+1}{4\pi}\frac{(l-m)!}{(l+m)!}}P_{l}^{m}(\cos\theta)e^{im\varphi}
+ </math>
+
+<p>where <math>
+m=-l,\,-(l-1),\,\ldots,\,0,\,\ldots,\,l-1,\,l
+</math> and <math>
+P_l^m
+</math> is the <a href="http://mathworld.wolfram.com/LegendrePolynomial.html">Legendre polynomial</a>.</p>
+
+<p><a href="http://mathworld.wolfram.com/SphericalHarmonic.html">Source</a></p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 018: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/graph3/fig0180.asy">
+              Show graph3/fig0180.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-7.html" rel="nofollow">Graph3.asy</a><br><a href="tag-151.html" rel="nofollow">#Graph (3D)</a> | <a href="tag-160.html" rel="nofollow">#Palette</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-161.html" rel="nofollow">#Shading (3D)</a> | <a href="tag-166.html" rel="nofollow">#Spherical harmonics</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa7fb9bd472871961f5c3eab53b45ef20" value="Hide All Codes"><input type="button" class="hst" id="btna7fb9bd472871961f5c3eab53b45ef20" name="btna7fb9bd472871961f5c3eab53b45ef20" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtna7fb9bd472871961f5c3eab53b45ef20">
+<span></span><span class="k">import</span><span class="w"> </span><span class="nf">palette</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">math</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">graph3</span><span class="p">;</span>
+
+<span class="k">typedef</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">fct</span><span class="p">(</span><span class="kt">real</span><span class="p">);</span>
+<span class="k">typedef</span><span class="w"> </span><span class="kt">pair</span><span class="w"> </span><span class="n">zfct2</span><span class="p">(</span><span class="kt">real</span><span class="p">,</span><span class="kt">real</span><span class="p">);</span>
+<span class="k">typedef</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">fct2</span><span class="p">(</span><span class="kt">real</span><span class="p">,</span><span class="kt">real</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">binomial</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">gamma</span><span class="p">(</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="nf">gamma</span><span class="p">(</span><span class="n">n</span><span class="o">-</span><span class="n">k</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="nf">gamma</span><span class="p">(</span><span class="n">k</span><span class="o">+</span><span class="mi">1</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="nf">factorial</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nf">gamma</span><span class="p">(</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">pdiff</span><span class="p">(</span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">)</span>
+<span class="p">{</span><span class="w"> </span><span class="c">// p(x)=p[0]+p[1]x+...p[n]x^n</span>
+<span class="w">  </span><span class="c">// retourne la dérivée de p</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">dif</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="n">dif</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="n">i</span><span class="o">*</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">dif</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">pdiff</span><span class="p">(</span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
+<span class="p">{</span><span class="w"> </span><span class="c">// p(x)=p[0]+p[1]x+...p[n]x^n</span>
+<span class="w">  </span><span class="c">// dérivée n-ième de p</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">dif</span><span class="o">=</span><span class="p">{</span><span class="mi">0</span><span class="p">};</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="nf">length</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">dif</span><span class="p">;</span>
+<span class="w">  </span><span class="n">dif</span><span class="o">=</span><span class="n">p</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w">    </span><span class="n">dif</span><span class="o">=</span><span class="n">pdiff</span><span class="p">(</span><span class="n">dif</span><span class="p">);</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">dif</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">fct</span><span class="w"> </span><span class="k">operator</span><span class="w"> </span><span class="o">*</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">fct</span><span class="w"> </span><span class="n">f</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">y</span><span class="o">*</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">);};</span>
+<span class="p">}</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="k">operator</span><span class="w"> </span><span class="o">+</span><span class="p">(</span><span class="n">zfct2</span><span class="w"> </span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="n">zfct2</span><span class="w"> </span><span class="n">g</span><span class="p">)</span>
+<span class="p">{</span><span class="c">// Défini f+g</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pair</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">p</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">)</span><span class="o">+</span><span class="n">g</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">);};</span>
+<span class="p">}</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="k">operator</span><span class="w"> </span><span class="o">-</span><span class="p">(</span><span class="n">zfct2</span><span class="w"> </span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="n">zfct2</span><span class="w"> </span><span class="n">g</span><span class="p">)</span>
+<span class="p">{</span><span class="c">// Défini f-g</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pair</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">p</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">)</span><span class="o">-</span><span class="n">g</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">);};</span>
+<span class="p">}</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="k">operator</span><span class="w"> </span><span class="o">/</span><span class="p">(</span><span class="n">zfct2</span><span class="w"> </span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
+<span class="p">{</span><span class="c">// Défini f/x</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pair</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">p</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">f</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">)</span><span class="o">/</span><span class="n">x</span><span class="p">;};</span>
+<span class="p">}</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="k">operator</span><span class="w"> </span><span class="o">*</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="n">zfct2</span><span class="w"> </span><span class="n">f</span><span class="p">)</span>
+<span class="p">{</span><span class="c">// Défini x*f</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pair</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="n">p</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="n">x</span><span class="o">*</span><span class="n">f</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">p</span><span class="p">);};</span>
+<span class="p">}</span>
+
+<span class="n">fct</span><span class="w"> </span><span class="n">fct</span><span class="p">(</span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">p</span><span class="p">)</span>
+<span class="p">{</span><span class="w"> </span><span class="c">// convertit le tableau des coefs du poly p en fonction polynôme</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">){</span>
+<span class="w">    </span><span class="kt">real</span><span class="w"> </span><span class="n">y</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="n">y</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">*</span><span class="n">x</span><span class="o">^</span><span class="n">i</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">y</span><span class="p">;</span>
+<span class="w">  </span><span class="p">};</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">C</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">m</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="n">m</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">/</span><span class="n">C</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="o">-</span><span class="n">m</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">OC</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">int</span><span class="w"> </span><span class="n">d</span><span class="o">=</span><span class="n">l</span><span class="o">-</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="n">l</span><span class="o">+</span><span class="n">m</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="n">d</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="n">s</span><span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="n">OC</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="o">/</span><span class="n">OC</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">csphase</span><span class="o">=-</span><span class="mi">1</span><span class="p">;</span>
+<span class="n">fct</span><span class="w"> </span><span class="nf">P</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">m</span><span class="p">)</span>
+<span class="p">{</span><span class="w"> </span><span class="c">// Polynôme de Legendre associé</span>
+<span class="w">  </span><span class="c">// http://mathworld.wolfram.com/LegendrePolynomial.html</span>
+<span class="w">  </span><span class="k">if</span><span class="p">(</span><span class="n">m</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">^</span><span class="p">(</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">C</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="o">-</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">P</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="o">-</span><span class="n">m</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">real</span><span class="p">[]</span><span class="w"> </span><span class="n">xl2</span><span class="p">;</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">l</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">xl2</span><span class="p">.</span><span class="n">push</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">^</span><span class="p">(</span><span class="n">l</span><span class="o">-</span><span class="n">k</span><span class="p">)</span><span class="o">*</span><span class="nf">binomial</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="n">k</span><span class="p">));</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">k</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">l</span><span class="p">)</span><span class="w"> </span><span class="n">xl2</span><span class="p">.</span><span class="n">push</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="n">fct</span><span class="w"> </span><span class="n">dxl2</span><span class="o">=</span><span class="n">fct</span><span class="p">(</span><span class="n">pdiff</span><span class="p">(</span><span class="n">xl2</span><span class="p">,</span><span class="n">l</span><span class="o">+</span><span class="n">m</span><span class="p">));</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">real</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">x</span><span class="p">){</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">csphase</span><span class="p">)</span><span class="o">^</span><span class="n">m</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">^</span><span class="n">l</span><span class="o">*</span><span class="nf">factorial</span><span class="p">(</span><span class="n">l</span><span class="p">))</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="n">x</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span><span class="o">^</span><span class="p">(</span><span class="n">m</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span><span class="o">*</span><span class="n">dxl2</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+<span class="w">  </span><span class="p">};</span>
+<span class="p">}</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="nf">Y</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">m</span><span class="p">)</span>
+<span class="p">{</span><span class="c">// http://fr.wikipedia.org/wiki/Harmonique_sph%C3%A9rique#Expression_des_harmoniques_sph.C3.A9riques_normalis.C3.A9es</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">pair</span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">theta</span><span class="p">,</span><span class="w"> </span><span class="kt">real</span><span class="w"> </span><span class="nv">phi</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nf">sqrt</span><span class="p">((</span><span class="mi">2</span><span class="o">*</span><span class="n">l</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">*</span><span class="n">C</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="n">m</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">4</span><span class="o">*</span><span class="nv">pi</span><span class="p">))</span><span class="o">*</span><span class="n">P</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="n">m</span><span class="p">)(</span><span class="nf">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">))</span><span class="o">*</span><span class="nf">expi</span><span class="p">(</span><span class="n">m</span><span class="o">*</span><span class="nv">phi</span><span class="p">);</span>
+<span class="w">  </span><span class="p">};</span>
+<span class="p">}</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">xyabs</span><span class="p">(</span><span class="kt">triple</span><span class="w"> </span><span class="n">z</span><span class="p">){</span><span class="k">return</span><span class="w"> </span><span class="nf">abs</span><span class="p">(</span><span class="n">xypart</span><span class="p">(</span><span class="n">z</span><span class="p">));}</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">16</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
+
+<span class="n">zfct2</span><span class="w"> </span><span class="n">Ylm</span><span class="p">;</span>
+
+<span class="kt">triple</span><span class="w"> </span><span class="nf">F</span><span class="p">(</span><span class="kt">pair</span><span class="w"> </span><span class="n">z</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="c">//   real r=0.75+dot(0.25*I,Ylm(z.x,z.y));</span>
+<span class="w">  </span><span class="c">//   return r*expi(z.x,z.y);</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="nf">abs</span><span class="p">(</span><span class="n">Ylm</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">r</span><span class="o">*</span><span class="nf">expi</span><span class="p">(</span><span class="n">z</span><span class="p">.</span><span class="n">x</span><span class="p">,</span><span class="n">z</span><span class="p">.</span><span class="n">y</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="n">nb</span><span class="o">=</span><span class="mi">4</span><span class="p">;</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">l</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nb</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">l</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">l</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">m</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">Ylm</span><span class="o">=</span><span class="nf">Y</span><span class="p">(</span><span class="n">l</span><span class="p">,</span><span class="n">m</span><span class="p">);</span>
+
+<span class="w">    </span><span class="kt">surface</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="nf">surface</span><span class="p">(</span><span class="n">F</span><span class="p">,(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),(</span><span class="nv">pi</span><span class="p">,</span><span class="mi">2</span><span class="nv">pi</span><span class="p">),</span><span class="mi">60</span><span class="p">);</span>
+<span class="w">    </span><span class="n">s</span><span class="p">.</span><span class="nf">colors</span><span class="p">(</span><span class="nf">palette</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="nf">map</span><span class="p">(</span><span class="n">xyabs</span><span class="p">),</span><span class="nf">Rainbow</span><span class="p">()));</span>
+
+<span class="w">    </span><span class="kt">triple</span><span class="w"> </span><span class="n">v</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="n">m</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="n">l</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">(</span><span class="nf">shift</span><span class="p">(</span><span class="n">v</span><span class="p">)</span><span class="o">*</span><span class="n">s</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">label</span><span class="p">(</span><span class="s">"$Y_"</span><span class="o">+</span><span class="w"> </span><span class="nf">string</span><span class="p">(</span><span class="n">l</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"^"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">string</span><span class="p">(</span><span class="n">m</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"$:"</span><span class="p">,</span><span class="nf">shift</span><span class="p">(</span><span class="nf">X</span><span class="o">/</span><span class="mi">3</span><span class="p">)</span><span class="o">*</span><span class="n">v</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

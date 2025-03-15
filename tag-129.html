@@ -1,0 +1,117 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Distance -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Distance #129</h1>
+<a class="permalink" name="geometry-fig057" id="geometry-fig057" href="#geometry-fig057"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/898e0201ec5fed42fec4d8e5b648245e.webp" alt="Figure geometry 057 Generated with Asymptote" loading="lazy" width="284" height="160"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 057: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig0570.asy">
+              Show geometry/fig0570.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-129.html" rel="nofollow">#Distance</a> | <a href="tag-64.html" rel="nofollow">#Circle</a> | <a href="tag-128.html" rel="nofollow">#Abscissa</a> | <a href="tag-121.html" rel="nofollow">#Point</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7f11f4fac6b840de847dcfd7a8261e15" value="Hide All Codes"><input type="button" class="hst" id="btn898e0201ec5fed42fec4d8e5b648245e" name="btn898e0201ec5fed42fec4d8e5b648245e" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn898e0201ec5fed42fec4d8e5b648245e">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nv">currentcoordsys</span><span class="o">=</span><span class="nf">cartesiansystem</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="n">i</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mf">0.5</span><span class="p">),</span><span class="n">j</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mf">0.5</span><span class="p">,</span><span class="mf">.75</span><span class="p">));</span>
+<span class="nf">show</span><span class="p">(</span><span class="nv">currentcoordsys</span><span class="p">,</span><span class="w"> </span><span class="n">xpen</span><span class="o">=</span><span class="nf">invisible</span><span class="p">);</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"$A$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nv">S</span><span class="p">,</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="kt">circle</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="nf">circle</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">C</span><span class="p">);</span>
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="void" signature="distance(picture pic,Label,point,point,bool,real,pen,pen,arrow)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">distance</span><span class="p">(</span><span class="s">"$R=2$"</span><span class="p">,</span><span class="n">A</span><span class="p">,</span><span class="nf">point</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="point" signature="relpoint(explicit circle,real)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"relpoint(C, 0)"</span><span class="p">,</span><span class="nf">relpoint</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="nv">E</span><span class="p">);</span>
+
+<span class="c">/*&lt;asyxml&gt;&lt;view file="modules/geometry.asy" type="point" signature="point(circle,abscissa)"/&gt;&lt;/asyxml&gt;*/</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"relpoint(C, 0.25)"</span><span class="p">,</span><span class="nf">point</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="nf">Relative</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)),</span><span class="nv">NW</span><span class="p">);</span>
+<span class="c">// point(C,Relative(0.25)) can be replaced by relpoint(C,0.25) OR point(C,relabscissa(0.25))</span>
+
+<span class="nf">dot</span><span class="p">(</span><span class="s">"relpoint(C, 0.5)"</span><span class="p">,</span><span class="nf">relpoint</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="mf">0.5</span><span class="p">),</span><span class="nv">W</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"relpoint(C, 0.75)"</span><span class="p">,</span><span class="nf">relpoint</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="mf">0.75</span><span class="p">),</span><span class="nv">SE</span><span class="p">);</span>
+<span class="nf">dot</span><span class="p">(</span><span class="s">"relpoint(C, 1.125)"</span><span class="p">,</span><span class="nf">relpoint</span><span class="p">(</span><span class="n">C</span><span class="p">,</span><span class="mf">1.125</span><span class="p">),</span><span class="nv">NE</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="geometry-fig116" id="geometry-fig116" href="#geometry-fig116"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="geometry/a14154c31aa0c8f634e55b19d15aeae6.webp" alt="Figure geometry 116 Generated with Asymptote" loading="lazy" width="179" height="176"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 116: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/geometry/fig1160.asy">
+              Show geometry/fig1160.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-2.html" rel="nofollow">Examples 2D</a> | <a href="category-6.html" rel="nofollow">Geometry.asy</a><br><a href="tag-103.html" rel="nofollow">#Geometry</a> | <a href="tag-131.html" rel="nofollow">#Triangle</a> | <a href="tag-97.html" rel="nofollow">#Line</a> | <a href="tag-71.html" rel="nofollow">#Point/Dot</a> | <a href="tag-129.html" rel="nofollow">#Distance</a> | <a href="tag-78.html" rel="nofollow">#Shipout</a> | <a href="tag-79.html" rel="nofollow">#Bbox</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa14154c31aa0c8f634e55b19d15aeae6" value="Hide All Codes"><input type="button" class="hst" id="btna14154c31aa0c8f634e55b19d15aeae6" name="btna14154c31aa0c8f634e55b19d15aeae6" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtna14154c31aa0c8f634e55b19d15aeae6">
+<span></span><span class="nf">unitsize</span><span class="p">(</span><span class="mi">1</span><span class="nv">cm</span><span class="p">);</span>
+<span class="k">import</span><span class="w"> </span><span class="n">geometry</span><span class="p">;</span>
+
+<span class="kt">point</span><span class="w"> </span><span class="n">pA</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">pB</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">point</span><span class="w"> </span><span class="n">pC</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="mi">5</span><span class="p">);</span>
+
+<span class="nf">dot</span><span class="p">(</span><span class="n">pA</span><span class="o">^^</span><span class="n">pB</span><span class="o">^^</span><span class="n">pC</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">pA</span><span class="o">--</span><span class="n">pB</span><span class="o">--</span><span class="n">pC</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+
+<span class="nf">distance</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$x \; \mathrm{cm}$"</span><span class="p">,</span><span class="nf">align</span><span class="o">=</span><span class="nv">S</span><span class="p">),</span><span class="n">pA</span><span class="p">,</span><span class="n">pB</span><span class="p">,</span><span class="mi">3</span><span class="nv">mm</span><span class="p">);</span>
+<span class="nf">distance</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$y \; \mathrm{cm}$"</span><span class="p">,</span><span class="nf">align</span><span class="o">=</span><span class="nv">E</span><span class="p">),</span><span class="n">pB</span><span class="p">,</span><span class="n">pC</span><span class="p">,</span><span class="mi">3</span><span class="nv">mm</span><span class="p">);</span>
+<span class="nf">distance</span><span class="p">(</span><span class="nf">Label</span><span class="p">(</span><span class="s">"$z \; \mathrm{cm}$"</span><span class="p">,</span><span class="nf">align</span><span class="o">=</span><span class="nv">I</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="n">pA</span><span class="o">--</span><span class="n">pC</span><span class="p">)),</span><span class="n">pA</span><span class="p">,</span><span class="n">pC</span><span class="p">,</span><span class="o">-</span><span class="mi">3</span><span class="nv">mm</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="n">xmargin</span><span class="o">=</span><span class="mi">1</span><span class="nv">mm</span><span class="p">,</span><span class="nf">invisible</span><span class="p">));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

@@ -1,0 +1,1087 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>L-System -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by L-System #191</h1>
+<a class="permalink" name="animations-fig013" id="animations-fig013" href="#animations-fig013"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td><video id="animations-video013" muted="true" controls="true" alt="Asymptote figure animations 013" poster="animations/25d934f92419ac7f60034be7dc27d1f5.webp" width="453" height="340" loop="true"><source src="animations/25d934f92419ac7f60034be7dc27d1f5.mp4" type="video/mp4"></source>
+                  Your browser does not support HTML5 video…
+                  <a src="animations/25d934f92419ac7f60034be7dc27d1f5.gif">See the video as animated gif</a>.
+                </video></td>
+<td valign="top">
+<p><a href="http://www.xs4all.nl/~cvdmark/tutor.html">Inspiration</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 013: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/animations/fig0140.asy">
+              Show animations/fig0140.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-1.html" rel="nofollow">Animation</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-228.html" rel="nofollow">#Animation</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa818ce940f69541b2da43a2660b14b8d" value="Hide All Codes"><input type="button" class="hst" id="btn25d934f92419ac7f60034be7dc27d1f5" name="btn25d934f92419ac7f60034be7dc27d1f5" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn25d934f92419ac7f60034be7dc27d1f5">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">animate</span><span class="p">;</span>
+<span class="n">animation</span><span class="w"> </span><span class="n">A</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">animation</span><span class="p">(</span><span class="n">global</span><span class="o">=</span><span class="k">false</span><span class="p">);</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">16</span><span class="nv">cm</span><span class="p">,</span><span class="w"> </span><span class="mi">12</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"A"</span><span class="p">,</span><span class="w"> </span><span class="s">"[+BFA][-BFA][^BFA][&amp;BFA]"</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="s">"B"</span><span class="p">,</span><span class="w"> </span><span class="s">"'(0.7071)"</span><span class="p">}};</span>
+<span class="n">Lsystem3</span><span class="w"> </span><span class="n">plant</span><span class="o">=</span><span class="n">Lsystem3</span><span class="p">(</span><span class="s">"A"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">45</span><span class="p">);</span>
+<span class="n">plant</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+<span class="n">tree3</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">plant</span><span class="p">.</span><span class="n">tree3</span><span class="p">();</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="nf">angle</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">360</span><span class="p">;</span><span class="w"> </span><span class="nf">angle</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mi">5</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="w"> </span><span class="nf">Z</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">));</span>
+<span class="w">  </span><span class="nf">save</span><span class="p">();</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span>
+<span class="w">    </span><span class="nf">draw</span><span class="p">((</span><span class="nf">path3</span><span class="p">)</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">)</span><span class="o">+</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nv">brown</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">green</span><span class="p">));</span>
+<span class="w">  </span><span class="n">A</span><span class="p">.</span><span class="nf">add</span><span class="p">();</span>
+<span class="w">  </span><span class="nf">restore</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="n">A</span><span class="p">.</span><span class="n">movie</span><span class="p">(</span><span class="nf">BBox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">yellow</span><span class="o">+</span><span class="nv">blue</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="animations-fig014" id="animations-fig014" href="#animations-fig014"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td><video id="animations-video014" muted="true" controls="true" alt="Asymptote figure animations 014" poster="animations/4c88f2f482662fa6fdf63c0471b726d3.webp" width="300" height="312" loop="true"><source src="animations/4c88f2f482662fa6fdf63c0471b726d3.mp4" type="video/mp4"></source>
+                  Your browser does not support HTML5 video…
+                  <a src="animations/4c88f2f482662fa6fdf63c0471b726d3.gif">See the video as animated gif</a>.
+                </video></td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 014: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/animations/fig0150.asy">
+              Show animations/fig0150.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-1.html" rel="nofollow">Animation</a><br><a href="tag-228.html" rel="nofollow">#Animation</a> | <a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-174.html" rel="nofollow">#Path3</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa4eedec8ffc5315b0be9aca2a4ad16bc3" value="Hide All Codes"><input type="button" class="hst" id="btn4c88f2f482662fa6fdf63c0471b726d3" name="btn4c88f2f482662fa6fdf63c0471b726d3" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn4c88f2f482662fa6fdf63c0471b726d3">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="nf">animate</span><span class="p">;</span>
+
+<span class="nv">settings</span><span class="p">.</span><span class="nf">tex</span><span class="o">=</span><span class="s">"pdflatex"</span><span class="p">;</span>
+<span class="nv">settings</span><span class="p">.</span><span class="nf">outformat</span><span class="o">=</span><span class="s">"pdf"</span><span class="p">;</span>
+
+<span class="n">animation</span><span class="w"> </span><span class="n">A</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"^&lt;XF^&lt;XFX-F^&gt;&gt;XFX&amp;F+&gt;&gt;XFX-F&gt;X-&gt;"</span><span class="p">}};</span>
+<span class="n">Lsystem3</span><span class="w"> </span><span class="n">HilbertCurve3D</span><span class="o">=</span><span class="n">Lsystem3</span><span class="p">(</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">HilbertCurve3D</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+
+<span class="nf">path3</span><span class="p">[]</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">HilbertCurve3D</span><span class="p">.</span><span class="n">paths3</span><span class="p">();</span>
+<span class="kt">triple</span><span class="w"> </span><span class="n">M</span><span class="o">=</span><span class="p">(</span><span class="nf">max</span><span class="p">(</span><span class="n">g</span><span class="p">)</span><span class="o">+</span><span class="nf">min</span><span class="p">(</span><span class="n">g</span><span class="p">))</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mi">10</span><span class="p">,</span><span class="mi">10</span><span class="p">,</span><span class="mi">6</span><span class="p">));</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nf">angle</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="nf">angle</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">360</span><span class="p">;</span><span class="w"> </span><span class="nf">angle</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nf">save</span><span class="p">();</span>
+<span class="w">  </span><span class="nf">draw</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="nf">angle</span><span class="p">,</span><span class="n">M</span><span class="p">,</span><span class="n">M</span><span class="o">+</span><span class="nf">Z</span><span class="p">)</span><span class="o">*</span><span class="n">g</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">)</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="w">  </span><span class="n">A</span><span class="p">.</span><span class="nf">add</span><span class="p">();</span>
+<span class="w">  </span><span class="nf">restore</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="n">A</span><span class="p">.</span><span class="n">movie</span><span class="p">(</span><span class="nf">BBox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig001" id="lsystem-fig001" href="#lsystem-fig001"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/7de85318402e51151923c35d268c6e71.webp" alt="Figure lsystem 001 Generated with Asymptote" loading="lazy" width="283" height="245"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 001: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0010.asy">
+              Show lsystem/fig0010.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7de85318402e51151923c35d268c6e71" value="Hide All Codes"><input type="button" class="hst" id="btn7de85318402e51151923c35d268c6e71" name="btn7de85318402e51151923c35d268c6e71" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn7de85318402e51151923c35d268c6e71">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"FF"</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"--FXF++FXF++FXF--"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Sierpinski</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"FXF--FF--FF"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">Sierpinski</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Sierpinski</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.2</span><span class="o">*</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig002" id="lsystem-fig002" href="#lsystem-fig002"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/725e223f88a49a8b8844986a4fe01e9f.webp" alt="Figure lsystem 002 Generated with Asymptote" loading="lazy" width="424" height="369"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 002: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0020.asy">
+              Show lsystem/fig0020.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7843ad4e91295d3a67f366af45eb77aa" value="Hide All Codes"><input type="button" class="hst" id="btn725e223f88a49a8b8844986a4fe01e9f" name="btn725e223f88a49a8b8844986a4fe01e9f" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn725e223f88a49a8b8844986a4fe01e9f">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">SierpinskiCurve</span><span class="o">=</span>
+<span class="w">  </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"YF"</span><span class="p">,</span>
+<span class="w">          </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"YF+XF+Y"</span><span class="p">},{</span><span class="s">"Y"</span><span class="p">,</span><span class="s">"XF-YF-X"</span><span class="p">}},</span>
+<span class="w">          </span><span class="n">La</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">SierpinskiCurve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">7</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">SierpinskiCurve</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.2</span><span class="o">*</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig003" id="lsystem-fig003" href="#lsystem-fig003"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/ae15acee7f3d167fd71f4f898b6280f7.webp" alt="Figure lsystem 003 Generated with Asymptote" loading="lazy" width="424" height="424"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 003: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0030.asy">
+              Show lsystem/fig0030.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa610f8eecd62932e42b35b661ee410aa4" value="Hide All Codes"><input type="button" class="hst" id="btnae15acee7f3d167fd71f4f898b6280f7" name="btnae15acee7f3d167fd71f4f898b6280f7" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnae15acee7f3d167fd71f4f898b6280f7">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">SierpinskiCarpet</span><span class="o">=</span>
+<span class="w">  </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F+F+F+F"</span><span class="p">,</span>
+<span class="w">          </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"FF+F+F+F+FF"</span><span class="p">}},</span>
+<span class="w">          </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">SierpinskiCarpet</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">SierpinskiCarpet</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.2</span><span class="o">*</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig004" id="lsystem-fig004" href="#lsystem-fig004"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/4a098626340ccf28e7be8348a0ac0a10.webp" alt="Figure lsystem 004 Generated with Asymptote" loading="lazy" width="424" height="488"><br>
+</td>
+<td valign="top">
+<p><a href="http://www.cs.unh.edu/~charpov/Programming/L-systems/">Source</a></p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 004: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0040.asy">
+              Show lsystem/fig0040.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa960672ab7b937c2e3e3b9595fb8e2f0e" value="Hide All Codes"><input type="button" class="hst" id="btn4a098626340ccf28e7be8348a0ac0a10" name="btn4a098626340ccf28e7be8348a0ac0a10" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn4a098626340ccf28e7be8348a0ac0a10">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Koch</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"+F--F--F"</span><span class="p">,</span>
+<span class="w">                     </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"F+F--F+F"</span><span class="p">}},</span>
+<span class="w">                     </span><span class="n">La</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">Koch</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">Koch</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="nv">paleyellow</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="nv">bp</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig005" id="lsystem-fig005" href="#lsystem-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/5e249a3776bfd5b0a1b8a899c479a48e.webp" alt="Figure lsystem 005 Generated with Asymptote" loading="lazy" width="424" height="404"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0050.asy">
+              Show lsystem/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa0799445333cc015ae9e09bf9d84242b8" value="Hide All Codes"><input type="button" class="hst" id="btn5e249a3776bfd5b0a1b8a899c479a48e" name="btn5e249a3776bfd5b0a1b8a899c479a48e" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn5e249a3776bfd5b0a1b8a899c479a48e">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Koch</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"+F+F+F+F+F"</span><span class="p">,</span>
+<span class="w">                     </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"F-F++F-F"</span><span class="p">}},</span>
+<span class="w">                     </span><span class="n">La</span><span class="o">=</span><span class="mi">72</span><span class="p">);</span>
+<span class="n">Koch</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">Koch</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="nv">paleyellow</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="nv">bp</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig006" id="lsystem-fig006" href="#lsystem-fig006"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/9cef910bccc9403b2025425d1d15e279.webp" alt="Figure lsystem 006 Generated with Asymptote" loading="lazy" width="282" height="246"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 006: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0060.asy">
+              Show lsystem/fig0060.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa05315a29658d8e5aaacc81539129e462" value="Hide All Codes"><input type="button" class="hst" id="btn9cef910bccc9403b2025425d1d15e279" name="btn9cef910bccc9403b2025425d1d15e279" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn9cef910bccc9403b2025425d1d15e279">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Koch</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"-F--F--F"</span><span class="p">,</span>
+<span class="w">                     </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"F-F++F-F"</span><span class="p">}},</span>
+<span class="w">                     </span><span class="n">La</span><span class="o">=</span><span class="mi">60</span><span class="p">);</span>
+<span class="n">Koch</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">Koch</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="nv">paleyellow</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="nv">bp</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig007" id="lsystem-fig007" href="#lsystem-fig007"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/d78fe10f426e21ce5f25728c957f3913.webp" alt="Figure lsystem 007 Generated with Asymptote" loading="lazy" width="282" height="282"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 007: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0070.asy">
+              Show lsystem/fig0070.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsad78fe10f426e21ce5f25728c957f3913" value="Hide All Codes"><input type="button" class="hst" id="btnd78fe10f426e21ce5f25728c957f3913" name="btnd78fe10f426e21ce5f25728c957f3913" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnd78fe10f426e21ce5f25728c957f3913">
+<span></span><span class="c">// Quadratic Koch Island</span>
+<span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"F-F+F+FFF-F-F+F"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">QuadraticKochIsland</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F+F+F+F"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">QuadraticKochIsland</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">QuadraticKochIsland</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig008" id="lsystem-fig008" href="#lsystem-fig008"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/6d62f3bcfa0b125eb5d410fa83c18bbc.webp" alt="Figure lsystem 008 Generated with Asymptote" loading="lazy" width="283" height="283"><br>
+</td>
+<td valign="top">
+<p><a href="http://www.cs.unh.edu/~charpov/Programming/L-systems/">Source</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 008: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0080.asy">
+              Show lsystem/fig0080.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa46a5b8bc3b9fa31e34b5d606b5a1bdd9" value="Hide All Codes"><input type="button" class="hst" id="btn6d62f3bcfa0b125eb5d410fa83c18bbc" name="btn6d62f3bcfa0b125eb5d410fa83c18bbc" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn6d62f3bcfa0b125eb5d410fa83c18bbc">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">HilbertCurve</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"X"</span><span class="p">,</span>
+<span class="w">                             </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"-YF+XFX+FY-"</span><span class="p">},{</span><span class="s">"Y"</span><span class="p">,</span><span class="s">"+XF-YFY-FX+"</span><span class="p">}},</span>
+<span class="w">                             </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">HilbertCurve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">6</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">HilbertCurve</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">1</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">lightgrey</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig009" id="lsystem-fig009" href="#lsystem-fig009"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/96694ce6f393beec59f58146c965889f.webp" alt="Figure lsystem 009 Generated with Asymptote" loading="lazy" width="283" height="283"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 009: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0090.asy">
+              Show lsystem/fig0090.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsad2a63117d5d4034fffeb698d68d3e229" value="Hide All Codes"><input type="button" class="hst" id="btn96694ce6f393beec59f58146c965889f" name="btn96694ce6f393beec59f58146c965889f" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn96694ce6f393beec59f58146c965889f">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Fass</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"-L"</span><span class="p">,</span>
+<span class="w">                     </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"L"</span><span class="p">,</span><span class="s">"LFLF+RFR+FLFL-FRF-LFL-FR+F+RF-LFL-FRFRFR+"</span><span class="p">},</span>
+<span class="w">                                    </span><span class="p">{</span><span class="s">"R"</span><span class="p">,</span><span class="s">"-LFLFLF+RFR+FL-F-LF+RFR+FLF+RFRF-LFL-FRFR"</span><span class="p">}},</span>
+<span class="w">                     </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">);</span>
+<span class="n">Fass</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Fass</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">1</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">lightgrey</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig010" id="lsystem-fig010" href="#lsystem-fig010"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/80a7173d56506f21c84fe8ef23006587.webp" alt="Figure lsystem 010 Generated with Asymptote" loading="lazy" width="282" height="316"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 010: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0100.asy">
+              Show lsystem/fig0100.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7c30c7d100a0e523527e1684be076f66" value="Hide All Codes"><input type="button" class="hst" id="btn80a7173d56506f21c84fe8ef23006587" name="btn80a7173d56506f21c84fe8ef23006587" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn80a7173d56506f21c84fe8ef23006587">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">((</span><span class="mi">10</span><span class="p">,</span><span class="mi">5</span><span class="p">,</span><span class="mi">6</span><span class="p">));</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"^&lt;XF^&lt;XFX-F^&gt;&gt;XFX&amp;F+&gt;&gt;XFX-F&gt;X-&gt;"</span><span class="p">}};</span>
+<span class="n">Lsystem3</span><span class="w"> </span><span class="n">HilbertCurve3D</span><span class="o">=</span><span class="n">Lsystem3</span><span class="p">(</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">);</span>
+<span class="n">HilbertCurve3D</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+
+<span class="c">// !! Use a lot of memory !!</span>
+<span class="c">/* path3[] g=HilbertCurve3D.paths3();</span>
+<span class="c">   draw(g[0], linewidth(bp)+0.9*yellow);</span>
+<span class="c">*/</span>
+
+<span class="n">HilbertCurve3D</span><span class="p">.</span><span class="n">drawpaths3</span><span class="p">(</span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">)</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig011" id="lsystem-fig011" href="#lsystem-fig011"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/55f4b521540cd0fcd1f15fb123451419.webp" alt="Figure lsystem 011 Generated with Asymptote" loading="lazy" width="424" height="424"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 011: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0110.asy">
+              Show lsystem/fig0110.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa34ee3e5123abde2931c0b1f89ab55c35" value="Hide All Codes"><input type="button" class="hst" id="btn55f4b521540cd0fcd1f15fb123451419" name="btn55f4b521540cd0fcd1f15fb123451419" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn55f4b521540cd0fcd1f15fb123451419">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"FF"</span><span class="p">},</span>
+<span class="w">                  </span><span class="p">{</span><span class="s">"H"</span><span class="p">,</span><span class="s">"+F+FH++FFH++F+FF+FH++FFH++F+F-"</span><span class="p">}};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">H</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"+H"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">);</span>
+<span class="n">H</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">H</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">white</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig012" id="lsystem-fig012" href="#lsystem-fig012"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/278ea580b918ed9746ca19971d359231.webp" alt="Figure lsystem 012 Generated with Asymptote" loading="lazy" width="282" height="193"><br>
+</td>
+<td valign="top">
+<p><a href="http://www.cs.unh.edu/~charpov/Programming/L-systems/">Source</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 012: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0120.asy">
+              Show lsystem/fig0120.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaadcac1b072b425f1b17e137606451720" value="Hide All Codes"><input type="button" class="hst" id="btn278ea580b918ed9746ca19971d359231" name="btn278ea580b918ed9746ca19971d359231" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn278ea580b918ed9746ca19971d359231">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">""</span><span class="p">},{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"-FX++FY-"</span><span class="p">},{</span><span class="s">"Y"</span><span class="p">,</span><span class="s">"+FX--FY+"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">dragon</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"X"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">45</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">dragon</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">12</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">dragon</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">white</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig013" id="lsystem-fig013" href="#lsystem-fig013"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/76f96ff4d245cbf11bb5d5b76c11d596.webp" alt="Figure lsystem 013 Generated with Asymptote" loading="lazy" width="339" height="339"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 013: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0130.asy">
+              Show lsystem/fig0130.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa76f96ff4d245cbf11bb5d5b76c11d596" value="Hide All Codes"><input type="button" class="hst" id="btn76f96ff4d245cbf11bb5d5b76c11d596" name="btn76f96ff4d245cbf11bb5d5b76c11d596" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn76f96ff4d245cbf11bb5d5b76c11d596">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"F"</span><span class="p">,</span><span class="s">"-F+F-F-F+F+FF-F+F+FF+F-F-FF+FF-FF+F+F-FF-F-F+FF-F-F+F+F-F+"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">segment32Curve</span><span class="o">=</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F+F+F+F"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">45</span><span class="p">);</span>
+<span class="n">segment32Curve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">segment32Curve</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="nv">blue</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig014" id="lsystem-fig014" href="#lsystem-fig014"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/07d292802d108965672228097b898fc3.webp" alt="Figure lsystem 014 Generated with Asymptote" loading="lazy" width="339" height="320"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 014: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0140.asy">
+              Show lsystem/fig0140.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa81ac3a2392b784a95be2012f11990a5e" value="Hide All Codes"><input type="button" class="hst" id="btn07d292802d108965672228097b898fc3" name="btn07d292802d108965672228097b898fc3" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn07d292802d108965672228097b898fc3">
+<span></span><span class="c">// Peano Gosper curve</span>
+<span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">PeanoGosperCurve</span><span class="o">=</span>
+<span class="w">  </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"FX"</span><span class="p">,</span>
+<span class="w">          </span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"X+YF++YF-FX--FXFX-YF+"</span><span class="p">},{</span><span class="s">"Y"</span><span class="p">,</span><span class="s">"-FX+YFYF++YF+FX--FX-Y"</span><span class="p">}},</span>
+<span class="w">          </span><span class="n">La</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">0</span><span class="p">);</span>
+<span class="n">PeanoGosperCurve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">PeanoGosperCurve</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig015" id="lsystem-fig015" href="#lsystem-fig015"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/4c5ed4aa46f5a46392dcf2c254304309.webp" alt="Figure lsystem 015 Generated with Asymptote" loading="lazy" width="339" height="339"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 015: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0150.asy">
+              Show lsystem/fig0150.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa157ef48d2d1a9a4ac1d1117bbca0ba31" value="Hide All Codes"><input type="button" class="hst" id="btn4c5ed4aa46f5a46392dcf2c254304309" name="btn4c5ed4aa46f5a46392dcf2c254304309" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn4c5ed4aa46f5a46392dcf2c254304309">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"X"</span><span class="p">,</span><span class="s">"XF-F+F-XF+F+XF-F+F-X"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">squareCurve</span><span class="o">=</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F+XF+F+XF"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">45</span><span class="p">);</span>
+<span class="n">squareCurve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">squareCurve</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="nv">grey</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig016" id="lsystem-fig016" href="#lsystem-fig016"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/2ae57073fc8fb7bec3f8c41fa3b49d09.webp" alt="Figure lsystem 016 Generated with Asymptote" loading="lazy" width="339" height="339"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 016: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0160.asy">
+              Show lsystem/fig0160.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa7f57c1da39ca0e28b91f4d499517ed5c" value="Hide All Codes"><input type="button" class="hst" id="btn2ae57073fc8fb7bec3f8c41fa3b49d09" name="btn2ae57073fc8fb7bec3f8c41fa3b49d09" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn2ae57073fc8fb7bec3f8c41fa3b49d09">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{{</span><span class="s">"L"</span><span class="p">,</span><span class="s">"+R-F-R+"</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="s">"R"</span><span class="p">,</span><span class="s">"-L+F+L-"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">squareCurve</span><span class="o">=</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"L--F--L--F"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">45</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">45</span><span class="p">);</span>
+<span class="n">squareCurve</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">9</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">squareCurve</span><span class="p">.</span><span class="n">paths</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">&amp;</span><span class="k">cycle</span><span class="p">,</span><span class="w"> </span><span class="nv">grey</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.9</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig017" id="lsystem-fig017" href="#lsystem-fig017"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/2aec185e26cd087bb4b3936b8f9c8860.webp" alt="Figure lsystem 017 Generated with Asymptote" loading="lazy" width="282" height="283"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 017: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0170.asy">
+              Show lsystem/fig0170.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa8a929b06c6410fae031ea55f2de127c6" value="Hide All Codes"><input type="button" class="hst" id="btn2aec185e26cd087bb4b3936b8f9c8860" name="btn2aec185e26cd087bb4b3936b8f9c8860" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn2aec185e26cd087bb4b3936b8f9c8860">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">"F+f-FF+F+FF+Ff+FF-f+FF-F-FF-Ff-FFF"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"f"</span><span class="p">,</span><span class="w"> </span><span class="s">"ffffff"</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">oer</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F+F+F+F"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="n">La</span><span class="o">=</span><span class="mi">91</span><span class="p">);</span>
+
+<span class="n">oer</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">oer</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nv">bp</span><span class="o">+</span><span class="mf">0.8</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig018" id="lsystem-fig018" href="#lsystem-fig018"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/4629ec12c42ac9a5b03930a5e730411d.webp" alt="Figure lsystem 018 Generated with Asymptote" loading="lazy" width="424" height="254"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 018: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0180.asy">
+              Show lsystem/fig0180.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa55e2690c1e8885c3e42e67335008c075" value="Hide All Codes"><input type="button" class="hst" id="btn4629ec12c42ac9a5b03930a5e730411d" name="btn4629ec12c42ac9a5b03930a5e730411d" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn4629ec12c42ac9a5b03930a5e730411d">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"P"</span><span class="p">,</span><span class="w"> </span><span class="s">"--FR++++FS--FU"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Q"</span><span class="p">,</span><span class="w"> </span><span class="s">"FT++FR----FS++"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"R"</span><span class="p">,</span><span class="w"> </span><span class="s">"++FP----FQ++FT"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"S"</span><span class="p">,</span><span class="w"> </span><span class="s">"FU--FP++++FQ--"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"T"</span><span class="p">,</span><span class="w"> </span><span class="s">"+FU--FP+"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"U"</span><span class="p">,</span><span class="w"> </span><span class="s">"-FQ++FT-"</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">pentive</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"Q"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">36</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">180</span><span class="p">);</span>
+
+<span class="n">pentive</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">8</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">pentive</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="mf">0.8</span><span class="o">*</span><span class="nv">yellow</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig019" id="lsystem-fig019" href="#lsystem-fig019"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/66bb0f6149dbca7d05712495180c66d7.webp" alt="Figure lsystem 019 Generated with Asymptote" loading="lazy" width="339" height="339"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 019: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0190.asy">
+              Show lsystem/fig0190.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaba32c0defd6069e8d4020061e7f825eb" value="Hide All Codes"><input type="button" class="hst" id="btn66bb0f6149dbca7d05712495180c66d7" name="btn66bb0f6149dbca7d05712495180c66d7" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn66bb0f6149dbca7d05712495180c66d7">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"A"</span><span class="p">,</span><span class="w"> </span><span class="s">"X+X+X+X+X+X+"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="s">"[F+F+F+F[---X-Y]+++++F++++++++F-F-F-F]"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Y"</span><span class="p">,</span><span class="w"> </span><span class="s">"[F+F+F+F[---Y]+++++F++++++++F-F-F-F]"</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">spiral</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"AAAA"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="n">La</span><span class="o">=</span><span class="mi">15</span><span class="p">);</span>
+
+<span class="n">spiral</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">6</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">spiral</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="mf">0.9</span><span class="o">*</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">Fill</span><span class="p">(</span><span class="nv">black</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig020" id="lsystem-fig020" href="#lsystem-fig020"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/59668bda4ebe5f1897370379e5702c23.webp" alt="Figure lsystem 020 Generated with Asymptote" loading="lazy" width="342" height="359"><br>
+</td>
+<td valign="top">
+<p><a href="https://en.wikipedia.org/wiki/Penrose_tiling#Rhombus_tiling_(P3">Rhombus tiling (P3)</a>).</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 020: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0200.asy">
+              Show lsystem/fig0200.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsafc9d075860d6b5b5e29a80066901f3b9" value="Hide All Codes"><input type="button" class="hst" id="btn59668bda4ebe5f1897370379e5702c23" name="btn59668bda4ebe5f1897370379e5702c23" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn59668bda4ebe5f1897370379e5702c23">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"6"</span><span class="p">,</span><span class="s">"8F++9F----7F[-8F----6F]++"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"7"</span><span class="p">,</span><span class="s">"+8F--9F[---6F--7F]+"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"8"</span><span class="p">,</span><span class="s">"-6F++7F[+++8F++9F]-"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"9"</span><span class="p">,</span><span class="s">"--8F++++6F[+9F++++7F]--7F"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"F"</span><span class="p">,</span><span class="s">""</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Penrose</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"[7]++[7]++[7]++[7]++[7]"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mi">36</span><span class="p">);</span>
+<span class="n">Penrose</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Penrose</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">FillDraw</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">,</span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">1</span><span class="nv">mm</span><span class="p">))));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig021" id="lsystem-fig021" href="#lsystem-fig021"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/8d8f087453bb07dcc6337377a06c0d72.webp" alt="Figure lsystem 021 Generated with Asymptote" loading="lazy" width="342" height="429"><br>
+</td>
+<td valign="top">
+<p><a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tiling</a></p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 021: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0210.asy">
+              Show lsystem/fig0210.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsac3eb3436545fa27a9e6ac062ccfc5abd" value="Hide All Codes"><input type="button" class="hst" id="btn8d8f087453bb07dcc6337377a06c0d72" name="btn8d8f087453bb07dcc6337377a06c0d72" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn8d8f087453bb07dcc6337377a06c0d72">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"W"</span><span class="p">,</span><span class="w"> </span><span class="s">"YF++ZF----XF[-YF----WF]++"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="s">"+YF--ZF[---WF--XF]+"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Y"</span><span class="p">,</span><span class="w"> </span><span class="s">"-WF++XF[+++YF++ZF]-"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Z"</span><span class="p">,</span><span class="w"> </span><span class="s">"--YF++++WF[+ZF++++XF]--XF"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Penrose</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"++ZF----XF-YF----WF"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="n">La</span><span class="o">=</span><span class="mi">36</span><span class="p">);</span>
+
+<span class="n">Penrose</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Penrose</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">FillDraw</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">,</span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">1</span><span class="nv">mm</span><span class="p">))));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig022" id="lsystem-fig022" href="#lsystem-fig022"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/30d68ffee52df94db27b2d3b8c7a80ce.webp" alt="Figure lsystem 022 Generated with Asymptote" loading="lazy" width="342" height="359"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 022: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0220.asy">
+              Show lsystem/fig0220.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsac5d69e73a1e4926078b8a3eae4a9e0e7" value="Hide All Codes"><input type="button" class="hst" id="btn30d68ffee52df94db27b2d3b8c7a80ce" name="btn30d68ffee52df94db27b2d3b8c7a80ce" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn30d68ffee52df94db27b2d3b8c7a80ce">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">12</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="p">{</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"W"</span><span class="p">,</span><span class="w"> </span><span class="s">"YF++ZF----XF[-YF----WF]++"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="s">"+YF--ZF[---WF--XF]+"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Y"</span><span class="p">,</span><span class="w"> </span><span class="s">"-WF++XF[+++YF++ZF]-"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Z"</span><span class="p">,</span><span class="w"> </span><span class="s">"--YF++++WF[+ZF++++XF]--XF"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">Penrose</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"[X][Y]++[X][Y]++[X][Y]++[X][Y]++[X][Y]"</span><span class="p">,</span><span class="n">rules</span><span class="p">,</span><span class="n">La</span><span class="o">=</span><span class="mi">36</span><span class="p">);</span>
+
+<span class="n">Penrose</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">Penrose</span><span class="p">.</span><span class="n">paths</span><span class="p">(),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">));</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">2</span><span class="nv">mm</span><span class="p">,</span><span class="w"> </span><span class="nf">FillDraw</span><span class="p">(</span><span class="nv">lightyellow</span><span class="p">,</span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">1</span><span class="nv">mm</span><span class="p">))));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig023" id="lsystem-fig023" href="#lsystem-fig023"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/dc61709454f3441bbff8685faf8469b9.webp" alt="Figure lsystem 023 Generated with Asymptote" loading="lazy" width="246" height="377"><br>
+</td>
+<td valign="top">
+<p><a href="http://www.cs.unh.edu/~charpov/Programming/L-systems/">Inspiration</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 023: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0230.asy">
+              Show lsystem/fig0230.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsadb5b7c75ffda1d9198702ed863705994" value="Hide All Codes"><input type="button" class="hst" id="btndc61709454f3441bbff8685faf8469b9" name="btndc61709454f3441bbff8685faf8469b9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtndc61709454f3441bbff8685faf8469b9">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">settings</span><span class="p">.</span><span class="nf">outformat</span><span class="o">=</span><span class="s">"pdf"</span><span class="p">;</span><span class="w"> </span><span class="c">// for opacity</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">"FF-[-F+F+F]+[+F-F-F]"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">plant</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mf">22.5</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">90</span><span class="p">);</span>
+<span class="n">plant</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">5</span><span class="p">);</span>
+<span class="nf">path</span><span class="p">[]</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">plant</span><span class="p">.</span><span class="n">paths</span><span class="p">();</span>
+
+<span class="kt">tree</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">plant</span><span class="p">.</span><span class="kt">tree</span><span class="p">();</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">yellow</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">green</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.5</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">15</span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">brown</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.3</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="lsystem-fig024" id="lsystem-fig024" href="#lsystem-fig024"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="lsystem/544b64415b725418f7b7e654aa2c3633.webp" alt="Figure lsystem 024 Generated with Asymptote" loading="lazy" width="268" height="377"><br>
+</td>
+<td valign="top">
+<p><a href="http://www.cs.unh.edu/~charpov/Programming/L-systems/">Inspirtaion</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 024: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/lsystem/fig0240.asy">
+              Show lsystem/fig0240.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-10.html" rel="nofollow">L-System</a><br><a href="tag-191.html" rel="nofollow">#L-System</a> | <a href="tag-114.html" rel="nofollow">#Fractals</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa5905122a656830facf77a4bc3f890c04" value="Hide All Codes"><input type="button" class="hst" id="btn544b64415b725418f7b7e654aa2c3633" name="btn544b64415b725418f7b7e654aa2c3633" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn544b64415b725418f7b7e654aa2c3633">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">Lsystem</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">10</span><span class="nv">cm</span><span class="p">);</span>
+<span class="nv">settings</span><span class="p">.</span><span class="nf">outformat</span><span class="o">=</span><span class="s">"pdf"</span><span class="p">;</span><span class="w"> </span><span class="c">// for opacity</span>
+
+<span class="nf">string</span><span class="p">[][]</span><span class="w"> </span><span class="n">rules</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="nf">string</span><span class="p">[][]{{</span><span class="s">"F"</span><span class="p">,</span><span class="w"> </span><span class="s">"FF"</span><span class="p">},{</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="s">"F-[[X]+X]+F[+FX]-X"</span><span class="p">}};</span>
+<span class="n">Lsystem</span><span class="w"> </span><span class="n">plant</span><span class="o">=</span><span class="n">Lsystem</span><span class="p">(</span><span class="s">"X"</span><span class="p">,</span><span class="w"> </span><span class="n">rules</span><span class="p">,</span><span class="w"> </span><span class="n">La</span><span class="o">=</span><span class="mf">22.5</span><span class="p">,</span><span class="w"> </span><span class="n">Lai</span><span class="o">=</span><span class="mi">90</span><span class="p">);</span>
+<span class="n">plant</span><span class="p">.</span><span class="n">iterate</span><span class="p">(</span><span class="mi">8</span><span class="p">);</span>
+<span class="nf">path</span><span class="p">[]</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">plant</span><span class="p">.</span><span class="n">paths</span><span class="p">();</span>
+
+<span class="kt">tree</span><span class="w"> </span><span class="n">g</span><span class="o">=</span><span class="n">plant</span><span class="p">.</span><span class="kt">tree</span><span class="p">();</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">yellow</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">green</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.5</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="nl">i:</span><span class="n">g</span><span class="p">.</span><span class="n">keys</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">11</span><span class="p">))</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">].</span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="nv">brown</span><span class="o">+</span><span class="nf">opacity</span><span class="p">(</span><span class="mf">0.3</span><span class="p">));</span>
+<span class="p">}</span>
+
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="nf">Fill</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

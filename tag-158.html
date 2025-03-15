@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Light (3D) -- Asymptote Gallery</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<div class="content">
+<h1>Asymptote Gallery Tagged by Light (3D) #158</h1>
+<a class="permalink" name="solids-fig001" id="solids-fig001" href="#solids-fig001"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="solids/851bb01ef5073b6c988334eb0ca5bf1c.webp" alt="Figure solids 001 Generated with Asymptote" loading="lazy" width="170" height="170"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 001: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/solids/fig0010.asy">
+              Show solids/fig0010.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-15.html" rel="nofollow">Solids.asy</a><br><a href="tag-179.html" rel="nofollow">#Solid</a> | <a href="tag-158.html" rel="nofollow">#Light (3D)</a> | <a href="tag-153.html" rel="nofollow">#Draw (3D)</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-165.html" rel="nofollow">#Sphere</a> | <a href="tag-180.html" rel="nofollow">#Revolution</a> | <a href="tag-163.html" rel="nofollow">#Projection (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsabbb3011008cb76cca6ebc234bb3cad97" value="Hide All Codes"><input type="button" class="hst" id="btn851bb01ef5073b6c988334eb0ca5bf1c" name="btn851bb01ef5073b6c988334eb0ca5bf1c" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn851bb01ef5073b6c988334eb0ca5bf1c">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">solids</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="n">three</span><span class="p">;</span>
+<span class="nv">currentprojection</span><span class="o">=</span><span class="n">orthographic</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">6</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="n">material</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">material</span><span class="p">(</span>
+<span class="w">  </span><span class="n">diffusepen</span><span class="o">=</span><span class="nv">yellow</span><span class="p">,</span>
+<span class="w">  </span><span class="n">emissivepen</span><span class="o">=</span><span class="nv">black</span><span class="p">,</span>
+<span class="w">  </span><span class="n">specularpen</span><span class="o">=</span><span class="nv">orange</span><span class="p">,</span>
+<span class="w">  </span><span class="n">shininess</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span>
+<span class="w">  </span><span class="n">metallic</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+<span class="w">  </span><span class="n">fresnel0</span><span class="o">=</span><span class="mf">0.07</span>
+<span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">(</span><span class="nf">sphere</span><span class="p">(</span><span class="mi">1</span><span class="p">)),</span><span class="w"> </span><span class="n">m</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="solids-fig002" id="solids-fig002" href="#solids-fig002"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="solids/8124c84ef95dfbd189b3c8fdaa22685b.webp" alt="Figure solids 002 Generated with Asymptote" loading="lazy" width="170" height="169"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 002: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/solids/fig0020.asy">
+              Show solids/fig0020.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-15.html" rel="nofollow">Solids.asy</a><br><a href="tag-179.html" rel="nofollow">#Solid</a> | <a href="tag-158.html" rel="nofollow">#Light (3D)</a> | <a href="tag-153.html" rel="nofollow">#Draw (3D)</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-165.html" rel="nofollow">#Sphere</a> | <a href="tag-180.html" rel="nofollow">#Revolution</a> | <a href="tag-163.html" rel="nofollow">#Projection (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsae3509c6b68aa941cff024fdc25e9af26" value="Hide All Codes"><input type="button" class="hst" id="btn8124c84ef95dfbd189b3c8fdaa22685b" name="btn8124c84ef95dfbd189b3c8fdaa22685b" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn8124c84ef95dfbd189b3c8fdaa22685b">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">solids</span><span class="p">;</span>
+<span class="nv">currentlight</span><span class="o">=</span><span class="nf">light</span><span class="p">(</span><span class="nv">paleyellow</span><span class="p">,</span><span class="w"> </span><span class="n">specularfactor</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">6</span><span class="p">));</span>
+
+<span class="nf">size</span><span class="p">(</span><span class="mi">6</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">sphere</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="n">n</span><span class="o">=</span><span class="mi">4</span><span class="o">*</span><span class="n">nslice</span><span class="p">),</span><span class="w"> </span><span class="nf">linewidth</span><span class="p">(</span><span class="nv">bp</span><span class="p">),</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="mi">10</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">(</span><span class="nf">sphere</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="n">n</span><span class="o">=</span><span class="mi">4</span><span class="o">*</span><span class="n">nslice</span><span class="p">)),</span><span class="w"> </span><span class="nv">orange</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="solids-fig005" id="solids-fig005" href="#solids-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="solids/d580625d324804618ca2b3fb3d5131c7.webp" alt="Figure solids 005 Generated with Asymptote" loading="lazy" width="170" height="170"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/solids/fig0050.asy">
+              Show solids/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-3.html" rel="nofollow">Examples 3D</a> | <a href="category-15.html" rel="nofollow">Solids.asy</a><br><a href="tag-163.html" rel="nofollow">#Projection (3D)</a> | <a href="tag-179.html" rel="nofollow">#Solid</a> | <a href="tag-162.html" rel="nofollow">#Transform (3D)</a> | <a href="tag-180.html" rel="nofollow">#Revolution</a> | <a href="tag-152.html" rel="nofollow">#Surface</a> | <a href="tag-165.html" rel="nofollow">#Sphere</a> | <a href="tag-158.html" rel="nofollow">#Light (3D)</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa3f72eb6dea203f468d5b31aa7e805880" value="Hide All Codes"><input type="button" class="hst" id="btnd580625d324804618ca2b3fb3d5131c7" name="btnd580625d324804618ca2b3fb3d5131c7" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtnd580625d324804618ca2b3fb3d5131c7">
+<span></span><span class="k">import</span><span class="w"> </span><span class="n">solids</span><span class="p">;</span>
+<span class="nf">size</span><span class="p">(</span><span class="mi">6</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="nv">currentlight</span><span class="o">=</span><span class="nf">light</span><span class="p">(</span><span class="n">diffuse</span><span class="o">=</span><span class="nv">yellow</span><span class="p">,</span><span class="w"> </span><span class="n">specular</span><span class="o">=</span><span class="nv">blue</span><span class="p">,</span><span class="w"> </span><span class="n">specularfactor</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="mi">10</span><span class="p">));</span>
+<span class="c">// currentprojection=orthographic(100,100,30);</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="mi">2</span><span class="p">;</span>
+
+<span class="n">skeleton</span><span class="w"> </span><span class="n">s</span><span class="p">;</span>
+<span class="kt">revolution</span><span class="w"> </span><span class="n">sph</span><span class="o">=</span><span class="nf">sphere</span><span class="p">(</span><span class="n">O</span><span class="p">,</span><span class="n">r</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="nf">surface</span><span class="p">(</span><span class="n">sph</span><span class="p">),</span><span class="nv">red</span><span class="p">);</span>
+
+<span class="kt">triple</span><span class="w"> </span><span class="n">cam</span><span class="o">=</span><span class="nf">unit</span><span class="p">(</span><span class="nv">currentprojection</span><span class="p">.</span><span class="n">camera</span><span class="p">);</span>
+<span class="kt">revolution</span><span class="w"> </span><span class="n">cle</span><span class="o">=</span><span class="kt">revolution</span><span class="p">(</span><span class="n">O</span><span class="p">,</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">90</span><span class="p">,</span><span class="nf">Z</span><span class="p">)</span><span class="o">*</span><span class="n">cam</span><span class="p">),</span><span class="n">cam</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">cle</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="nv">pt</span><span class="o">+</span><span class="nv">black</span><span class="p">);</span>
+
+</pre></div>
+</div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>

@@ -1,0 +1,552 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN">
+<html>
+<head>
+<link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="asymptote,latex,graphique,graphic,scientifique,scientific,logiciel,software">
+<meta name="description" content="Examples of asymptote graphics codes and pictures">
+<meta name="author" content="Philippe Ivaldi">
+<link href="css/style-asy.css" rel="stylesheet" type="text/css">
+<link href="css/style-pygmentize-zenburn.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/jquery.js"></script><script type="text/javascript" src="js/pi.js"></script><title>Tiling</title>
+</head>
+<body>
+<div class="menuhf">
+<span><a href="index.html">Home</a></span><span><a href="https://github.com/pivaldi/asymptote-exemples/tree/master/tiling">Source Code</a></span><span>☕ <a href="https://buymeacoffee.com/pivaldi">Buy Me a Coffee</a></span>
+</div>
+<h1>
+  Tesselation or tiling with the Asymptote drawing and programming software
+</h1>
+<p>
+  A tessellation or tiling is the covering of a surface using one or more
+  geometric shapes with no overlaps and no gaps. In mathematics, tessellation
+  can be generalized to higher dimensions and a variety of geometries.
+</p>
+<a class="permalink" name="tiling-fig001" id="tiling-fig001" href="#tiling-fig001"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/50b5f1dc25bd9f2dab00d4193e679b05.webp" alt="Figure tiling 001 Generated with Asymptote" loading="lazy" width="284" height="319"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 001: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0010.asy">
+              Show tiling/fig0010.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a> | <a href="tag-99.html" rel="nofollow">#Function (creating)</a> | <a href="tag-86.html" rel="nofollow">#Picture</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa12b7f998265daa2ddc15d9e38437391b" value="Hide All Codes"><input type="button" class="hst" id="btn50b5f1dc25bd9f2dab00d4193e679b05" name="btn50b5f1dc25bd9f2dab00d4193e679b05" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn50b5f1dc25bd9f2dab00d4193e679b05">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">picture</span><span class="w"> </span><span class="nf">pavehexagonal</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">depth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">path</span><span class="w"> </span><span class="n">hexa</span><span class="o">=</span><span class="nf">polygon</span><span class="p">(</span><span class="mi">6</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="nf">center</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="n">ap</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">rp</span><span class="p">,</span><span class="n">r_d</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="nv">pi</span><span class="p">;</span>
+
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="o">&lt;</span><span class="n">depth</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w">	</span><span class="p">{</span>
+<span class="w">	  </span><span class="n">a</span><span class="o">=</span><span class="n">i</span><span class="o">*</span><span class="mi">60</span><span class="o">-</span><span class="mi">30</span><span class="p">;</span>
+<span class="w">	  </span><span class="n">r</span><span class="o">=</span><span class="n">j</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">	  </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">	  </span><span class="nf">filldraw</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="o">/</span><span class="n">depth</span><span class="o">*</span><span class="mf">.8</span><span class="nv">red</span><span class="o">+</span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="n">j</span><span class="o">/</span><span class="n">depth</span><span class="p">)</span><span class="o">*</span><span class="mf">.8</span><span class="o">*</span><span class="nv">blue</span><span class="p">);</span>
+<span class="w">	  </span><span class="c">//Uncomment to see centers of hexagons</span>
+<span class="w">	  </span><span class="nf">dot</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="nf">midpoint</span><span class="p">(</span><span class="nf">point</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="nf">point</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="mi">3</span><span class="p">)));</span>
+<span class="w">	  </span><span class="c">//Uncomment to see circles passing by centers</span>
+<span class="w">	  </span><span class="c">//draw(opic, scale(r)*unitcircle, j/depth*red+(1-j/depth)*blue);</span>
+<span class="w">	  </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">	  </span><span class="n">ap</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">	  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">&lt;</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span>
+<span class="w">	    </span><span class="p">{</span>
+<span class="w">	      </span><span class="n">r</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">((</span><span class="mf">1.5</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">k</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">4</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">	      </span><span class="n">ap</span><span class="o">+=</span><span class="n">r_d</span><span class="o">*</span><span class="nf">acos</span><span class="p">((</span><span class="n">rp</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">r</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">r</span><span class="o">*</span><span class="n">rp</span><span class="p">));</span>
+<span class="w">	      </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ap</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">	      </span><span class="nf">filldraw</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="o">/</span><span class="n">depth</span><span class="o">*</span><span class="mf">.8</span><span class="o">*</span><span class="nv">red</span><span class="o">+</span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="n">j</span><span class="o">/</span><span class="n">depth</span><span class="p">)</span><span class="o">*</span><span class="mf">.8</span><span class="o">*</span><span class="nv">blue</span><span class="p">);</span>
+<span class="w">	      </span><span class="c">//Uncomment to see the centers of hexagons</span>
+<span class="w">	      </span><span class="c">//dot(opic, shift(center)*midpoint(point(hexa,0)--point(hexa,3)));</span>
+<span class="w">	      </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">	      </span><span class="c">//Uncomment to see circles passing by centers</span>
+<span class="w">	      </span><span class="c">//draw(opic, scale(r)*unitcircle, j/depth*red+(1-j/depth)*blue);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="p">}</span>
+
+
+<span class="nf">add</span><span class="p">(</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="mi">7</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig002" id="tiling-fig002" href="#tiling-fig002"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/2285f35d0363fb4288bc48904815577a.webp" alt="Figure tiling 002 Generated with Asymptote" loading="lazy" width="170" height="170"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 002: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0020.asy">
+              Show tiling/fig0020.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a> | <a href="tag-81.html" rel="nofollow">#Clip</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa36fb7847451737d63240d659afbcdabf" value="Hide All Codes"><input type="button" class="hst" id="btn2285f35d0363fb4288bc48904815577a" name="btn2285f35d0363fb4288bc48904815577a" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn2285f35d0363fb4288bc48904815577a">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">6</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="c">//Circular paving with the unit hexagonal picture "hexa"</span>
+<span class="kt">picture</span><span class="w"> </span><span class="nf">pavehexagonal</span><span class="p">(</span><span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">depth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="nf">center</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="n">ap</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">rp</span><span class="p">,</span><span class="n">r_d</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="nv">pi</span><span class="p">;</span>
+
+<span class="w">  </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">hexa</span><span class="p">);</span>
+
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="o">&lt;</span><span class="n">depth</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w">	</span><span class="p">{</span>
+<span class="w">	  </span><span class="n">a</span><span class="o">=</span><span class="n">i</span><span class="o">*</span><span class="mi">60</span><span class="o">-</span><span class="mi">30</span><span class="p">;</span>
+<span class="w">	  </span><span class="n">r</span><span class="o">=</span><span class="n">j</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">	  </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">	  </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">	  </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">	  </span><span class="n">ap</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">	  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">&lt;</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span>
+<span class="w">	    </span><span class="p">{</span>
+<span class="w">	      </span><span class="n">r</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">((</span><span class="mf">1.5</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">k</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">4</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">	      </span><span class="n">ap</span><span class="o">+=</span><span class="n">r_d</span><span class="o">*</span><span class="nf">acos</span><span class="p">((</span><span class="n">rp</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">r</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">r</span><span class="o">*</span><span class="n">rp</span><span class="p">));</span>
+<span class="w">	      </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ap</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">	      </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">	      </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">	    </span><span class="p">}</span>
+<span class="w">	</span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">;</span>
+<span class="nf">fill</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="nf">polygon</span><span class="p">(</span><span class="mi">6</span><span class="p">));</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">inh</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mf">.6</span><span class="p">,</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="mi">4</span><span class="p">)</span><span class="o">--</span><span class="p">(</span><span class="mf">.5</span><span class="p">,</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span><span class="o">--</span><span class="k">cycle</span><span class="p">;</span>
+
+<span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nf">fill</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="o">*</span><span class="n">i</span><span class="p">)</span><span class="o">*</span><span class="n">inh</span><span class="p">,</span><span class="mf">.5</span><span class="nv">red</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="n">inh</span><span class="p">);</span>
+<span class="nf">add</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">45</span><span class="p">)</span><span class="o">*</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="mi">10</span><span class="p">));</span>
+<span class="nf">clip</span><span class="p">(</span><span class="nf">scale</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">*</span><span class="nf">shift</span><span class="p">(</span><span class="o">-</span><span class="mf">.5</span><span class="p">,</span><span class="o">-</span><span class="mf">.5</span><span class="p">)</span><span class="o">*</span><span class="nv">unitsquare</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig003" id="tiling-fig003" href="#tiling-fig003"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/e721ede3b8562422d0e85e87512d67e0.webp" alt="Figure tiling 003 Generated with Asymptote" loading="lazy" width="284" height="129"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 003: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0030.asy">
+              Show tiling/fig0030.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-68.html" rel="nofollow">#Path</a> | <a href="tag-86.html" rel="nofollow">#Picture</a> | <a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsae721ede3b8562422d0e85e87512d67e0" value="Hide All Codes"><input type="button" class="hst" id="btne721ede3b8562422d0e85e87512d67e0" name="btne721ede3b8562422d0e85e87512d67e0" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtne721ede3b8562422d0e85e87512d67e0">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">transform</span><span class="w"> </span><span class="n">r60</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="p">);</span>
+
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mf">.5</span><span class="p">);</span>
+<span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">C</span><span class="p">,</span><span class="w"> </span><span class="nv">E</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="nv">E</span><span class="p">;</span>
+
+<span class="kt">path</span><span class="w"> </span><span class="n">AB</span><span class="o">=</span><span class="n">A</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">90</span><span class="p">)}..(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.5</span><span class="p">)..</span><span class="n">B</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">0</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">DE</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="nv">E</span><span class="o">-</span><span class="n">A</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">AB</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">BC</span><span class="o">=</span><span class="n">B</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">45</span><span class="p">)}..(</span><span class="mf">.75</span><span class="p">,</span><span class="mf">.7</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">150</span><span class="p">)}..{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">135</span><span class="p">)}(</span><span class="mf">.65</span><span class="p">,</span><span class="mf">.75</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">70</span><span class="p">)}..(</span><span class="mf">.5</span><span class="p">,</span><span class="mf">1.25</span><span class="p">)..</span><span class="n">C</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">255</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">EF</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="n">F</span><span class="o">-</span><span class="n">B</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">BC</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">CD</span><span class="o">=</span><span class="n">C</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">255</span><span class="p">)}..(</span><span class="o">-</span><span class="mf">.4</span><span class="p">,</span><span class="mf">.5</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">200</span><span class="p">)}..</span><span class="n">D</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">160</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">FA</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">C</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">CD</span><span class="p">);</span>
+
+<span class="nf">draw</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="o">--</span><span class="n">C</span><span class="o">--</span><span class="n">D</span><span class="o">--</span><span class="nv">E</span><span class="o">--</span><span class="n">F</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span><span class="nf">linewidth</span><span class="p">(</span><span class="mi">2</span><span class="nv">pt</span><span class="p">));</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">AB</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">DE</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">red</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">BC</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">blue</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">EF</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">blue</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">CD</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">green</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">FA</span><span class="p">,</span><span class="mi">2</span><span class="nv">pt</span><span class="o">+</span><span class="mf">.8</span><span class="nv">green</span><span class="p">);</span>
+
+<span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">;</span>
+<span class="kt">picture</span><span class="w"> </span><span class="n">eye</span><span class="p">;</span>
+
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="n">AB</span><span class="o">--</span><span class="n">BC</span><span class="o">--</span><span class="n">CD</span><span class="o">--</span><span class="n">DE</span><span class="o">--</span><span class="n">EF</span><span class="o">--</span><span class="n">FA</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span><span class="nv">black</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.4</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">subpath</span><span class="p">(</span><span class="n">AB</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span><span class="o">--</span><span class="nf">subpath</span><span class="p">(</span><span class="n">BC</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">225</span><span class="p">)}..{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">245</span><span class="p">)}</span><span class="k">cycle</span><span class="p">,</span><span class="mf">.1</span><span class="nv">red</span><span class="o">+</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">point</span><span class="p">(</span><span class="n">BC</span><span class="p">,</span><span class="mf">0.1</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">115</span><span class="p">)}..</span><span class="w"> </span><span class="p">(</span><span class="mf">.8</span><span class="p">,</span><span class="mf">.55</span><span class="p">)</span><span class="w"> </span><span class="p">..(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.65</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">180</span><span class="p">)},</span><span class="nv">yellow</span><span class="o">+</span><span class="nv">grey</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.4</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">fill</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">shift</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="mf">.1</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.25</span><span class="p">)</span><span class="o">*</span><span class="nf">scale</span><span class="p">(</span><span class="mf">.5</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">);</span>
+<span class="nf">add</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">shift</span><span class="p">(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.9</span><span class="p">)</span><span class="o">*</span><span class="nf">scale</span><span class="p">(</span><span class="mf">.1</span><span class="p">)</span><span class="o">*</span><span class="n">eye</span><span class="p">);</span>
+
+<span class="nf">add</span><span class="p">(</span><span class="nf">shift</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="mi">0</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig004" id="tiling-fig004" href="#tiling-fig004"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/76a2cc516049013ac5b12bbbf9cd6e8a.webp" alt="Figure tiling 004 Generated with Asymptote" loading="lazy" width="425" height="466"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 004: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0040.asy">
+              Show tiling/fig0040.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa76a2cc516049013ac5b12bbbf9cd6e8a" value="Hide All Codes"><input type="button" class="hst" id="btn76a2cc516049013ac5b12bbbf9cd6e8a" name="btn76a2cc516049013ac5b12bbbf9cd6e8a" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn76a2cc516049013ac5b12bbbf9cd6e8a">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">15</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">transform</span><span class="w"> </span><span class="n">r60</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="p">);</span>
+<span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">;</span>
+<span class="kt">picture</span><span class="w"> </span><span class="n">eye</span><span class="p">;</span>
+
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="o">-</span><span class="mf">.5</span><span class="p">);</span>
+<span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">C</span><span class="p">,</span><span class="w"> </span><span class="nv">E</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="nv">E</span><span class="p">;</span>
+
+<span class="c">//Body - corps</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">AB</span><span class="o">=</span><span class="n">A</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">90</span><span class="p">)}..(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.5</span><span class="p">)..</span><span class="n">B</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">0</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">DE</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="nv">E</span><span class="o">-</span><span class="n">A</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">AB</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">BC</span><span class="o">=</span><span class="n">B</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">45</span><span class="p">)}..(</span><span class="mf">.75</span><span class="p">,</span><span class="mf">.7</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">150</span><span class="p">)}..{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">135</span><span class="p">)}(</span><span class="mf">.65</span><span class="p">,</span><span class="mf">.75</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">70</span><span class="p">)}..(</span><span class="mf">.5</span><span class="p">,</span><span class="mf">1.25</span><span class="p">)..</span><span class="n">C</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">255</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">EF</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="n">F</span><span class="o">-</span><span class="n">B</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">BC</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">CD</span><span class="o">=</span><span class="n">C</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">255</span><span class="p">)}..(</span><span class="o">-</span><span class="mf">.4</span><span class="p">,</span><span class="mf">.5</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">200</span><span class="p">)}..</span><span class="n">D</span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">160</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">FA</span><span class="o">=</span><span class="nf">shift</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">C</span><span class="p">)</span><span class="o">*</span><span class="nf">reverse</span><span class="p">(</span><span class="n">CD</span><span class="p">);</span>
+
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="n">AB</span><span class="o">--</span><span class="n">BC</span><span class="o">--</span><span class="n">CD</span><span class="o">--</span><span class="n">DE</span><span class="o">--</span><span class="n">EF</span><span class="o">--</span><span class="n">FA</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span><span class="nv">black</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+
+<span class="c">//Nozzle - bec</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">subpath</span><span class="p">(</span><span class="n">AB</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span><span class="o">--</span><span class="nf">subpath</span><span class="p">(</span><span class="n">BC</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">2</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">225</span><span class="p">)}..{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">245</span><span class="p">)}</span><span class="k">cycle</span><span class="p">,</span><span class="mf">.1</span><span class="nv">red</span><span class="o">+</span><span class="nv">yellow</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">point</span><span class="p">(</span><span class="n">BC</span><span class="p">,</span><span class="mf">0.1</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">115</span><span class="p">)}..</span><span class="w"> </span><span class="p">(</span><span class="mf">.8</span><span class="p">,</span><span class="mf">.55</span><span class="p">)</span><span class="w"> </span><span class="p">..(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.65</span><span class="p">){</span><span class="nf">dir</span><span class="p">(</span><span class="mi">180</span><span class="p">)},</span><span class="nv">yellow</span><span class="o">+</span><span class="nv">grey</span><span class="p">);</span>
+
+<span class="c">//Eye - oeil</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.4</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">filldraw</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.4</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">,</span><span class="nv">white</span><span class="p">);</span>
+<span class="nf">fill</span><span class="p">(</span><span class="n">eye</span><span class="p">,</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">*</span><span class="nf">shift</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="mf">.1</span><span class="p">)</span><span class="o">*</span><span class="nf">xscale</span><span class="p">(</span><span class="mf">.25</span><span class="p">)</span><span class="o">*</span><span class="nf">scale</span><span class="p">(</span><span class="mf">.5</span><span class="p">)</span><span class="o">*</span><span class="nv">unitcircle</span><span class="p">);</span>
+<span class="nf">add</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="nf">shift</span><span class="p">(</span><span class="mf">.6</span><span class="p">,</span><span class="mf">.9</span><span class="p">)</span><span class="o">*</span><span class="nf">scale</span><span class="p">(</span><span class="mf">.1</span><span class="p">)</span><span class="o">*</span><span class="n">eye</span><span class="p">);</span>
+
+<span class="c">//Circular paving with the unit hexagonal picture "hexa"</span>
+<span class="kt">picture</span><span class="w"> </span><span class="nf">pavehexagonal</span><span class="p">(</span><span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">depth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="nf">center</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="n">ap</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">rp</span><span class="p">,</span><span class="n">r_d</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="nv">pi</span><span class="p">;</span>
+
+<span class="w">  </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">hexa</span><span class="p">);</span>
+
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="o">&lt;</span><span class="n">depth</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="n">a</span><span class="o">=</span><span class="n">i</span><span class="o">*</span><span class="mi">60</span><span class="o">-</span><span class="mi">30</span><span class="p">;</span>
+<span class="w">   </span><span class="n">r</span><span class="o">=</span><span class="n">j</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">   </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">   </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">   </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">   </span><span class="n">ap</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">   </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">&lt;</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span>
+<span class="w">     </span><span class="p">{</span>
+<span class="w">       </span><span class="n">r</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">((</span><span class="mf">1.5</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">k</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">4</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">       </span><span class="n">ap</span><span class="o">+=</span><span class="n">r_d</span><span class="o">*</span><span class="nf">acos</span><span class="p">((</span><span class="n">rp</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">r</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">r</span><span class="o">*</span><span class="n">rp</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ap</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">       </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">     </span><span class="p">}</span>
+<span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">add</span><span class="p">(</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">30</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">,</span><span class="mi">3</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig005" id="tiling-fig005" href="#tiling-fig005"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/a6b76b980a3efecc64ac95069d557e1a.webp" alt="Figure tiling 005 Generated with Asymptote" loading="lazy" width="284" height="317"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 005: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0050.asy">
+              Show tiling/fig0050.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsaa6b76b980a3efecc64ac95069d557e1a" value="Hide All Codes"><input type="button" class="hst" id="btna6b76b980a3efecc64ac95069d557e1a" name="btna6b76b980a3efecc64ac95069d557e1a" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtna6b76b980a3efecc64ac95069d557e1a">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">transform</span><span class="w"> </span><span class="n">r60</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="p">);</span>
+<span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">;</span>
+
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">C</span><span class="p">,</span><span class="w"> </span><span class="nv">E</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="nv">E</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">ad</span><span class="o">=</span><span class="mi">30</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">tensio</span><span class="o">=</span><span class="mf">.15</span><span class="p">;</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">AB</span><span class="o">=</span><span class="n">A</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">-</span><span class="n">ad</span><span class="p">)}</span><span class="w"> </span><span class="p">..</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="n">tensio</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="mi">30</span><span class="p">))</span><span class="o">*</span><span class="nf">midpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">)</span><span class="w">  </span><span class="p">..</span><span class="w"> </span><span class="n">B</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">+</span><span class="n">ad</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">BC</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">B</span><span class="p">)</span><span class="o">*</span><span class="n">AB</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">CD</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">C</span><span class="p">)</span><span class="o">*</span><span class="n">BC</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">DE</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">D</span><span class="p">)</span><span class="o">*</span><span class="n">CD</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">EF</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="nv">E</span><span class="p">)</span><span class="o">*</span><span class="n">DE</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">FA</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">F</span><span class="p">)</span><span class="o">*</span><span class="n">EF</span><span class="p">);</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">lux</span><span class="o">=-</span><span class="mf">.3</span><span class="p">,</span><span class="w"> </span><span class="n">sq</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="nf">radialshade</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="n">AB</span><span class="o">--</span><span class="n">BC</span><span class="o">--</span><span class="n">CD</span><span class="o">--</span><span class="n">DE</span><span class="o">--</span><span class="n">EF</span><span class="o">--</span><span class="n">FA</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span>
+<span class="w">	    </span><span class="nv">lightgrey</span><span class="p">,(</span><span class="n">lux</span><span class="o">*</span><span class="n">sq</span><span class="p">,</span><span class="n">lux</span><span class="o">/</span><span class="mi">2</span><span class="p">),</span><span class="mi">0</span><span class="p">,</span>
+<span class="w">	    </span><span class="nv">grey</span><span class="p">,(</span><span class="n">lux</span><span class="o">*</span><span class="n">sq</span><span class="p">,</span><span class="n">lux</span><span class="o">/</span><span class="mi">2</span><span class="p">),</span><span class="mi">1</span><span class="o">+</span><span class="nf">abs</span><span class="p">(</span><span class="n">lux</span><span class="p">));</span>
+
+<span class="c">//Circular paving with the unit hexagonal picture "hexa"</span>
+<span class="kt">picture</span><span class="w"> </span><span class="nf">pavehexagonal</span><span class="p">(</span><span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">depth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="nf">center</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="n">ap</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">rp</span><span class="p">,</span><span class="n">r_d</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="nv">pi</span><span class="p">;</span>
+
+<span class="w">  </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">hexa</span><span class="p">);</span>
+
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="o">&lt;</span><span class="n">depth</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="n">a</span><span class="o">=</span><span class="n">i</span><span class="o">*</span><span class="mi">60</span><span class="o">-</span><span class="mi">30</span><span class="p">;</span>
+<span class="w">   </span><span class="n">r</span><span class="o">=</span><span class="n">j</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">   </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">   </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">   </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">   </span><span class="n">ap</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">   </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">&lt;</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span>
+<span class="w">     </span><span class="p">{</span>
+<span class="w">       </span><span class="n">r</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">((</span><span class="mf">1.5</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">k</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">4</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">       </span><span class="n">ap</span><span class="o">+=</span><span class="n">r_d</span><span class="o">*</span><span class="nf">acos</span><span class="p">((</span><span class="n">rp</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">r</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">r</span><span class="o">*</span><span class="n">rp</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ap</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">       </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">     </span><span class="p">}</span>
+<span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nf">add</span><span class="p">(</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="mi">4</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig006" id="tiling-fig006" href="#tiling-fig006"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/6a3c533e8e27d0496fbdfcd2609318c9.webp" alt="Figure tiling 006 Generated with Asymptote" loading="lazy" width="284" height="313"><br>
+</td>
+<td valign="top">
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 006: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0060.asy">
+              Show tiling/fig0060.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a> | <a href="tag-81.html" rel="nofollow">#Clip</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa6a3c533e8e27d0496fbdfcd2609318c9" value="Hide All Codes"><input type="button" class="hst" id="btn6a3c533e8e27d0496fbdfcd2609318c9" name="btn6a3c533e8e27d0496fbdfcd2609318c9" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn6a3c533e8e27d0496fbdfcd2609318c9">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">transform</span><span class="w"> </span><span class="n">r60</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">60</span><span class="p">);</span>
+
+<span class="kt">pair</span><span class="w"> </span><span class="n">A</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="kt">pair</span><span class="w"> </span><span class="n">B</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">D</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">C</span><span class="p">,</span><span class="w"> </span><span class="nv">E</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">=</span><span class="n">r60</span><span class="o">*</span><span class="nv">E</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">ad</span><span class="o">=</span><span class="mi">30</span><span class="p">;</span>
+<span class="kt">real</span><span class="w"> </span><span class="n">tensio</span><span class="o">=</span><span class="mf">.25</span><span class="p">;</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">AB</span><span class="o">=</span><span class="n">A</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">-</span><span class="n">ad</span><span class="p">)}</span><span class="w"> </span><span class="p">..</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="n">tensio</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="mi">30</span><span class="p">))</span><span class="o">*</span><span class="nf">midpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">)</span><span class="w">  </span><span class="p">..</span><span class="w"> </span><span class="n">B</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">+</span><span class="n">ad</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">BC</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">B</span><span class="p">)</span><span class="o">*</span><span class="n">AB</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">CD</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">C</span><span class="p">)</span><span class="o">*</span><span class="n">BC</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">DE</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">D</span><span class="p">)</span><span class="o">*</span><span class="n">CD</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">EF</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="nv">E</span><span class="p">)</span><span class="o">*</span><span class="n">DE</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">FA</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">F</span><span class="p">)</span><span class="o">*</span><span class="n">EF</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">pth1</span><span class="o">=</span><span class="n">AB</span><span class="o">--</span><span class="n">BC</span><span class="o">--</span><span class="n">CD</span><span class="o">--</span><span class="n">DE</span><span class="o">--</span><span class="n">EF</span><span class="o">--</span><span class="n">FA</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">tensio</span><span class="o">=</span><span class="mf">.5</span><span class="p">;</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">AB</span><span class="o">=</span><span class="n">A</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">-</span><span class="n">ad</span><span class="p">)}</span><span class="w"> </span><span class="p">..</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="n">tensio</span><span class="o">*</span><span class="nf">dir</span><span class="p">(</span><span class="mi">30</span><span class="p">))</span><span class="o">*</span><span class="nf">midpoint</span><span class="p">(</span><span class="n">A</span><span class="o">--</span><span class="n">B</span><span class="p">)</span><span class="w">  </span><span class="p">..</span><span class="w"> </span><span class="n">B</span><span class="w"> </span><span class="p">{</span><span class="nf">dir</span><span class="p">(</span><span class="mi">120</span><span class="o">+</span><span class="n">ad</span><span class="p">)};</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">BC</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">B</span><span class="p">)</span><span class="o">*</span><span class="n">AB</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">CD</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">C</span><span class="p">)</span><span class="o">*</span><span class="n">BC</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">DE</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">D</span><span class="p">)</span><span class="o">*</span><span class="n">CD</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">EF</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="nv">E</span><span class="p">)</span><span class="o">*</span><span class="n">DE</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">FA</span><span class="o">=</span><span class="nf">reverse</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">240</span><span class="p">,</span><span class="n">F</span><span class="p">)</span><span class="o">*</span><span class="n">EF</span><span class="p">);</span>
+<span class="kt">path</span><span class="w"> </span><span class="n">pth2</span><span class="o">=</span><span class="n">AB</span><span class="o">--</span><span class="n">BC</span><span class="o">--</span><span class="n">CD</span><span class="o">--</span><span class="n">DE</span><span class="o">--</span><span class="n">EF</span><span class="o">--</span><span class="n">FA</span><span class="p">;</span>
+
+
+<span class="c">//Circular paving with the unit hexagonal picture "hexa"</span>
+<span class="kt">picture</span><span class="w"> </span><span class="nf">pavehexagonal</span><span class="p">(</span><span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">depth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">picture</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="nf">center</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="n">ap</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">rp</span><span class="p">,</span><span class="n">r_d</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="nv">pi</span><span class="p">;</span>
+
+<span class="w">  </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="n">hexa</span><span class="p">);</span>
+
+<span class="w">  </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="o">&lt;</span><span class="n">depth</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">j</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">6</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">)</span>
+<span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="n">a</span><span class="o">=</span><span class="n">i</span><span class="o">*</span><span class="mi">60</span><span class="o">-</span><span class="mi">30</span><span class="p">;</span>
+<span class="w">   </span><span class="n">r</span><span class="o">=</span><span class="n">j</span><span class="o">*</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="w">   </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">   </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">   </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">   </span><span class="n">ap</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">   </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">real</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">&lt;</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">k</span><span class="p">)</span>
+<span class="w">     </span><span class="p">{</span>
+<span class="w">       </span><span class="n">r</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">((</span><span class="mf">1.5</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">k</span><span class="p">))</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">4</span><span class="o">*</span><span class="p">(</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">^</span><span class="mi">2</span><span class="p">);</span>
+<span class="w">       </span><span class="n">ap</span><span class="o">+=</span><span class="n">r_d</span><span class="o">*</span><span class="nf">acos</span><span class="p">((</span><span class="n">rp</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">r</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">r</span><span class="o">*</span><span class="n">rp</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">center</span><span class="o">=</span><span class="n">r</span><span class="o">*</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ap</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">));</span>
+<span class="w">       </span><span class="nf">add</span><span class="p">(</span><span class="n">opic</span><span class="p">,</span><span class="w"> </span><span class="nf">shift</span><span class="p">(</span><span class="nf">center</span><span class="p">)</span><span class="o">*</span><span class="n">hexa</span><span class="p">);</span>
+<span class="w">       </span><span class="n">rp</span><span class="o">=</span><span class="n">r</span><span class="p">;</span>
+<span class="w">     </span><span class="p">}</span>
+<span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="n">opic</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">picture</span><span class="w"> </span><span class="n">hexa</span><span class="p">,</span><span class="w"> </span><span class="n">hexat</span><span class="p">;</span>
+
+<span class="kt">real</span><span class="w"> </span><span class="n">lux</span><span class="o">=-</span><span class="mf">.3</span><span class="p">,</span><span class="w"> </span><span class="n">sq</span><span class="o">=</span><span class="nf">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<span class="nf">radialshade</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="n">pth1</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span>
+<span class="w">	    </span><span class="nv">lightgrey</span><span class="p">,(</span><span class="n">lux</span><span class="o">*</span><span class="n">sq</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">lux</span><span class="o">/</span><span class="mi">2</span><span class="p">),</span><span class="mi">0</span><span class="p">,</span>
+<span class="w">	    </span><span class="nv">grey</span><span class="p">,(</span><span class="n">lux</span><span class="o">*</span><span class="n">sq</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="n">lux</span><span class="o">/</span><span class="mi">2</span><span class="p">),</span><span class="mi">1</span><span class="o">+</span><span class="nf">abs</span><span class="p">(</span><span class="n">lux</span><span class="p">));</span>
+
+
+<span class="nf">add</span><span class="p">(</span><span class="n">hexat</span><span class="p">,</span><span class="nf">scale</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="p">(</span><span class="mi">3</span><span class="o">*</span><span class="n">sq</span><span class="p">))</span><span class="o">*</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="n">hexa</span><span class="p">,</span><span class="mi">5</span><span class="p">));</span>
+<span class="nf">clip</span><span class="p">(</span><span class="n">hexat</span><span class="p">,</span><span class="n">pth2</span><span class="o">--</span><span class="k">cycle</span><span class="p">);</span>
+<span class="nf">draw</span><span class="p">(</span><span class="n">hexat</span><span class="p">,</span><span class="n">pth2</span><span class="p">);</span>
+<span class="nf">add</span><span class="p">(</span><span class="n">pavehexagonal</span><span class="p">(</span><span class="n">hexat</span><span class="p">,</span><span class="mi">4</span><span class="p">));</span>
+
+</pre></div>
+</div>
+<a class="permalink" name="tiling-fig007" id="tiling-fig007" href="#tiling-fig007"><span>🔗PERMALING🔗</span></a><div class="code-contener">
+<table class="code-img">
+<caption align="bottom"></caption>
+<tr>
+<td>
+<img class="imgborder" src="tiling/75f481fb9f8ad51e2f3e2aa4c9916b13.webp" alt="Figure tiling 007 Generated with Asymptote" loading="lazy" width="272" height="273"><br>
+</td>
+<td valign="top">
+<p>Author: <a href="http://informathix.tuxfamily.org/">Guillaume Connan</a>.</p>
+</td>
+</tr>
+<tr>
+<td><div class="legend">Figure 007: <a href="https://github.com/pivaldi/asymptote-exemples/blob/master/tiling/fig0070.asy">
+              Show tiling/fig0070.asy on Github</a>.<br>
+              Generated with <a href="http://asymptote.sourceforge.net/">Asymptote</a> 3.00-0.
+              <br>Categories : <a href="category-16.html" rel="nofollow">Surveys</a> | <a href="category-18.html" rel="nofollow">Tiling</a><br><a href="tag-186.html" rel="nofollow">#Tiling</a> | <a href="tag-62.html" rel="nofollow">#Transform</a> | <a href="tag-78.html" rel="nofollow">#Shipout</a> | <a href="tag-76.html" rel="nofollow">#Fill/Unfill</a>
+</div></td>
+<td></td>
+</tr>
+</table>
+<div></div>
+<div>
+<input type="button" class="hsa" name="hsa77daedfe93d992e7886a72ecab33f3c3" value="Hide All Codes"><input type="button" class="hst" id="btn75f481fb9f8ad51e2f3e2aa4c9916b13" name="btn75f481fb9f8ad51e2f3e2aa4c9916b13" value="Hide Code">
+</div>
+<div class="code asy"><pre id="prebtn75f481fb9f8ad51e2f3e2aa4c9916b13">
+<span></span><span class="nf">size</span><span class="p">(</span><span class="mi">10</span><span class="nv">cm</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">zigzag</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">k</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="kt">real</span><span class="w"> </span><span class="n">t</span><span class="o">=</span><span class="mi">180</span><span class="o">/</span><span class="n">k</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">pair</span><span class="w"> </span><span class="n">o</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="n">m</span><span class="o">=</span><span class="nf">dir</span><span class="p">(</span><span class="n">t</span><span class="p">),</span>
+<span class="w">    </span><span class="n">n</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">180</span><span class="o">-</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="p">,</span><span class="n">m</span><span class="p">)</span><span class="o">*</span><span class="n">o</span><span class="p">,</span>
+<span class="w">    </span><span class="n">b</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">4</span><span class="o">*</span><span class="n">t</span><span class="o">-</span><span class="mi">180</span><span class="p">,</span><span class="n">n</span><span class="p">)</span><span class="o">*</span><span class="n">m</span><span class="p">,</span>
+<span class="w">    </span><span class="n">c</span><span class="o">=</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">180</span><span class="o">-</span><span class="mi">6</span><span class="o">*</span><span class="n">t</span><span class="p">,</span><span class="n">b</span><span class="p">)</span><span class="o">*</span><span class="n">n</span><span class="p">,</span>
+<span class="w">    </span><span class="n">nn</span><span class="o">=</span><span class="nf">reflect</span><span class="p">(</span><span class="n">o</span><span class="p">,</span><span class="n">b</span><span class="p">)</span><span class="o">*</span><span class="n">n</span><span class="p">;</span>
+
+<span class="w">  </span><span class="kt">path</span><span class="w"> </span><span class="n">lo</span><span class="o">=</span><span class="n">m</span><span class="o">--</span><span class="n">n</span><span class="o">--</span><span class="n">b</span><span class="o">--</span><span class="n">nn</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span>
+<span class="w">    </span><span class="n">p</span><span class="o">=</span><span class="n">o</span><span class="o">--</span><span class="n">m</span><span class="o">--</span><span class="n">n</span><span class="o">--</span><span class="n">b</span><span class="o">--</span><span class="n">c</span><span class="o">--</span><span class="k">cycle</span><span class="p">,</span>
+<span class="w">    </span><span class="n">pp</span><span class="o">=</span><span class="nf">reflect</span><span class="p">(</span><span class="n">o</span><span class="p">,</span><span class="n">b</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">;</span>
+
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">k</span><span class="p">;</span><span class="w"> </span><span class="o">++</span><span class="n">i</span><span class="p">){</span>
+<span class="w">    </span><span class="nf">filldraw</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="o">*</span><span class="n">i</span><span class="p">,</span><span class="n">o</span><span class="p">)</span><span class="o">*</span><span class="n">p</span><span class="p">,</span><span class="mf">.5</span><span class="o">*</span><span class="p">(</span><span class="nv">red</span><span class="o">+</span><span class="nv">blue</span><span class="p">));</span>
+<span class="w">    </span><span class="nf">filldraw</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="o">*</span><span class="n">i</span><span class="p">,</span><span class="n">o</span><span class="p">)</span><span class="o">*</span><span class="n">pp</span><span class="p">,</span><span class="mf">0.25</span><span class="p">(</span><span class="nv">red</span><span class="o">+</span><span class="nv">blue</span><span class="p">));</span>
+<span class="w">    </span><span class="nf">filldraw</span><span class="p">(</span><span class="nf">rotate</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">t</span><span class="o">*</span><span class="n">i</span><span class="p">,</span><span class="n">o</span><span class="p">)</span><span class="o">*</span><span class="n">lo</span><span class="p">,(</span><span class="nv">red</span><span class="o">+</span><span class="nv">blue</span><span class="p">));</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="n">zigzag</span><span class="p">(</span><span class="mi">25</span><span class="p">);</span>
+<span class="nf">shipout</span><span class="p">(</span><span class="nf">bbox</span><span class="p">(</span><span class="mi">3</span><span class="nv">mm</span><span class="p">,</span><span class="mi">2</span><span class="nv">mm</span><span class="o">+</span><span class="nv">miterjoin</span><span class="o">+</span><span class="nv">black</span><span class="p">,</span><span class="nf">FillDraw</span><span class="p">(</span><span class="mf">0.5</span><span class="o">*</span><span class="nv">blue</span><span class="p">)));</span>
+
+</pre></div>
+</div>
+<div class="footer"><p>
+        Build with <a href="https://github.com/pivaldi/asymptote-exemples-builder">asymptote-exemples-builder</a> the 2025-03-15@12:04:53<br>©2011 <a href="https://www.piprime.fr">Philippe Ivaldi</a></p></div>
+</body>
+</html>
